@@ -4,7 +4,7 @@
     var ul = v.querySelector('.trilho ul'), itens = ul.children, n = itens.length, i = 0;
     var ant = v.querySelector('.ant'), prox = v.querySelector('.prox'), pontos = v.querySelector('.pontos');
     for (var k = 0; k < n; k++) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Imóvel ' + (k + 1) + ' de ' + n); b.addEventListener('click', (function (k) { return function () { vai(k); }; })(k)); pontos.appendChild(b); }
-    function vai(k) { i = Math.max(0, Math.min(n - 1, k)); ul.style.transform = 'translateX(' + (-100 * i) + '%)'; ant.hidden = i === 0; prox.hidden = i === n - 1; [].forEach.call(pontos.children, function (b, j) { b.setAttribute('aria-current', j === i ? 'true' : 'false'); }); [].forEach.call(itens, function (li, j) { li.setAttribute('aria-hidden', j === i ? 'false' : 'true'); }); }
+    function vai(k) { i = Math.max(0, Math.min(n - 1, k)); ul.style.transform = 'translateX(' + (-100 * i) + '%)'; ant.hidden = i === 0; prox.hidden = i === n - 1; [].forEach.call(pontos.children, function (b, j) { b.setAttribute('aria-current', j === i ? 'true' : 'false'); }); [].forEach.call(itens, function (li, j) { li.inert = j !== i; }); }
     ant.addEventListener('click', function () { vai(i - 1); }); prox.addEventListener('click', function () { vai(i + 1); });
     v.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') vai(i - 1); if (e.key === 'ArrowRight') vai(i + 1); });
     var x0 = null, w = 1, dx = 0;
