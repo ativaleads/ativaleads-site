@@ -327,12 +327,12 @@ p{text-wrap:pretty}
 .tela:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--acento-t)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--escuro-texto)}
 @media (min-width:860px){
-.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:30ch;margin-bottom:calc(var(--respiro)*.6)}
+.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:min(42ch,100%);margin-bottom:calc(var(--respiro)*.6)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) .ap-pergunta{color:var(--escuro-texto)}
-.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:46ch}
+.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:min(74ch,100%)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) h2,.tela[data-fundo="escuro"]:has(.ap-pergunta) h1.ap-h2{color:var(--escuro-texto)}
-.tela h2,.tela h1.ap-h2{max-width:34ch}
-.tela h1{max-width:20ch}
+.tela h2,.tela h1.ap-h2{max-width:min(46ch,100%)}
+.tela h1{max-width:min(26ch,100%)}
 }
 @media (max-height:640px){
 .js .tela{padding-top:12px;padding-bottom:12px}
@@ -493,17 +493,17 @@ p{text-wrap:pretty}
 <section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" data-etapas="2" aria-label="Tela 1 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Emilson Antunes e Advogados Associados</p>
-<h1 class="ap-e" style="--i:1">Quanto custa não ser achado pelo cliente certo?</h1>
+<h1 class="ap-e" style="--i:1"><span class="m">Quanto custa</span> <span class="m">não ser achado</span> <span class="m">pelo cliente certo?</span></h1>
 <p class="ap-texto ap-e" style="--i:2" data-e="1">Quem procura “advogado tributário Tatuapé” no Google encontra Marcos Viveiro, Vinícius Santiago e Bantim, com 103 a 395 avaliações. A gente fez mais quatro buscas: trabalhista, empresarial, civil e “escritório de advocacia”.</p>
-<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2">O Emilson Antunes não aparece em nenhuma das cinco.</p>
+<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2"><span class="m">O Emilson Antunes</span> <span class="m">não aparece</span> <span class="m">em nenhuma das cinco.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="1">Primeira página do Google no celular, com localização no Tatuapé, 01/12/2026.</p>
 </div>
 </section>
 <section class="tela tela-midia" id="2" data-tela="2" data-fundo="creme" data-etapas="1" aria-label="Tela 2 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">No celular do cliente</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o cliente vê quando procura um advogado?</p>
-<h2 class="ap-e" style="--i:2">O Google mostra a concorrência. Quem procura o seu nome acha um perfil <span style="color:var(--alerta)">sem nenhuma avaliação.</span></h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o cliente vê</span> <span class="m">quando procura</span> <span class="m">um advogado?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">O Google mostra</span> <span class="m">a concorrência.</span> <span class="m">Quem procura</span> <span class="m">o seu nome</span> <span class="m">acha um perfil</span> <span style="color:var(--alerta)"><span class="m">sem nenhuma avaliação.</span></span></h2>
 <p class="ap-texto ap-e" style="--i:3">Quem busca “advogado tributário Tatuapé” vê três escritórios com nota 5,0. O perfil do escritório no Google não tem dono.</p>
 <div class="ap-midia" style="--n:2;--soma:0.8845;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 24px + 0px + 0px);--moldura:28px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-cel"><div class="ap-quadro"><img src="img/g_cel_tributario_2026-12-01.webp" alt="Print do Google no celular, busca “advogado tributário Tatuapé”: no mapa aparecem Marcos Viveiro Advogados (5,0, 103 avaliações), Vinícius Santiago Advocacia (5,0, 145) e Bantim Advogados (5,0, 395); o Emilson Antunes não aparece." width="540" height="1221" draggable="false" style="--ar:540/1221"></div></div><figcaption><b>Tributário</b>Google, 01/12/2026</figcaption></figure>
@@ -514,8 +514,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia lado" id="3" data-tela="3" data-fundo="creme" data-etapas="1" aria-label="Tela 3 de 15" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">O que já funciona</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem já acompanha o escritório?</p>
-<h2 class="ap-e" style="--i:2">6.683 pessoas seguem o escritório no Instagram. E o escritório não fala com elas.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem já acompanha</span> <span class="m">o escritório?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">6.683 pessoas</span> <span class="m">seguem o escritório</span> <span class="m">no Instagram.</span> <span class="m">E o escritório</span> <span class="m">não fala com elas.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">O escritório atende empresas, e o dono de empresa contrata advogado em quem já confia. Então o objetivo agora é contato, e o conteúdo é de um dos sócios explicando a lei em vídeo curto. O custo é o tempo dele, um vídeo por semana gravado em lote, e a gente assume isso de olho aberto.</p>
 </div><div class="ap-midia" style="--n:1;--soma:1.8000;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 0px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/ig_perfil_2026-11-11.webp" alt="Perfil @emilsonantunes_aa no Instagram: 0 posts, 6.683 seguidores e “Ainda não há nenhum post”." width="720" height="400" draggable="false" style="--ar:720/400"></div><figcaption><b>Instagram</b>@emilsonantunes_aa, 11/11/2026</figcaption></figure>
@@ -525,8 +525,8 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="4" data-tela="4" data-fundo="claro" data-etapas="2" aria-label="Tela 4 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Como está hoje</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o cliente encontra quando te pesquisa?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Quatro canais no ar. Nenhum trabalha pelo escritório.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o cliente</span> <span class="m">encontra quando</span> <span class="m">te pesquisa?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Quatro canais no ar.</span> <span class="m">Nenhum trabalha</span> <span class="m">pelo escritório.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item tem-alerta est-ruim ap-e" style="--i:3" data-e="1"><span class="ap-rot">Site <span class="ap-alerta"><svg aria-hidden="true"><use href="#i-alerta"/></svg>Para resolver já</span></span><h3>Tema pronto de 2016</h3><p>Ainda abre páginas de demonstração do tema, com advogado e depoimento que não existem.</p><a class="ap-link" href="https://eaaa.com.br/lawyer/william-stiller/" target="_blank" rel="noopener">eaaa.<wbr>com.<wbr>br/<wbr>lawyer/<wbr>william-stiller<svg aria-hidden="true"><use href="#i-fora"/></svg></a></li>
 <li class="ap-item est-ruim ap-e" style="--i:4" data-e="1"><span class="ap-rot">Facebook</span><h3>Parado desde 2022</h3><p>179 publicações, no máximo 4 reações cada.</p><span></span></li>
@@ -538,8 +538,8 @@ p{text-wrap:pretty}
 <section class="tela t-barras lado" id="5" data-tela="5" data-fundo="creme" data-etapas="2" aria-label="Tela 5 de 15" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Perfil no Google</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem cuida do seu nome no Google?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Os três escritórios do mapa somam 643 avaliações. O Emilson Antunes tem zero.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem cuida</span> <span class="m">do seu nome</span> <span class="m">no Google?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Os três escritórios</span> <span class="m">do mapa somam</span> <span class="m">643 avaliações.</span> <span class="m">O Emilson Antunes</span> <span class="m">tem zero.</span></h2>
 <p class="ap-nota ap-e" style="--i:3" data-e="2">Mapa do Google para “advogado tributário Tatuapé”, 01/12/2026.</p>
 </div><ul class="ap-barras">
 <li class="ap-barra destaque est-ruim ap-e" style="--i:4"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Emilson Antunes</b><small>perfil sem dono</small></span><span class="ap-barra-valor"><b data-numero="0">0</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.0000"></i></div></li>
@@ -552,8 +552,8 @@ p{text-wrap:pretty}
 <section class="tela t-buscas" id="6" data-tela="6" data-fundo="claro" data-etapas="2" aria-label="Tela 6 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Onde o cliente te acha</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem o cliente encontra quando procura advogado no Tatuapé?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Cinco buscas. Em nenhuma o escritório aparece.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem o cliente</span> <span class="m">encontra quando</span> <span class="m">procura advogado</span> <span class="m">no Tatuapé?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Cinco buscas.</span> <span class="m">Em nenhuma</span> <span class="m">o escritório aparece.</span></h2>
 <ul class="ap-buscas">
 <li class="est-ruim ap-e" style="--i:3" data-e="1"><span class="ap-busca-termo"><b>advogado tributário</b><small>aparecem Marcos Viveiro, Vinícius Santiago e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
 <li class="est-ruim ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>advogado trabalhista</b><small>aparecem Moreira e Roschel, Marcos Viveiro e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
@@ -567,8 +567,8 @@ p{text-wrap:pretty}
 <section class="tela t-buscas" id="7" data-tela="7" data-fundo="creme" data-etapas="2" aria-label="Tela 7 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Quanto vale o clique</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quanto vale um cliente empresa para o escritório?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Escritórios de São Paulo chegam a pagar R$ 71 por apenas 1 clique no anúncio de “advogado empresarial”. E nem todo clique vira cliente. Mesmo assim pagam, porque um cliente empresa rende muito mais em honorários.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quanto vale</span> <span class="m">um cliente empresa</span> <span class="m">para o escritório?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Escritórios</span> <span class="m">de São Paulo</span> <span class="m">chegam a pagar R$ 71</span> <span class="m">por apenas 1 clique</span> <span class="m">no anúncio de</span> <span class="m">“advogado empresarial”.</span> <span class="m">E nem todo clique</span> <span class="m">vira cliente.</span> <span class="m">Mesmo assim pagam,</span> <span class="m">porque</span> <span class="m">um cliente empresa</span> <span class="m">rende muito mais</span> <span class="m">em honorários.</span></h2>
 <ul class="ap-buscas">
 <li class=" ap-e" style="--i:3" data-e="1"><span class="ap-busca-termo"><b>advogado empresarial</b><small>100 a 1 mil buscas por mês</small></span><span class="ap-selo">até R$ 70,93</span></li>
 <li class=" ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>advogado tributarista</b><small>100 a 1 mil buscas por mês</small></span><span class="ap-selo">até R$ 34,29</span></li>
@@ -582,8 +582,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia" id="8" data-tela="8" data-fundo="creme" data-etapas="2" aria-label="Tela 8 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Site de hoje e site novo</p>
-<p class="ap-pergunta ap-e" style="--i:1">E quando o cliente clicar em “Site”?</p>
-<h2 class="ap-e" style="--i:2">Sai a foto genérica. Entra a sede do escritório.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">E quando o cliente</span> <span class="m">clicar em “Site”?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Sai a foto genérica.</span> <span class="m">Entra a sede</span> <span class="m">do escritório.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Hoje o site abre com foto genérica e a faixa de cookies na frente. No site de exemplo, cada área tem página própria, com perguntas frequentes, e o WhatsApp fica sempre à vista no celular. <a href="https://ativaleads.com.br/eaaa/" target="_blank" rel="noopener">Ver o site de exemplo completo</a></p>
 <div class="ap-midia tem-antes" style="--n:1;--soma:1.6000;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 64px + 0px);--moldura:52px">
 <figure class="ap-fig ap-antes ap-e" style="--i:4" data-e="1"><div class="ap-disp"><div class="ap-nav"><img src="img/hoje_pc_s100.webp" alt="O site eaaa.com.br de hoje no computador: foto de banco de imagem com pessoas num escritório, “Direito do Trabalho” e a faixa de cookies por cima." width="960" height="600" draggable="false" style="--ar:960/600"></div><div class="ap-cel ap-cel-sobre"><img src="img/hoje_cel_s100.webp" alt="O mesmo site no celular, com a faixa de cookies cobrindo a tela." width="540" height="994" draggable="false"></div></div><figcaption>eaaa.com.br hoje, 01/12/2026</figcaption></figure>
@@ -594,8 +594,8 @@ p{text-wrap:pretty}
 <section class="tela t-aneis" id="9" data-tela="9" data-fundo="claro" data-etapas="3" aria-label="Tela 9 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">PageSpeed do Google</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quanto tempo o cliente espera antes de ir para o próximo?</p>
-<h2 class="ap-e" style="--i:2" data-e="3">No celular, o site de hoje leva 9,9 s para abrir. O novo, 1,7 s.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quanto tempo</span> <span class="m">o cliente espera</span> <span class="m">antes de ir</span> <span class="m">para o próximo?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="3"><span class="m">No celular,</span> <span class="m">o site de hoje</span> <span class="m">leva 9,9 s para abrir.</span> <span class="m">O novo, 1,7 s.</span></h2>
 <div class="ap-vel duplo" style="--colunas:2">
 <div class="ap-vel-cartao ap-e" style="--i:3" data-e="1"><p class="ap-vel-nome"><b>Site de hoje</b> <small>eaaa.com.br</small></p><ul class="ap-aneis"><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.58"/></svg><b data-numero="58">58</b><span>Desempenho</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.98"/></svg><b data-numero="98">98</b><span>Acessibilidade</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.77"/></svg><b data-numero="77">77</b><span>Boas práticas</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.92"/></svg><b data-numero="92">92</b><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>9,9 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 80 · 91 · 77 · 92 · <a href="https://pagespeed.web.dev/analysis/https-eaaa-com-br/x380wn2zygfi0sucgdt4h9?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
 <div class="ap-vel-col"><div class="ap-vel-cartao destaque ap-e" style="--i:4" data-e="2"><p class="ap-vel-nome"><b>Site novo</b> <small>site de exemplo</small></p><ul class="ap-aneis"><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Desempenho</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Acessibilidade</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Boas práticas</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.66"/></svg><b data-numero="66">66</b><i>*</i><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>1,7 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 100 · 100 · 100 · 66* · <a href="https://pagespeed.web.dev/analysis/https-ativaleads-com-br-eaaa/mirn3jk4bx5cslh43sxukb?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
@@ -607,8 +607,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia" id="10" data-tela="10" data-fundo="creme" data-etapas="1" aria-label="Tela 10 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Instagram e Facebook</p>
-<p class="ap-pergunta ap-e" style="--i:1">Que dúvida o cliente leva ao Google antes de te ligar?</p>
-<h2 class="ap-e" style="--i:2">Toda semana, o escritório explica a lei que mexe com o negócio do cliente.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Que dúvida o cliente</span> <span class="m">leva ao Google</span> <span class="m">antes de te ligar?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Toda semana,</span> <span class="m">o escritório explica</span> <span class="m">a lei que mexe</span> <span class="m">com o negócio</span> <span class="m">do cliente.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Amostras feitas para esta conversa: um post, um carrossel e um Reel.</p>
 <div class="ap-midia" style="--n:3;--soma:2.1625;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 34px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/post_cbs.webp" alt="Post de exemplo: “Em 2027, sua empresa para de pagar PIS e Cofins. E começa a pagar outra coisa.”, com a CBS da reforma tributária e a Lei Complementar 214/2025." width="540" height="675" draggable="false" loading="lazy" style="--ar:540/675"></div><figcaption><b>Post</b>PIS e Cofins acabam em 2027.</figcaption></figure>
@@ -620,20 +620,20 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="11" data-tela="11" data-fundo="claro" data-etapas="2" aria-label="Tela 11 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Feito para esta conversa</p>
-<h2 class="ap-e" style="--i:1">Isto o escritório já recebeu.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Isto o escritório</span> <span class="m">já recebeu.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
-<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Site</span><h3>Um site de exemplo, com as quatro áreas</h3><p>Amostra para esta conversa, com nota 100 no PageSpeed do Google.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3>1 post, 1 carrossel e 1 Reel animado</h3><p>Amostras com a identidade do escritório e dentro da regra da OAB.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google</span><h3>5 buscas e 6 escritórios concorrentes</h3><p>As 643 avaliações de quem lidera o mapa e o preço do clique.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Diagnóstico</span><h3>Os quatro canais, um por um</h3><p>Site, Facebook, Instagram e o perfil do Google.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Site</span><h3><span class="m">Um site</span> <span class="m">de exemplo,</span> <span class="m">com as</span> <span class="m">quatro áreas</span></h3><p>Amostra para esta conversa, com nota 100 no PageSpeed do Google.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3><span class="m">1 post,</span> <span class="m">1 carrossel</span> <span class="m">e 1 Reel animado</span></h3><p>Amostras com a identidade do escritório e dentro da regra da OAB.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google</span><h3><span class="m">5 buscas</span> <span class="m">e 6 escritórios</span> <span class="m">concorrentes</span></h3><p>As 643 avaliações de quem lidera o mapa e o preço do clique.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Diagnóstico</span><h3><span class="m">Os quatro canais,</span> <span class="m">um por um</span></h3><p>Site, Facebook, Instagram e o perfil do Google.</p><span></span></li>
 </ul>
-<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt">Mas isso é só a ponta do iceberg.</span></p>
+<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt"><span class="m">Mas isso é só</span> <span class="m">a ponta do iceberg.</span></span></p>
 </div>
 </section>
 <section class="tela t-lista" id="12" data-tela="12" data-fundo="escuro" data-etapas="1" aria-label="Tela 12 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">O que fazemos</p>
-<h2 class="ap-e" style="--i:1">Primeiro, o plano. Depois, a execução.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Primeiro, o plano.</span> <span class="m">Depois, a execução.</span></h2>
 <ul class="ap-itens numerados quatro" style="--colunas:4">
 <li class="ap-item destaque ap-e" style="--i:2" data-e="1"><span class="ap-rot"><span class="ap-num">01</span></span><h3>Relatório estratégico</h3><p>A estratégia do escritório: diagnóstico completo, concorrência, quem aparece no conteúdo, metas para 3, 6 e 12 meses e o plano dos primeiros 90 dias.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3>Site, fotos e perfis</h3><p>Site novo no endereço de sempre, sessão de fotos profissional, perfil do Google com dono, Instagram e Facebook repaginados. E o CRM: de onde veio cada contato e se virou cliente, sem o conteúdo do caso.</p><span></span></li>
@@ -645,7 +645,7 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="13" data-tela="13" data-fundo="creme" data-etapas="1" aria-label="Tela 13 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Antes de decidir</p>
-<h2 class="ap-e" style="--i:1">Nada sai da regra da OAB, e nada prende o escritório.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Nada sai da regra</span> <span class="m">da OAB,</span> <span class="m">e nada prende</span> <span class="m">o escritório.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">OAB</span><h3>“A OAB não deixa.”</h3><p>Deixa conteúdo que explica a lei, com o nome e a inscrição do escritório. É só isso que a gente publica, e cada texto passa pelo escritório antes.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Indicação</span><h3>“Cliente de advogado vem por indicação.”</h3><p>E o indicado procura o nome do escritório no Google antes de ligar. Hoje ele acha um perfil sem nenhuma avaliação.</p><span></span></li>
@@ -657,7 +657,7 @@ p{text-wrap:pretty}
 <section class="tela t-passos" id="14" data-tela="14" data-fundo="claro" data-etapas="4" aria-label="Tela 14 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Próximos passos</p>
-<h2 class="ap-e" style="--i:1">Implantação pronta em até 15 dias depois das fotos e do “ok” do escritório.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Implantação pronta</span> <span class="m">em até 15 dias</span> <span class="m">depois das fotos</span> <span class="m">e do “ok” do escritório.</span></h2>
 <ol class="ap-passos" style="--n:4">
 <li class="ap-e" style="--i:2" data-e="1"><span class="ap-ps-n" aria-hidden="true">1</span><span class="ap-ps-t">Conversa para escolher o pacote e qual dos sócios grava os vídeos.</span></li>
 <li class="ap-e" style="--i:3" data-e="2"><span class="ap-ps-n" aria-hidden="true">2</span><span class="ap-ps-t">Relatório estratégico apresentado em reunião.</span></li>
@@ -669,7 +669,7 @@ p{text-wrap:pretty}
 <section class="tela tela-fim" id="15" data-tela="15" data-fundo="escuro" aria-label="Tela 15 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Emilson Antunes e Advogados Associados</p>
-<h2 class="ap-e" style="--i:1">Hoje quem dá depoimento pelo escritório é o Tyrion Lannister. Quer um cliente de verdade no lugar dele?</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Hoje quem dá depoimento</span> <span class="m">pelo escritório</span> <span class="m">é o Tyrion Lannister.</span> <span class="m">Quer um cliente</span> <span class="m">de verdade</span> <span class="m">no lugar dele?</span></h2>
 <p class="ap-texto ap-e" style="--i:2">O personagem de Game of Thrones assina um depoimento no site de hoje, com o nome Emilson Antunes no topo e um texto de enchimento em latim (<a href="https://eaaa.com.br/testimonial/tyrion-lannister/" target="_blank" rel="noopener">eaaa.com.br/testimonial/tyrion-lannister</a>). Do site ao relatório semanal, a gente cuida de tudo. Da sua parte, é só decidir por onde começar.</p>
 </div>
 <footer class="rodape-padrao"><div class="rodape-padrao-fim"><a href="https://ativaleads.com.br/ativaleads/" aria-label="Ativaleads"><img src="img/ativaleads-2026-branco-300.webp" alt="Ativaleads" width="300" height="49" loading="lazy"></a><div class="rodape-padrao-textos"><p class="rodape-padrao-prop">Proposta para Emilson Antunes e Advogados Associados · dezembro de 2026</p><p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p><p class="rodape-padrao-extra">Esboço para conversa. Textos legais devem ser revisados pelo escritório antes de qualquer publicação.</p></div></div></footer>
