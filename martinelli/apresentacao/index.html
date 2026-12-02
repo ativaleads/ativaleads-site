@@ -203,6 +203,7 @@ p{text-wrap:pretty}
 .ap-barra-trilho i{display:block;height:100%;border-radius:5px;background:var(--acento-t);transform-origin:left center;transform:scaleX(var(--v))}
 [data-fundo="escuro"] .ap-barra-trilho i{background:var(--acento)}
 .ap-barra[class*="est-"] .ap-barra-trilho i{background:var(--est)}
+.ap-barra.destaque[class*="est-"]{border-color:var(--est)}
 .ap-vel{display:grid;gap:clamp(8px,1.4svh,16px);margin-top:var(--respiro)}
 .ap-vel-cartao{background:var(--cartao);border:1px solid var(--linha);border-radius:8px;padding:clamp(10px,1.8svh,20px) 16px}
 .ap-vel-cartao.destaque{border:2px solid var(--acento-t)}
@@ -326,12 +327,12 @@ p{text-wrap:pretty}
 .tela:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--acento-t)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--escuro-texto)}
 @media (min-width:860px){
-.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:30ch;margin-bottom:calc(var(--respiro)*.6)}
+.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:min(42ch,100%);margin-bottom:calc(var(--respiro)*.6)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) .ap-pergunta{color:var(--escuro-texto)}
-.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:46ch}
+.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:min(74ch,100%)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) h2,.tela[data-fundo="escuro"]:has(.ap-pergunta) h1.ap-h2{color:var(--escuro-texto)}
-.tela h2,.tela h1.ap-h2{max-width:34ch}
-.tela h1{max-width:20ch}
+.tela h2,.tela h1.ap-h2{max-width:min(46ch,100%)}
+.tela h1{max-width:min(26ch,100%)}
 }
 @media (max-height:640px){
 .js .tela{padding-top:12px;padding-bottom:12px}
@@ -492,17 +493,17 @@ p{text-wrap:pretty}
 <section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" data-etapas="2" aria-label="Tela 1 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Madeireira Martinelli</p>
-<h1 class="ap-e" style="--i:1">Quanto custa não ser achado pelo cliente certo?</h1>
+<h1 class="ap-e" style="--i:1"><span class="m">Quanto custa</span> <span class="m">não ser achado</span> <span class="m">pelo cliente certo?</span></h1>
 <p class="ap-texto ap-e" style="--i:2" data-e="1">Quem busca “madeira para telhado são josé dos campos” no Google encontra a Avanço, a Bom Sucesso e a Morumbi.</p>
-<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2">A Martinelli não aparece.</p>
+<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2"><span class="m">A Martinelli</span> <span class="m">não aparece.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="1">Primeira página do Google em São José dos Campos, 27/11/2026.</p>
 </div>
 </section>
 <section class="tela tela-midia" id="2" data-tela="2" data-fundo="creme" data-etapas="1" aria-label="Tela 2 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">No celular do cliente</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o cliente vê quando procura?</p>
-<h2 class="ap-e" style="--i:2">Quem aparece é a concorrência. O seu nome leva <span style="color:var(--alerta)">ao erro.</span></h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o cliente vê</span> <span class="m">quando procura?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Quem aparece</span> <span class="m">é a concorrência.</span> <span class="m">O seu nome leva</span> <span style="color:var(--alerta)"><span class="m">ao erro.</span></span></h2>
 <p class="ap-texto ap-e" style="--i:3">Em madeira para telhado, aparecem Avanço, Bom Sucesso e Morumbi. Pelo nome, o primeiro link leva à página fora do ar.</p>
 <div class="ap-midia" style="--n:3;--soma:1.6024;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 24px + 0px + 0px);--moldura:42px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-cel"><div class="ap-quadro"><img src="img/google_telhado_locais.webp" alt="Print do Google no celular, busca “madeira para telhado são josé dos campos”: no mapa aparecem Avanço Madeiras, Madeireira Bom Sucesso, Morumbi Madeiras e um anúncio; a Martinelli não aparece." width="540" height="1011" draggable="false" style="--ar:540/1011"></div></div><figcaption><b>Telhado</b>Google, 27/11/2026</figcaption></figure>
@@ -514,8 +515,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia lado" id="3" data-tela="3" data-fundo="creme" data-etapas="1" aria-label="Tela 3 de 15" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">O que já funciona</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que diz quem já comprou aí?</p>
-<h2 class="ap-e" style="--i:2">Quem compra na Martinelli elogia. O que falta é o cliente achar a madeireira.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que diz quem</span> <span class="m">já comprou aí?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Quem compra</span> <span class="m">na Martinelli elogia.</span> <span class="m">O que falta</span> <span class="m">é o cliente achar</span> <span class="m">a madeireira.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">A Martinelli vende por orçamento no WhatsApp, então o objetivo agora é um só: orçamento pedido. O conteúdo é da loja, das obras e da equipe que os clientes já citam pelo nome. O custo é que os primeiros meses vão para o site e o Google, e a gente assume isso de olho aberto.</p>
 </div><div class="ap-midia" style="--n:1;--soma:0.7117;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 0px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/google_avaliacoes_tres.webp" alt="Três avaliações de 5 estrelas da Madeireira Martinelli no Google, com o nome de quem avaliou apagado: “Só tenho elogios a eles. Fiz cotação com 4 madeireiras e eles tiveram o melhor preço mesmo com uma madeira mais nobre.” (há 5 anos); “Atendimento nota mil comprei madeira com a vendedora Dayana, foram entregues com agilidade e as madeiras são de alta qualidade.” (há 6 meses); “Excelente atendimento, a Marcella é incrível! Empresa séria e confiável. Entrega no prazo combinado.” (há 4 anos)." width="780" height="1096" draggable="false" style="--ar:780/1096"></div><figcaption><b>Google</b>3 das 39 avaliações de 5 estrelas, 27/11/2026</figcaption></figure>
@@ -525,27 +526,27 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="4" data-tela="4" data-fundo="claro" data-etapas="2" aria-label="Tela 4 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Como está hoje</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o cliente encontra quando procura a Martinelli?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Quatro canais, só um trabalhando a favor da madeireira.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o cliente encontra</span> <span class="m">quando procura</span> <span class="m">a Martinelli?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Quatro canais,</span> <span class="m">só um trabalhando</span> <span class="m">a favor da madeireira.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
-<li class="ap-item tem-alerta est-ruim ap-e" style="--i:3" data-e="1"><span class="ap-rot">Site <span class="ap-alerta"><svg aria-hidden="true"><use href="#i-alerta"/></svg>Para resolver já</span></span><h3>Fora do ar</h3><p>O endereço é seu e está pago até 2028, mas abre uma página de erro do Wix.</p><a class="ap-link" href="https://www.madeireiramartinelli.com.br/" target="_blank" rel="noopener">madeireiramartinelli.<wbr>com.<wbr>br<svg aria-hidden="true"><use href="#i-fora"/></svg></a></li>
-<li class="ap-item est-bom ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google</span><h3>Nota 4,5 com 46 avaliações</h3><p>Aparece no mapa, com a nota que os clientes deram.</p><span></span></li>
-<li class="ap-item est-medio ap-e" style="--i:5" data-e="1"><span class="ap-rot">Instagram</span><h3>Parado desde outubro de 2025</h3><p>843 seguidores; de 2 a 8 curtidas por post.</p><span></span></li>
-<li class="ap-item est-medio ap-e" style="--i:6" data-e="1"><span class="ap-rot">Facebook</span><h3>Espelho do Instagram</h3><p>Parado junto, e o link ainda leva ao site fora do ar.</p><span></span></li>
+<li class="ap-item tem-alerta est-ruim ap-e" style="--i:3" data-e="1"><span class="ap-rot">Site <span class="ap-alerta"><svg aria-hidden="true"><use href="#i-alerta"/></svg><span class="m">Resolver já</span></span></span><h3>Fora do ar</h3><p>O endereço é seu e está pago até 2028, mas abre uma página de erro do Wix.</p><a class="ap-link" href="https://www.madeireiramartinelli.com.br/" target="_blank" rel="noopener">madeireiramartinelli.<wbr>com.<wbr>br<svg aria-hidden="true"><use href="#i-fora"/></svg></a></li>
+<li class="ap-item est-bom ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google</span><h3><span class="m">46 avaliações,</span> <span class="m">nota 4,5</span></h3><p>Aparece no mapa, com a nota que os clientes deram.</p><span></span></li>
+<li class="ap-item est-medio ap-e" style="--i:5" data-e="1"><span class="ap-rot">Instagram</span><h3><span class="m">Parado desde</span> <span class="m">outubro de 2025</span></h3><p>843 seguidores; de 2 a 8 curtidas por post.</p><span></span></li>
+<li class="ap-item est-medio ap-e" style="--i:6" data-e="1"><span class="ap-rot">Facebook</span><h3><span class="m">Espelho</span> <span class="m">do Instagram</span></h3><p>Parado junto, e o link ainda leva ao site fora do ar.</p><span></span></li>
 </ul>
 </div>
 </section>
 <section class="tela t-barras lado" id="5" data-tela="5" data-fundo="creme" data-etapas="2" aria-label="Tela 5 de 15" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Perfil no Google</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem cuida do seu nome no Google?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Mesma nota da Avanço, com metade das avaliações.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem cuida</span> <span class="m">do seu nome</span> <span class="m">no Google?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Mesma nota</span> <span class="m">da Avanço,</span> <span class="m">com metade</span> <span class="m">das avaliações.</span></h2>
 <p class="ap-texto ap-e" style="--i:3" data-e="2">No mapa, quem tem mais avaliações ganha destaque. <span style="color:var(--alerta)">A última reclamação, de agosto, está sem resposta.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="2">Contagem do Google Maps em 27/11/2026.</p>
 </div><ul class="ap-barras">
 <li class="ap-barra destaque ap-e" style="--i:5"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Madeireira Martinelli</b><small>nota 4,5 · sem resposta desde junho</small></span><span class="ap-barra-valor"><b data-numero="46">46</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.1811"></i></div></li>
 <li class="ap-barra ap-e" style="--i:6" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Avanço Madeiras</b><small>nota 4,5 · mesma região</small></span><span class="ap-barra-valor"><b data-numero="97">97</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.3819"></i></div></li>
-<li class="ap-barra ap-e" style="--i:7" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Madeireira Bom Sucesso</b><small>nota 4,9</small></span><span class="ap-barra-valor"><b data-numero="128">128</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.5039"></i></div></li>
+<li class="ap-barra ap-e" style="--i:7" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b><span class="m">Madeireira</span> <span class="m">Bom Sucesso</span></b><small>nota 4,9</small></span><span class="ap-barra-valor"><b data-numero="128">128</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.5039"></i></div></li>
 <li class="ap-barra ap-e" style="--i:8" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Morumbi Madeiras</b><small>nota 4,0 · 1ª no Maps</small></span><span class="ap-barra-valor"><b data-numero="254">254</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:1.0000"></i></div></li>
 </ul>
 </div>
@@ -553,8 +554,8 @@ p{text-wrap:pretty}
 <section class="tela t-buscas" id="6" data-tela="6" data-fundo="claro" data-etapas="2" aria-label="Tela 6 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Onde o cliente te acha</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem o cliente encontra quando procura o que a Martinelli vende?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Ganha em pergolado. Some em telhado, deck e telhas.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem o cliente encontra</span> <span class="m">quando procura</span> <span class="m">o que a Martinelli vende?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Ganha em pergolado.</span> <span class="m">Some em telhado,</span> <span class="m">deck e telhas.</span></h2>
 <p class="ap-texto ap-e" style="--i:3" data-e="2">O site antigo dizia “especialistas em telhado”. Hoje, quem procura telhado encontra a Avanço, a Bom Sucesso e a Morumbi.</p>
 <ul class="ap-buscas">
 <li class="est-bom ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>pergolado de madeira</b><small>Facebook e Instagram também na primeira página</small></span><span class="ap-selo">1ª no mapa</span></li>
@@ -569,8 +570,8 @@ p{text-wrap:pretty}
 <section class="tela t-identidade" id="7" data-tela="7" data-fundo="creme" data-etapas="4" aria-label="Tela 7 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Nova identidade visual</p>
-<p class="ap-pergunta ap-e" style="--i:1">O cliente reconhece a madeireira só de olhar o perfil?</p>
-<h2 class="ap-e" style="--i:2">A mesma marca, agora modernizada e com cara de madeireira.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O cliente reconhece</span> <span class="m">a madeireira</span> <span class="m">só de olhar o perfil?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">A mesma marca,</span> <span class="m">agora modernizada</span> <span class="m">e com cara</span> <span class="m">de madeireira.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Três caminhos já desenhados a partir do logo de hoje.</p>
 <div class="ap-id-hoje ap-e" style="--i:4"><span>Hoje</span><img src="img/logo_hoje.webp" alt="Logo de hoje da Madeireira Martinelli: MM vermelho numa moldura de casa e o nome em azul" width="325" height="75" draggable="false"></div>
 <ul class="ap-id-caminhos">
@@ -583,8 +584,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia" id="8" data-tela="8" data-fundo="creme" data-etapas="1" aria-label="Tela 8 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Site novo</p>
-<p class="ap-pergunta ap-e" style="--i:1">E quando o cliente clicar em “Site”?</p>
-<h2 class="ap-e" style="--i:2">O endereço de sempre volta, feito para o celular.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">E quando o cliente</span> <span class="m">clicar em “Site”?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">O endereço</span> <span class="m">de sempre volta,</span> <span class="m">feito para o celular.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">O site novo no computador e no celular: botão do WhatsApp sempre à vista e uma página para cada produto.</p>
 <div class="ap-midia" style="--n:1;--soma:1.6000;--leg:calc(0px + 0px + 64px + 0px);--moldura:52px">
 <figure class="ap-fig ap-disp ap-e" style="--i:4" data-e="1"><div class="ap-nav"><img src="img/capa_pc.webp" alt="Primeira tela do site de exemplo da Madeireira Martinelli no computador." width="960" height="600" draggable="false" style="--ar:960/600"></div><div class="ap-cel ap-cel-sobre"><img src="img/capa_cel.webp" alt="A mesma primeira tela no celular, com “Madeira para telhado, telhas, pergolados e decks.” e o botão de orçamento pelo WhatsApp." width="540" height="994" draggable="false"></div></figure>
@@ -594,10 +595,10 @@ p{text-wrap:pretty}
 <section class="tela t-aneis" id="9" data-tela="9" data-fundo="claro" data-etapas="3" aria-label="Tela 9 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">PageSpeed do Google</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quanto tempo o cliente espera antes de ir para o próximo?</p>
-<h2 class="ap-e" style="--i:2" data-e="3">A cidade fica entre 37 e 94. O site novo tira 100.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quanto tempo</span> <span class="m">o cliente espera</span> <span class="m">antes de ir</span> <span class="m">para o próximo?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="3"><span class="m">A cidade fica</span> <span class="m">entre 37 e 94.</span> <span class="m">O site novo tira 100.</span></h2>
 <div class="ap-vel" style="--colunas:2">
-<div class="ap-vel-cartao ap-vel-ranking ap-e" style="--i:3" data-e="1"><p class="ap-vel-nome"><b>Os concorrentes, medidos no mesmo dia</b></p><ul class="ap-mini"><li class="nota-ruim fora"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1"/></svg><b>✕</b><span>Martinelli hoje<small>fora do ar</small></span></li><li class="nota-ruim"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.37"/></svg><b data-numero="37">37</b><span>Avanço Madeiras</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.52"/></svg><b data-numero="52">52</b><span>Alemão Madeiras</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.60"/></svg><b data-numero="60">60</b><span>Madeireira Pantanal</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.94"/></svg><b data-numero="94">94</b><span>Morumbi Madeiras</span></li></ul></div>
+<div class="ap-vel-cartao ap-vel-ranking ap-e" style="--i:3" data-e="1"><p class="ap-vel-nome"><b><span class="m">Os concorrentes,</span> <span class="m">medidos no mesmo dia</span></b></p><ul class="ap-mini"><li class="nota-ruim fora"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1"/></svg><b>✕</b><span>Martinelli hoje<small>fora do ar</small></span></li><li class="nota-ruim"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.37"/></svg><b data-numero="37">37</b><span>Avanço Madeiras</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.52"/></svg><b data-numero="52">52</b><span>Alemão Madeiras</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.60"/></svg><b data-numero="60">60</b><span>Madeireira Pantanal</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.94"/></svg><b data-numero="94">94</b><span>Morumbi Madeiras</span></li></ul></div>
 <div class="ap-vel-col"><div class="ap-vel-cartao destaque ap-e" style="--i:4" data-e="2"><p class="ap-vel-nome"><b>Site novo</b> <small>proposta</small></p><ul class="ap-aneis"><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Desempenho</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Acessibilidade</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Boas práticas</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.66"/></svg><b data-numero="66">66</b><i>*</i><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>1,5 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 100 · 100 · 100 · 66* · <a href="https://pagespeed.web.dev/analysis/https-ativaleads-com-br-martinelli/y32fh1oi40haux44vjgk93?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
 <p class="ap-nota ap-e" style="--i:5" data-e="3">Notas do celular, de 0 a 100 (Google, 25/11/2026).<br>*SEO em 66 porque a proposta está fechada para o Google.</p>
 </div>
@@ -607,8 +608,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia" id="10" data-tela="10" data-fundo="creme" data-etapas="1" aria-label="Tela 10 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Instagram e Facebook</p>
-<p class="ap-pergunta ap-e" style="--i:1">Por que o cliente lembraria da Martinelli na hora de comprar?</p>
-<h2 class="ap-e" style="--i:2">Toda semana, um motivo para o cliente lembrar da Martinelli.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Por que o cliente</span> <span class="m">lembraria da Martinelli</span> <span class="m">na hora de comprar?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Toda semana,</span> <span class="m">um motivo</span> <span class="m">para o cliente lembrar</span> <span class="m">da Martinelli.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Obra entregue, checklist da compra, infográfico e vídeo curto.</p>
 <div class="ap-midia" style="--n:3;--soma:2.1625;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 34px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/post_dof.webp" alt="Post de exemplo: “Madeira nativa? Exija o DOF.”, com o carimbo madeira nativa com DOF e a frase “É a licença do Ibama que acompanha a madeira até a sua obra.”" width="540" height="675" draggable="false" loading="lazy" style="--ar:540/675"></div><figcaption><b>Post</b>Madeira nativa? Exija o DOF.</figcaption></figure>
@@ -620,23 +621,23 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="11" data-tela="11" data-fundo="claro" data-etapas="2" aria-label="Tela 11 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Feito para esta conversa</p>
-<h2 class="ap-e" style="--i:1">Isto a Martinelli já recebeu.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Isto a Martinelli</span> <span class="m">já recebeu.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
-<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Site</span><h3>A primeira tela do site novo</h3><p>Com nota 100 no PageSpeed do Google.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Marca</span><h3>3 caminhos de logo</h3><p>Cada um em fundo claro, escuro e na madeira.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Redes</span><h3>1 post, 1 carrossel e 1 Reel animado</h3><p>Com a cara nova da madeireira.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Diagnóstico</span><h3>46 avaliações, 7 buscas e 5 concorrentes</h3><p>O diagnóstico inicial desta conversa.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Site</span><h3><span class="m">A primeira tela</span> <span class="m">do site novo</span></h3><p>Com nota 100 no PageSpeed do Google.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Marca</span><h3><span class="m">3 caminhos</span> <span class="m">de logo</span></h3><p>Cada um em fundo claro, escuro e na madeira.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Redes</span><h3><span class="m">1 post,</span> <span class="m">1 carrossel</span> <span class="m">e 1 Reel animado</span></h3><p>Com a cara nova da madeireira.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Diagnóstico</span><h3><span class="m">46 avaliações,</span> <span class="m">7 buscas</span> <span class="m">e 5 concorrentes</span></h3><p>O diagnóstico inicial desta conversa.</p><span></span></li>
 </ul>
-<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt">Mas isso é só a ponta do iceberg.</span></p>
+<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt"><span class="m">Mas isso é só</span> <span class="m">a ponta do iceberg.</span></span></p>
 </div>
 </section>
 <section class="tela t-lista" id="12" data-tela="12" data-fundo="escuro" data-etapas="1" aria-label="Tela 12 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">O que fazemos</p>
-<h2 class="ap-e" style="--i:1">Primeiro, o plano. Depois, a execução.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Primeiro, o plano.</span> <span class="m">Depois, a execução.</span></h2>
 <ul class="ap-itens numerados quatro" style="--colunas:4">
 <li class="ap-item destaque ap-e" style="--i:2" data-e="1"><span class="ap-rot"><span class="ap-num">01</span></span><h3>Relatório estratégico</h3><p>A estratégia da madeireira: diagnóstico completo, concorrência, metas para 3, 6 e 12 meses e o plano dos primeiros 90 dias.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3>Site, fotos e perfis</h3><p>Site de volta com uma página por produto, sessão de fotos profissional, Google, Instagram e Facebook repaginados. O WhatsApp da madeireira dentro do CRM: cada conversa vira orçamento no quadro, e a ANA atende 24h por dia.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3><span class="m">Site, fotos</span> <span class="m">e perfis</span></h3><p>Site de volta com uma página por produto, sessão de fotos profissional, Google, Instagram e Facebook repaginados. O WhatsApp da madeireira dentro do CRM: cada conversa vira orçamento no quadro, e a ANA atende 24h por dia.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot"><span class="ap-num">03</span></span><h3>Redes e Google</h3><p>Por semana: 3 Reels, 2 carrosséis e 3 posts no 1º mês; 3 de cada no 2º; 4 de cada a partir do 3º. No Google, todo post também vai para o perfil: 184 no ano.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot"><span class="ap-num">04</span></span><h3>Campanhas</h3><p>No Instagram, no Facebook e no Google Ads, com criativos feitos pela Ativaleads e relatório semanal. A verba é paga pela madeireira direto à Meta e ao Google.</p><span></span></li>
 </ul>
@@ -645,19 +646,19 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="13" data-tela="13" data-fundo="creme" data-etapas="1" aria-label="Tela 13 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Antes de decidir</p>
-<h2 class="ap-e" style="--i:1">Pouco muda na rotina, e nada prende a madeireira.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Pouco muda na rotina,</span> <span class="m">e nada prende</span> <span class="m">a madeireira.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
-<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Indicação</span><h3>“Meu cliente vem por indicação.”</h3><p>A indicação continua sendo ouro. Só que, se o cliente indicado procurar o nome no Google, o primeiro link abre a página fora do ar.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3>“Já postamos e não deu nada.”</h3><p>Faltou rotina: 8 posts em 3 semanas e depois 13 meses de silêncio. E post solto não vende telhado. Obra entregue e orçamento pelo WhatsApp vendem, toda semana.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Tempo</span><h3>“Não tenho tempo para isso.”</h3><p>Você cuida da madeireira, a gente cuida do resto. Da sua parte, só os acessos e o “ok” no material.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Risco</span><h3>“E se não der certo?”</h3><p>Sem fidelidade. Toda semana você vê no relatório o que andou e decide se a gente continua.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Indicação</span><h3><span class="m">“Aqui é tudo</span> <span class="m">indicação.”</span></h3><p>A indicação continua sendo ouro. Só que, se o cliente indicado procurar o nome no Google, o primeiro link abre a página fora do ar.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3><span class="m">“Já postamos</span> <span class="m">e não deu nada.”</span></h3><p>Faltou rotina: 8 posts em 3 semanas e depois 13 meses de silêncio. E post solto não vende telhado. Obra entregue e orçamento pelo WhatsApp vendem, toda semana.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Tempo</span><h3><span class="m">“Não tenho</span> <span class="m">tempo para isso.”</span></h3><p>Você cuida da madeireira, a gente cuida do resto. Da sua parte, só os acessos e o “ok” no material.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Risco</span><h3><span class="m">“E se</span> <span class="m">não der certo?”</span></h3><p>Sem fidelidade. Toda semana você vê no relatório o que andou e decide se a gente continua.</p><span></span></li>
 </ul>
 </div>
 </section>
 <section class="tela t-passos" id="14" data-tela="14" data-fundo="claro" data-etapas="4" aria-label="Tela 14 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Próximos passos</p>
-<h2 class="ap-e" style="--i:1">Implantação pronta em até 15 dias depois das fotos.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Implantação pronta</span> <span class="m">em até 15 dias</span> <span class="m">depois das fotos.</span></h2>
 <ol class="ap-passos" style="--n:4">
 <li class="ap-e" style="--i:2" data-e="1"><span class="ap-ps-n" aria-hidden="true">1</span><span class="ap-ps-t">Conversa para escolher o pacote e por onde começar.</span></li>
 <li class="ap-e" style="--i:3" data-e="2"><span class="ap-ps-n" aria-hidden="true">2</span><span class="ap-ps-t">Relatório estratégico apresentado em reunião.</span></li>
@@ -669,7 +670,7 @@ p{text-wrap:pretty}
 <section class="tela tela-fim" id="15" data-tela="15" data-fundo="escuro" aria-label="Tela 15 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Madeireira Martinelli</p>
-<h2 class="ap-e" style="--i:1">Quer a Martinelli na cotação?</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Quer a Martinelli</span> <span class="m">na cotação?</span></h2>
 <p class="ap-texto ap-e" style="--i:2">Quem compra madeira cota em várias lojas, e hoje quem aparece no Google é a Avanço, a Bom Sucesso e a Morumbi. Do site ao relatório semanal, a gente cuida de tudo. Da sua parte, é só decidir por onde começar.</p>
 </div>
 <footer class="rodape-padrao"><div class="rodape-padrao-fim"><a href="https://ativaleads.com.br/ativaleads/" aria-label="Ativaleads"><img src="img/ativaleads-2026-branco-300.webp" alt="Ativaleads" width="300" height="49" loading="lazy"></a><div class="rodape-padrao-textos"><p class="rodape-padrao-prop">Proposta para Madeireira Martinelli · novembro de 2026</p><p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p></div></div></footer>
@@ -692,6 +693,7 @@ telas.forEach(function(t, k){
 var b = d.createElement("button"); b.type = "button"; b.setAttribute("aria-label", "Tela " + (k + 1) + " de " + n);
 b.addEventListener("click", function(){ if (k !== i) { empurra = true; vai(k); } }); pontos.appendChild(b);
 });
+
 function reels(k){
 telas.forEach(function(t, j){
 [].forEach.call(t.querySelectorAll("[data-reel]"), function(q){
@@ -701,6 +703,14 @@ else if (j !== k && f) q.removeChild(f);
 });
 });
 }
+
+
+
+
+
+
+
+
 var EXPO = "cubic-bezier(.16,1,.3,1)", MOLA = "cubic-bezier(.34,1.56,.64,1)", SUAVE = "cubic-bezier(.65,0,.35,1)", DADO = "cubic-bezier(.35,.1,.35,1)";
 var relogios = [];
 function depois(ms, f){ relogios.push(setTimeout(f, ms)); }
@@ -709,9 +719,12 @@ function restaura1(b){ if (b.hasAttribute("data-txt")) { b.textContent = b.getAt
 function restaura(raiz){ [].forEach.call((raiz || d).querySelectorAll("[data-txt]"), restaura1); }
 function limpa(){ relogios.forEach(clearTimeout); relogios = []; }
 function oculto(el){ return !!el.closest("[data-e]:not(.ap-revelado)"); }
+
 function pulsa(el, ms, s){ if (!el) return; depois(ms, function(){ var b = getComputedStyle(el).transform; b = b === "none" ? "" : b + " ";
 el.animate([{ transform: b + "scale(1)" }, { transform: b + "scale(" + (s || 1.06) + ")" }, { transform: b + "scale(1)" }], { duration: 300, easing: "ease-out" }); }); }
+
 function entra(el, ms, dy, dur){ anim(el, [{ opacity: 0, transform: "translateY(" + (dy == null ? 18 : dy) + "px)" }, { opacity: 1, transform: "none" }], { duration: dur || 650, delay: ms || 0, easing: EXPO }); }
+
 function contar(b, dur, atraso){
 var fim = +b.getAttribute("data-numero"); if (!fim) return;
 if (!b.hasAttribute("data-txt")) b.setAttribute("data-txt", b.textContent);
@@ -721,6 +734,7 @@ var p = Math.max(0, Math.min(1, (ts - t0) / dur)); p = 1 - Math.pow(1 - p, 2.2);
 b.textContent = Math.round(fim * p).toLocaleString("pt-BR"); if (p < 1) requestAnimationFrame(passo); else restaura1(b); }
 requestAnimationFrame(passo);
 }
+
 function dados(el, atraso){
 atraso = atraso || 0;
 [].forEach.call(el.querySelectorAll(".ap-barra-trilho i"), function(f){
@@ -735,6 +749,7 @@ anim(c, [{ strokeDashoffset: 150.8 }, { strokeDashoffset: 150.8 * (1 - p) }], { 
 var b = li.querySelector("[data-numero]"); if (b) contar(b, dur, at);
 });
 }
+
 function heroi(b, ms){
 if (!b) return 0; var txt = b.getAttribute("data-txt") || b.textContent; ms = ms || 0;
 b.setAttribute("data-txt", txt); b.setAttribute("aria-label", txt);
@@ -749,6 +764,7 @@ function checks(el, at){
 [].forEach.call(el.querySelectorAll(".ap-checks li"), function(li, k){ entra(li, at + k * 110, 12, 600);
 var u = li.querySelector("use"); if (u) anim(u, [{ strokeDashoffset: 20 }, { strokeDashoffset: 0 }], { duration: 380, delay: at + 140 + k * 110, easing: "ease-out" }); });
 }
+
 function entrou(t, base){
 var tit = [].filter.call(t.querySelectorAll(".ap-chapeu, .ap-pergunta, h1, h2"), function(e){ return !e.closest("[data-e]"); });
 var at = base;
@@ -757,6 +773,7 @@ t._vt = false;
 var bl = [].filter.call(t.querySelectorAll(".ap-e"), function(e){ return tit.indexOf(e) < 0 && !oculto(e) && !(e.parentElement && e.parentElement.closest(".ap-e")); });
 bl.forEach(function(e, k){ entra(e, at + k * 90); dados(e, at + 150 + k * 90); });
 }
+
 function regua(t, fase){
 var r = t.querySelector(".ap-regua"); if (!r) return;
 var lim = parseFloat(r.style.getPropertyValue("--lim")) || .6, tri = r.querySelector(".ap-regua-trilho"), W = tri.getBoundingClientRect().width;
@@ -782,6 +799,7 @@ else { rot.textContent = fase === 1 ? "R$ " + teto.toLocaleString("pt-BR") : rot
 requestAnimationFrame(passo);
 if (fase === 1) { entra(r.querySelector(".ap-regua-legenda .dentro"), at + D - 200, 8, 500); pulsa(r.querySelector(".ap-regua-marcas .m1"), at + D - 120, 1.15); }
 }
+
 function finaliza(t){
 if (t.getAnimations) t.getAnimations({ subtree: true }).forEach(function(a){ if (a.effect && a.effect.target === t) return; try { a.finish(); } catch (x) { a.cancel(); } });
 restaura(t);
@@ -789,6 +807,7 @@ restaura(t);
 [].forEach.call(t.querySelectorAll(".ap-regua-trilho i, .ap-regua-pino"), function(x){ x.style.transform = ""; x.classList.remove("dir"); });
 [].forEach.call(t.querySelectorAll(".ap-regua-pino b[data-final]"), function(b){ b.textContent = b.getAttribute("data-final"); });
 }
+
 function combinado(t, el){
 var outros = [].slice.call(t.querySelectorAll(".ap-pacote:not(.destaque)")), lis = el.querySelectorAll(".ap-checks li");
 [].forEach.call(lis, function(li, k){
@@ -800,6 +819,7 @@ if (de) { var op = getComputedStyle(de).opacity; anim(de, [{ boxShadow: "0 0 0 0
 });
 var deEl = el.querySelector(".ap-pc-de"); if (deEl && deEl.textContent) entra(deEl, 450 + lis.length * 320, 8, 600);
 }
+
 var revela = {
 "t-preco": function(t, els){
 els.forEach(function(el){
@@ -807,6 +827,7 @@ if (el.classList.contains("ap-bloco")) {
 entra(el, 0, 40, 800); entra(el.querySelector("h2, h3"), 120, 16, 700); entra(el.querySelector(".ap-bloco-sub"), 220, 10, 600);
 checks(el, 330);
 } else if (el.classList.contains("ap-preco-cartao")) {
+
 anim(el, [{ opacity: 0, transform: "scale(.9)" }, { opacity: 1, transform: "none" }], { duration: 750, easing: MOLA });
 entra(el.querySelector(".ap-preco-rot"), 200, 10, 600);
 var f = heroi(el.querySelector(".ap-preco-valor b"), 380);
@@ -824,6 +845,7 @@ entra(pts[1], 1300, 10, 600);
 "t-pacotes": function(t, els){
 els.forEach(function(el){
 if (el.classList.contains("ap-pc-valor")) {
+
 var card = el.closest(".ap-pacote"), s = card && card.querySelector(".ap-pc-de s");
 if (s) try { s.animate([{ transform: "scaleX(0)" }, { transform: "none" }], { pseudoElement: "::after", duration: 550, easing: EXPO, fill: "backwards" }); } catch (x) {}
 var f = heroi(el.querySelector("b"), 450); entra(el.querySelector("small"), f - 500, 8, 500);
@@ -836,6 +858,7 @@ else { heroi(el.querySelector(".ap-pc-valor b"), 300); entra(el.querySelector(".
 }
 });
 },
+
 "t-passos": function(t, els){
 var vertical = !matchMedia("(min-width:860px)").matches;
 els.forEach(function(li){
@@ -863,6 +886,7 @@ pulsa(el.querySelector(".ap-rs-linha.destaque"), 1100, 1.03);
 });
 }
 };
+
 function iceberg(t, el){
 var ul = t.querySelector(".ap-itens");
 if (ul) anim(ul, [{ transform: "none" }, { transform: "translateY(-12px) scale(.97)", offset: .45 }, { transform: "none" }], { duration: 1300, easing: SUAVE, fill: "none" });
@@ -870,6 +894,7 @@ anim(el.querySelector(".ap-fecho-linha"), [{ transform: "scaleX(0)" }, { transfo
 anim(el, [{ clipPath: "inset(0 0 100% 0 round 10px)" }, { clipPath: "inset(0 0 0 0 round 10px)" }], { duration: 900, delay: 350, easing: EXPO });
 palavras(el.querySelector(".ap-fecho-txt"), 600);
 }
+
 function palavras(tx, at){
 if (!tx || tx.hasAttribute("data-html")) return;
 var txt = tx.textContent.trim(); tx.setAttribute("data-html", tx.innerHTML); tx.setAttribute("aria-label", txt);
@@ -878,6 +903,7 @@ var ws = tx.querySelectorAll(".ap-dig");
 [].forEach.call(ws, function(w, k){ w.animate([{ transform: "translateY(110%)" }, { transform: "none" }], { duration: 850, delay: at + k * 70, easing: EXPO, fill: "backwards" }); });
 depois(at + ws.length * 70 + 900, function(){ restauraHtml(tx); });
 }
+
 function carimbo(t, el){
 anim(el, [{ opacity: 0, transform: "scale(2.3) rotate(-7deg)" }, { opacity: 1, transform: "scale(.95) rotate(1deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 560, delay: 80, easing: "cubic-bezier(.5,0,.6,1)" });
 anim(t.querySelector(".ap-miolo"), [{ transform: "none" }, { transform: "translateY(4px)", offset: .3 }, { transform: "translateY(-1px)", offset: .65 }, { transform: "none" }], { duration: 280, delay: 420, fill: "none" });
@@ -887,6 +913,7 @@ function geral(t, els){ els.forEach(function(el, j){
 if (el.classList.contains("ap-fecho")) return iceberg(t, el);
 if (el.classList.contains("ap-abre-destaque")) { carimbo(t, el); return; }
 if (el.classList.contains("ap-depois")) {
+
 entra(el.querySelector(".ap-nav"), 0, 24, 700);
 var cel = el.querySelector(".ap-cel-sobre");
 anim(cel, [{ opacity: 0, transform: "translateY(40px) scale(.85)" }, { opacity: 1, transform: "none" }], { duration: 800, delay: 380, easing: MOLA });
@@ -897,6 +924,7 @@ entra(el, j * 90); dados(el, 180 + j * 90);
 }); }
 function nEt(t){ return +t.getAttribute("data-etapas") || 0; }
 function et(t){ return +t.getAttribute("data-etapa") || 0; }
+
 function poeEtapa(t, e, animar){
 var tot = nEt(t); e = Math.max(0, Math.min(tot, e)); t.setAttribute("data-etapa", e);
 var novos = [];
@@ -907,21 +935,28 @@ if (e > 0 && e < tot) t.setAttribute("data-meio", ""); else t.removeAttribute("d
 if (e >= tot) t.setAttribute("data-completa", ""); else t.removeAttribute("data-completa");
 if (!animar) finaliza(t);
 else if (novos.length) {
+
 rolaAte(t, novos[0]);
 if (!reduz.matches && t.animate) { var f = null; for (var c in revela) if (t.classList.contains(c)) f = revela[c]; (f || geral)(t, novos); }
 }
 botoes();
 }
+
 function rolaAte(t, alvo){
 var tr = t.getBoundingClientRect(), r = alvo.getBoundingClientRect(), pe = Math.min(tr.bottom, ctl ? ctl.getBoundingClientRect().top : innerHeight);
 var modo = reduz.matches ? "auto" : "smooth";
 if (r.bottom > pe - 8) t.scrollBy({ top: Math.min(r.top - tr.top - 12, r.bottom - pe + 24), behavior: modo });
+
+
+
+
 else if (alvo.matches("h1, h2") && t.scrollTop > 0) t.scrollTo({ top: 0, behavior: modo });
 else if (r.top < tr.top + 8) t.scrollBy({ top: r.top - tr.top - 12, behavior: modo });
 }
 function botoes(){ if (i < 0) return; var t = telas[i], tot = nEt(t), e = et(t), fimDe = i === n - 1 && e >= tot;
 if (fimDe && d.activeElement === prox) ant.focus();
 some(ant, i === 0); some(prox, fimDe);
+
 [].forEach.call(pontos.children, function(b, j){ b.style.setProperty("--prog", j === i && tot ? e / tot : 1); }); }
 function avanca(){ if (ocupado) return; var t = telas[i]; if (et(t) < nEt(t)) { poeEtapa(t, et(t) + 1, true); marca(); } else if (i < n - 1) { empurra = true; vai(i + 1); } }
 function daHash(){ var k = parseInt((location.hash || "").slice(1), 10); return k >= 1 && k <= n ? k - 1 : 0; }
@@ -929,6 +964,7 @@ function some(b, sim){ b.setAttribute("aria-hidden", sim ? "true" : "false"); b.
 function mostra(t){ t.classList.add("ap-vis"); t.inert = false; t.setAttribute("aria-hidden", "false"); }
 function esconde(t){ t.classList.remove("ap-vis", "ap-cima"); t.inert = true; t.setAttribute("aria-hidden", "true"); }
 function solta(t){ t.getAnimations().forEach(function(a){ if (a.effect && a.effect.target === t) a.cancel(); }); }
+
 var NOMES = [[".ap-chapeu", "ap-vt-chapeu"], [".ap-pergunta", "ap-vt-perg"], ["h1, h2", "ap-vt-tit"]];
 function nomeia(t, sim){ NOMES.forEach(function(p){ var e = [].filter.call(t.querySelectorAll(p[0]), function(x){ return !x.closest("[data-e]"); })[0]; if (e) e.style.viewTransitionName = sim ? p[1] : ""; }); }
 function troca(de, para, frente, entra){
@@ -944,6 +980,7 @@ var a = anim(para, [{ opacity: 0, transform: "translateX(" + (frente ? 24 : -24)
 entra();
 return a.finished.then(function(){ esconde(de); solta(de); para.classList.remove("ap-cima"); });
 }
+
 var comHash = /^#\d+$/.test(location.hash);
 function vai(k, semAnimar){
 k = Math.max(0, Math.min(n - 1, k));
@@ -952,9 +989,12 @@ var frente = i < 0 ? !comHash : k > i;
 var de = i < 0 ? null : telas[i], para = telas[k]; i = k;
 limpa(); if (de) { finaliza(de); soltaToques(de); }
 para.classList.add("ap-entrou");
+
 para.scrollTop = 0;
 poeEtapa(para, frente ? 0 : nEt(para), false);
 telas.forEach(function(t){ if (t !== para && t !== de) esconde(t); t.inert = t !== para; t.setAttribute("aria-hidden", t === para ? "false" : "true"); });
+
+
 if (!de || semAnimar || reduz.matches) { if (de) esconde(de); mostra(para); }
 else {
 ocupado = true;
@@ -984,6 +1024,7 @@ else if (k === "End") { e.preventDefault(); empurra = true; vai(n - 1); }
 });
 window.addEventListener("popstate", function(){ var k = daHash(); if (k !== i) vai(k); });
 window.addEventListener("hashchange", function(){ var k = daHash(); if (k !== i) vai(k); });
+
 function num(el){ return +((el && el.getAttribute("data-numero")) || 0); }
 function soltaToques(t){
 [].forEach.call(t.querySelectorAll(".ap-sel"), function(x){ x.classList.remove("ap-sel"); });
@@ -997,6 +1038,7 @@ function liga(sel, f){ [].forEach.call(trilho.querySelectorAll(sel), function(el
 el.addEventListener("click", function(ev){ var t = el.closest(".tela"); if (oculto(el) || !t.hasAttribute("data-completa") || ev.target.closest("a")) return; f(el, t); });
 }); }
 function dica(alvo, txt, dentro){ if (!alvo) return; var p = d.createElement("p"); p.className = "ap-dica"; p.textContent = txt; if (dentro) alvo.appendChild(p); else alvo.after(p); }
+
 [].forEach.call(trilho.querySelectorAll(".ap-barras"), function(ul){
 if (!ul.querySelector(".ap-barra.destaque") || !ul.querySelector(".ap-barra:not(.destaque) [data-numero]")) return;
 ul.classList.add("ap-toca");
@@ -1018,6 +1060,7 @@ sub.textContent = Math.abs(dif).toLocaleString("pt-BR") + (un ? " " + un : "") +
 anim(sub, [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 400, easing: EXPO }); }
 rolaAte(t, li);
 });
+
 [].forEach.call(trilho.querySelectorAll(".t-aneis"), function(t){
 var card = t.querySelector(".ap-vel-cartao.destaque"), hoje = t.querySelector(".ap-mini li.fora");
 if (!card || !hoje || !card.querySelector(".ap-aneis")) return;
@@ -1038,6 +1081,7 @@ if (reduz.matches) return;
 if (k === 0) anim(fora, [{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 450, easing: EXPO }); else dados(card, 0);
 }); });
 });
+
 [].forEach.call(trilho.querySelectorAll(".ap-pacotes[data-base]"), function(ul){ ul.classList.add("ap-toca"); dica(ul, "Toque num pacote para ver o total."); });
 liga(".ap-toca .ap-pacote", function(c, t){
 var ul = c.parentNode, sel = c.classList.contains("ap-sel"), r = t.querySelector(".ap-resumo-toque");
@@ -1056,6 +1100,8 @@ if (!reduz.matches) anim(r, novo ? [{ opacity: 0, transform: "translateY(12px)" 
 rolaAte(t, r);
 });
 var bloqueiaClique = false;
+
+
 [].forEach.call(trilho.querySelectorAll("[data-visor]"), function(v){
 var ims = [].slice.call(v.querySelectorAll("img")), q = ims.length, k = 0;
 var ctl = d.createElement("div"); ctl.className = "ap-visor-ctl";
@@ -1063,6 +1109,7 @@ ctl.innerHTML = '<button type="button" class="ap-visor-seta" aria-label="Tela an
 v.after(ctl);
 var bts = ctl.querySelectorAll("button"), pts = ctl.querySelector(".ap-visor-pontos");
 ims.forEach(function(){ pts.appendChild(d.createElement("i")); });
+
 var esconde0 = null;
 function vis(js){ ims.forEach(function(im, j){ im.style.visibility = js.indexOf(j) >= 0 ? "visible" : "hidden"; }); }
 function poe(x, mexe){
@@ -1091,6 +1138,8 @@ if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); e.sto
 }); });
 poe(0, false);
 });
+
+
 var ampla = d.createElement("dialog"); ampla.className = "ap-ampla"; ampla.setAttribute("aria-label", "Imagem ampliada");
 var amplaImg = d.createElement("img"); amplaImg.alt = "";
 var fecha = d.createElement("button"); fecha.type = "button"; fecha.textContent = "Fechar";
@@ -1105,6 +1154,7 @@ function abre(){ amplaImg.src = im.currentSrc || im.src; amplaImg.alt = im.alt |
 im.addEventListener("click", function(e){ if (bloqueiaClique) return; e.stopPropagation(); abre(); });
 im.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abre(); } });
 });
+
 function marca(){
 var t = telas[i]; if (!t) return;
 var mais = t.scrollHeight - t.clientHeight - t.scrollTop > 4;

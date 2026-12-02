@@ -203,6 +203,7 @@ p{text-wrap:pretty}
 .ap-barra-trilho i{display:block;height:100%;border-radius:5px;background:var(--acento-t);transform-origin:left center;transform:scaleX(var(--v))}
 [data-fundo="escuro"] .ap-barra-trilho i{background:var(--acento)}
 .ap-barra[class*="est-"] .ap-barra-trilho i{background:var(--est)}
+.ap-barra.destaque[class*="est-"]{border-color:var(--est)}
 .ap-vel{display:grid;gap:clamp(8px,1.4svh,16px);margin-top:var(--respiro)}
 .ap-vel-cartao{background:var(--cartao);border:1px solid var(--linha);border-radius:8px;padding:clamp(10px,1.8svh,20px) 16px}
 .ap-vel-cartao.destaque{border:2px solid var(--acento-t)}
@@ -717,12 +718,12 @@ p{text-wrap:pretty}
 .tela:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--acento-t)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--escuro-texto)}
 @media (min-width:860px){
-.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:30ch;margin-bottom:calc(var(--respiro)*.6)}
+.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:min(42ch,100%);margin-bottom:calc(var(--respiro)*.6)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) .ap-pergunta{color:var(--escuro-texto)}
-.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:46ch}
+.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:min(74ch,100%)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) h2,.tela[data-fundo="escuro"]:has(.ap-pergunta) h1.ap-h2{color:var(--escuro-texto)}
-.tela h2,.tela h1.ap-h2{max-width:34ch}
-.tela h1{max-width:20ch}
+.tela h2,.tela h1.ap-h2{max-width:min(46ch,100%)}
+.tela h1{max-width:min(26ch,100%)}
 }
 @media (max-height:640px){
 .js .tela{padding-top:12px;padding-bottom:12px}
@@ -883,17 +884,17 @@ p{text-wrap:pretty}
 <section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" data-etapas="2" aria-label="Tela 1 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Madeireira Martinelli</p>
-<h1 class="ap-e" style="--i:1">Quem procura telhado ainda encontra a Avanço!</h1>
+<h1 class="ap-e" style="--i:1"><span class="m">Quem procura</span> <span class="m">telhado ainda</span> <span class="m">encontra a Avanço!</span></h1>
 <p class="ap-texto ap-e" style="--i:2" data-e="1">Quem procura “madeira para telhado” no Google encontra três concorrentes: Avanço, Bom Sucesso e Morumbi. A Martinelli não aparece. Quem procura “Madeireira Martinelli” clica no primeiro link e cai numa página de <b style="background:var(--alerta);color:#fff;padding:.05em .35em;border-radius:5px;font-weight:800;letter-spacing:.04em">ERRO</b>. E o Instagram está parado desde outubro de 2025.</p>
-<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2">Hoje a gente mostra o que muda isso.</p>
+<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2"><span class="m">Hoje a gente mostra</span> <span class="m">o que muda isso.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="1">Primeira página do Google em São José dos Campos, 27/11/2026.</p>
 </div>
 </section>
 <section class="tela t-semana" id="2" data-tela="2" data-fundo="claro" data-etapas="2" aria-label="Tela 2 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">A entrega</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que a Martinelli recebe todo mês?</p>
-<h2 class="ap-e" style="--i:2">Treze meses sem postar. Já no 1º mês, 32 peças.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que a Martinelli</span> <span class="m">recebe todo mês?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Treze meses</span> <span class="m">sem postar.</span> <span class="m">Já no 1º mês,</span> <span class="m">32 peças.</span></h2>
 <div class="ap-se lado">
 <ul class="ap-se-leg"><li><i class="ap-se-q reel"></i>Reel</li><li><i class="ap-se-q carrossel"></i>Carrossel</li><li><i class="ap-se-q post"></i>Post, também no Google</li></ul>
 <div class="ap-se-tres" data-e="1"><div class="ap-se-cal"><p class="ap-se-mrot"><b>1º mês</b><small>32 peças nas redes · 12 também no Google</small></p><ol class="ap-se-ini" aria-hidden="true"><li>S</li><li>T</li><li>Q</li><li>Q</li><li>S</li><li>S</li><li>D</li></ol><div class="ap-se-grade" role="img" aria-label="1º mês: 12 Reels, 8 carrosséis e 12 posts no mês"><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol></div></div><div class="ap-se-cal"><p class="ap-se-mrot"><b>2º mês</b><small>36 peças nas redes · 12 também no Google</small></p><ol class="ap-se-ini" aria-hidden="true"><li>S</li><li>T</li><li>Q</li><li>Q</li><li>S</li><li>S</li><li>D</li></ol><div class="ap-se-grade" role="img" aria-label="2º mês: 12 Reels, 12 carrosséis e 12 posts no mês"><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol></div></div><div class="ap-se-cal"><p class="ap-se-mrot"><b>Do 3º mês em diante</b><small>48 peças nas redes · 16 também no Google</small></p><ol class="ap-se-ini" aria-hidden="true"><li>S</li><li>T</li><li>Q</li><li>Q</li><li>S</li><li>S</li><li>D</li></ol><div class="ap-se-grade" role="img" aria-label="Do 3º mês em diante: 16 Reels, 16 carrosséis e 16 posts no mês"><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol></div></div></div>
@@ -905,8 +906,8 @@ p{text-wrap:pretty}
 <section class="tela t-preco" id="3" data-tela="3" data-fundo="creme" data-etapas="3" aria-label="Tela 3 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">O plano</p>
-<p class="ap-pergunta ap-e" style="--i:1">Por onde a gente começa?</p>
-<h2 class="ap-e" style="--i:2">Antes de postar, a gente descobre por que a Avanço aparece e a Martinelli não.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Por onde</span> <span class="m">a gente começa?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Antes de postar,</span> <span class="m">a gente descobre</span> <span class="m">por que a Avanço aparece</span> <span class="m">e a Martinelli não.</span></h2>
 <div class="ap-preco sem-preco">
 <div class="ap-bloco destaque" data-e="1"><h3>Relatório estratégico</h3><p class="ap-bloco-sub">apresentado em reunião</p><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>As buscas que valem venda: telha, madeireira e pergolado, de 100 a 1 mil por mês cada</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Google Shopping sem loja virtual: telha com preço e estoque no Google, a partir do PDV de vocês. Nenhuma concorrente medida mostra preço on-line</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Os concorrentes por dentro: quem aparece onde, com que nota, e onde sobra espaço</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Quem aparece no conteúdo: o Ettore, a equipe ou a loja e as obras</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Metas de 3, 6 e 12 meses e o plano dos primeiros 90 dias</span></li></ul></div>
 <div class="ap-bloco" data-e="2"><h3>Implantação</h3><p class="ap-bloco-sub">feita uma vez</p><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Site de volta no endereço de sempre, uma página por produto</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Sessão de fotos profissional</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Google, Instagram e Facebook repaginados</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>O WhatsApp da madeireira dentro do CRM: cada conversa vira orçamento no quadro, e a ANA atende 24h por dia</span></li></ul></div>
@@ -918,30 +919,30 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="4" data-tela="4" data-fundo="claro" data-etapas="2" aria-label="Tela 4 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">As campanhas</p>
-<p class="ap-pergunta ap-e" style="--i:1">E quem ainda não conhece a Martinelli?</p>
-<h2 class="ap-e" style="--i:2">Tem concorrente pagando para aparecer na sua busca. A Martinelli entra no jogo.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">E quem ainda</span> <span class="m">não conhece a Martinelli?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Tem concorrente pagando</span> <span class="m">para aparecer</span> <span class="m">na sua busca.</span> <span class="m">A Martinelli</span> <span class="m">entra no jogo.</span></h2>
 <ul class="ap-pilulas"><li class="ap-e" style="--i:3">4 criativos novos por mês, feitos pela Ativaleads</li><li class="ap-e" style="--i:4">Ajuste toda semana</li><li class="ap-e" style="--i:5">Campanha nova no ar em até uma semana</li></ul>
 <ul class="ap-itens numerados com-anuncio" style="--colunas:3">
-<li class="ap-item ap-e" style="--i:6" data-e="1"><div class="ap-mock ap-mock-feed" aria-hidden="true"><div class="ap-mk-top"><i></i><span><b>Martinelli</b><small>Patrocinado</small></span></div><div class="ap-mk-img">Telhado novo?</div><div class="ap-mk-bt">Enviar mensagem<span>›</span></div></div><span class="ap-rot"><span class="ap-num">01</span></span><h3>Anúncio que vira conversa</h3><p>Viu no Instagram, chamou no WhatsApp.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:6" data-e="1"><div class="ap-mock ap-mock-feed" aria-hidden="true"><div class="ap-mk-top"><i></i><span><b>Martinelli</b><small>Patrocinado</small></span></div><div class="ap-mk-img">Telhado novo?</div><div class="ap-mk-bt">Enviar mensagem<span>›</span></div></div><span class="ap-rot"><span class="ap-num">01</span></span><h3><span class="m">Anúncio que</span> <span class="m">vira conversa</span></h3><p>Viu no Instagram, chamou no WhatsApp.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:7" data-e="1"><div class="ap-mock ap-mock-story" aria-hidden="true"><div class="ap-mk-barra"><i></i></div><span>Ainda pensando no telhado?</span><em>Chamar no WhatsApp</em></div><span class="ap-rot"><span class="ap-num">02</span></span><h3>Segunda chance</h3><p>Volta para quem viu e não chamou.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:8" data-e="1"><div class="ap-mock ap-mock-google" aria-hidden="true"><div class="ap-mk-busca">telha</div><small>Patrocinado</small><b>Madeireira Martinelli: telhas e madeira</b><span>Orçamento pelo WhatsApp</span><em>Ligar</em></div><span class="ap-rot"><span class="ap-num">03</span></span><h3>Anúncio no Google</h3><p>Digitou “telha”, achou a Martinelli.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:8" data-e="1"><div class="ap-mock ap-mock-google" aria-hidden="true"><div class="ap-mk-busca">telha</div><small>Patrocinado</small><b>Madeireira Martinelli: telhas e madeira</b><span>Orçamento pelo WhatsApp</span><em>Ligar</em></div><span class="ap-rot"><span class="ap-num">03</span></span><h3><span class="m">Anúncio</span> <span class="m">no Google</span></h3><p>Digitou “telha”, achou a Martinelli.</p><span></span></li>
 </ul>
-<p class="ap-fecho ap-e" style="--i:9" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt">Sem verba, campanha nenhuma funciona.</span><span class="ap-fecho-sub">Com R$ 1.500 por mês: cerca de R$ 1.100 na Meta e R$ 400 no Google. Com R$ 2.500, entra a terceira campanha.</span></p>
+<p class="ap-fecho ap-e" style="--i:9" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt"><span class="m">Sem verba, campanha</span> <span class="m">nenhuma funciona.</span></span><span class="ap-fecho-sub">Com R$ 1.500 por mês: cerca de R$ 1.100 na Meta e R$ 400 no Google. Com R$ 2.500, entra a terceira campanha.</span></p>
 <p class="ap-nota ap-e" style="--i:10">Anúncios ilustrativos. Divisão estimada pela Ativaleads. A verba é paga pela madeireira direto à Meta e ao Google.</p>
 </div>
 </section>
 <section class="tela t-pausa" id="5" data-tela="5" data-fundo="escuro" data-etapas="1" aria-label="Tela 5 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Antes do número</p>
-<h2 class="ap-e" style="--i:1">Quanto vale um telhado que foi para a Avanço, a Bom Sucesso ou a Morumbi?</h2>
-<p class="ap-texto ap-e" style="--i:2" data-e="1">Agora multiplica por 12.</p>
+<h2 class="ap-e" style="--i:1"><span class="m">Quanto vale</span> <span class="m">um telhado</span> <span class="m">que foi</span> <span class="m">para a Avanço,</span> <span class="m">a Bom Sucesso</span> <span class="m">ou a Morumbi?</span></h2>
+<p class="ap-texto ap-e" style="--i:2" data-e="1"><span class="m">Agora multiplica</span> <span class="m">por 12.</span></p>
 </div>
 </section>
 <section class="tela t-pacotes" id="6" data-tela="6" data-fundo="claro" data-etapas="6" aria-label="Tela 6 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">O investimento</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quanto custa tudo isso?</p>
-<h2 class="ap-e" style="--i:2">Implantação uma vez e um pacote por mês.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quanto custa</span> <span class="m">tudo isso?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Implantação uma vez</span> <span class="m">e um pacote por mês.</span></h2>
 <div class="ap-pc-base com-itens" data-e="1"><p class="ap-pc-base-nome"><b>Implantação</b><small>uma vez</small></p><div class="ap-pc-preco"><p class="ap-pc-valor" data-e="2"><b>R$ 4.997</b></p></div><ul class="ap-pc-base-itens"><li>Relatório estratégico</li><li>Site novo</li><li>Sessão de fotos</li><li>Google, Instagram e Facebook repaginados</li><li>CRM com WhatsApp e a ANA atendendo 24h por dia</li></ul></div>
 <ul class="ap-pacotes" style="--colunas:3">
 <li class="ap-pacote" data-e="3"><span class="ap-pc-selo vazio" aria-hidden="true">.</span><h3>Gestão de redes sociais</h3><p class="ap-pc-sub">a semana desenhada e o Google</p><div class="ap-pc-preco"><p class="ap-pc-de"></p><p class="ap-pc-valor"><b>R$ 1.497</b><small>/mês</small></p></div><ul class="ap-checks"></ul></li>
@@ -954,7 +955,7 @@ p{text-wrap:pretty}
 <section class="tela t-palco" id="7" data-tela="7" data-fundo="escuro" data-etapas="8" aria-label="Tela 7 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Só para a Martinelli</p>
-<h2 class="ap-e" style="--i:1" data-e="6">A Martinelli fica com qual?</h2>
+<h2 class="ap-e" style="--i:1" data-e="6"><span class="m">A Martinelli</span> <span class="m">fica com qual?</span></h2>
 <div class="ap-pal-cena">
 <p class="ap-pal-selos"><span class="ap-rs-camada ap-pal-selo" data-e="2">Fundador</span> <span class="ap-rs-camada ap-pal-selo" data-e="3" data-fx="clarao">+&nbsp;Black Friday</span> <span class="ap-rs-camada ap-pal-selo" data-e="5" data-fx="festa">+&nbsp;preço de primo</span></p>
 <p class="ap-pal-nome">Redes + Tráfego</p>
@@ -964,14 +965,14 @@ p{text-wrap:pretty}
 <p class="ap-pal-imp"><span>Implantação <small>uma vez</small></span> <span class="ap-pal-pilha pequena"><b>R$ 4.997</b><b data-e="2" data-de="4997">R$ 3.997</b><b data-e="3" data-de="3997">R$ 2.497</b><b data-e="5" data-de="2497">R$ 1.997</b></span><span class="ap-pal-caius"><span class="ap-pal-caiu" data-e="2">−R$ 1.000</span><span class="ap-pal-caiu" data-e="3">−R$ 2.500</span><span class="ap-pal-caiu" data-e="5">−R$ 3.000</span></span></p>
 </div>
 <div class="ap-pal-final" data-e="6"><p class="ap-pal-selos fixo"><span class="ap-rs-camada">Fundador</span> <span class="ap-rs-camada">+&nbsp;Black Friday</span> <span class="ap-rs-camada">+&nbsp;preço de primo</span></p><ul class="ap-pal-linhas"><li><span class="ap-pal-ln">Implantação <small>uma vez</small></span><span class="ap-pal-lv"><s>R$ 4.997</s><i aria-hidden="true">→</i><b>R$ 1.997</b><em>−R$ 3.000</em></span></li><li><span class="ap-pal-ln">Gestão de redes sociais</span><span class="ap-pal-lv"><s>R$ 1.497</s><i aria-hidden="true">→</i><b>R$ 997</b><small>/mês</small><em>−R$ 500</em></span></li><li><span class="ap-pal-ln">Gestão de tráfego pago</span><span class="ap-pal-lv"><s>R$ 1.497</s><i aria-hidden="true">→</i><b>R$ 997</b><small>/mês</small><em>−R$ 500</em></span></li><li class="destaque"><span class="ap-pal-ln"><span class="ap-pc-selo">Recomendado</span>Redes + Tráfego</span><span class="ap-pal-lv"><s>R$ 2.397</s><i aria-hidden="true">→</i><b>R$ 1.497</b><small>/mês</small><em>−R$ 900</em></span></li></ul><p class="ap-pal-dia">Redes + Tráfego: menos de R$ 50 por dia</p></div>
-<p class="ap-abre-destaque ap-economia" data-e="7">R$ 8.400 a menos para a Martinelli entrar na briga com a Avanço.</p>
-<p class="ap-pergunta-final" data-e="8">Quantos telhados por mês pagam R$ 1.497?</p>
+<p class="ap-abre-destaque ap-economia" data-e="7"><span class="m">R$ 8.400 a menos</span> <span class="m">para a Martinelli</span> <span class="m">entrar na briga</span> <span class="m">com a Avanço.</span></p>
+<p class="ap-pergunta-final" data-e="8"><span class="m">Quantos telhados</span> <span class="m">por mês pagam R$ 1.497?</span></p>
 </div>
 </section>
 <section class="tela tela-fim" id="8" data-tela="8" data-fundo="escuro" aria-label="Tela 8 de 8" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">As regras</p>
-<h2 class="ap-e" style="--i:1">Sem fidelidade e sem surpresa na conta.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Sem fidelidade</span> <span class="m">e sem surpresa</span> <span class="m">na conta.</span></h2>
 <div class="ap-rs-regras"><ul><li>Sem fidelidade. Pix ou boleto, a partir do início da gestão.</li><li>Verba paga direto à Meta e ao Google. O pacote vale até R$ 5.000 por mês; acima, 10% do que passar.</li><li>Extra só se a Martinelli pedir, com orçamento antes.</li><li>Fundador: a Martinelli autoriza virar caso.</li><li>Domínio e e-mail continuam onde estão.</li></ul></div>
 <p class="ap-rs-validade">Condição válida até 31/12/2026 ou até fechar os 10 lugares.</p>
 </div>
@@ -995,6 +996,7 @@ telas.forEach(function(t, k){
 var b = d.createElement("button"); b.type = "button"; b.setAttribute("aria-label", "Tela " + (k + 1) + " de " + n);
 b.addEventListener("click", function(){ if (k !== i) { empurra = true; vai(k); } }); pontos.appendChild(b);
 });
+
 function reels(k){
 telas.forEach(function(t, j){
 [].forEach.call(t.querySelectorAll("[data-reel]"), function(q){
@@ -1004,6 +1006,14 @@ else if (j !== k && f) q.removeChild(f);
 });
 });
 }
+
+
+
+
+
+
+
+
 var EXPO = "cubic-bezier(.16,1,.3,1)", MOLA = "cubic-bezier(.34,1.56,.64,1)", SUAVE = "cubic-bezier(.65,0,.35,1)", DADO = "cubic-bezier(.35,.1,.35,1)";
 var relogios = [];
 function depois(ms, f){ relogios.push(setTimeout(f, ms)); }
@@ -1012,9 +1022,12 @@ function restaura1(b){ if (b.hasAttribute("data-txt")) { b.textContent = b.getAt
 function restaura(raiz){ [].forEach.call((raiz || d).querySelectorAll("[data-txt]"), restaura1); }
 function limpa(){ relogios.forEach(clearTimeout); relogios = []; }
 function oculto(el){ return !!el.closest("[data-e]:not(.ap-revelado)"); }
+
 function pulsa(el, ms, s){ if (!el) return; depois(ms, function(){ var b = getComputedStyle(el).transform; b = b === "none" ? "" : b + " ";
 el.animate([{ transform: b + "scale(1)" }, { transform: b + "scale(" + (s || 1.06) + ")" }, { transform: b + "scale(1)" }], { duration: 300, easing: "ease-out" }); }); }
+
 function entra(el, ms, dy, dur){ anim(el, [{ opacity: 0, transform: "translateY(" + (dy == null ? 18 : dy) + "px)" }, { opacity: 1, transform: "none" }], { duration: dur || 650, delay: ms || 0, easing: EXPO }); }
+
 function contar(b, dur, atraso){
 var fim = +b.getAttribute("data-numero"); if (!fim) return;
 if (!b.hasAttribute("data-txt")) b.setAttribute("data-txt", b.textContent);
@@ -1024,6 +1037,7 @@ var p = Math.max(0, Math.min(1, (ts - t0) / dur)); p = 1 - Math.pow(1 - p, 2.2);
 b.textContent = Math.round(fim * p).toLocaleString("pt-BR"); if (p < 1) requestAnimationFrame(passo); else restaura1(b); }
 requestAnimationFrame(passo);
 }
+
 function dados(el, atraso){
 atraso = atraso || 0;
 [].forEach.call(el.querySelectorAll(".ap-barra-trilho i"), function(f){
@@ -1038,6 +1052,7 @@ anim(c, [{ strokeDashoffset: 150.8 }, { strokeDashoffset: 150.8 * (1 - p) }], { 
 var b = li.querySelector("[data-numero]"); if (b) contar(b, dur, at);
 });
 }
+
 function heroi(b, ms){
 if (!b) return 0; var txt = b.getAttribute("data-txt") || b.textContent; ms = ms || 0;
 b.setAttribute("data-txt", txt); b.setAttribute("aria-label", txt);
@@ -1052,6 +1067,7 @@ function checks(el, at){
 [].forEach.call(el.querySelectorAll(".ap-checks li"), function(li, k){ entra(li, at + k * 110, 12, 600);
 var u = li.querySelector("use"); if (u) anim(u, [{ strokeDashoffset: 20 }, { strokeDashoffset: 0 }], { duration: 380, delay: at + 140 + k * 110, easing: "ease-out" }); });
 }
+
 function entrou(t, base){
 var tit = [].filter.call(t.querySelectorAll(".ap-chapeu, .ap-pergunta, h1, h2"), function(e){ return !e.closest("[data-e]"); });
 var at = base;
@@ -1060,6 +1076,7 @@ t._vt = false;
 var bl = [].filter.call(t.querySelectorAll(".ap-e"), function(e){ return tit.indexOf(e) < 0 && !oculto(e) && !(e.parentElement && e.parentElement.closest(".ap-e")); });
 bl.forEach(function(e, k){ entra(e, at + k * 90); dados(e, at + 150 + k * 90); });
 }
+
 function regua(t, fase){
 var r = t.querySelector(".ap-regua"); if (!r) return;
 var lim = parseFloat(r.style.getPropertyValue("--lim")) || .6, tri = r.querySelector(".ap-regua-trilho"), W = tri.getBoundingClientRect().width;
@@ -1085,6 +1102,7 @@ else { rot.textContent = fase === 1 ? "R$ " + teto.toLocaleString("pt-BR") : rot
 requestAnimationFrame(passo);
 if (fase === 1) { entra(r.querySelector(".ap-regua-legenda .dentro"), at + D - 200, 8, 500); pulsa(r.querySelector(".ap-regua-marcas .m1"), at + D - 120, 1.15); }
 }
+
 function finaliza(t){
 if (t.getAnimations) t.getAnimations({ subtree: true }).forEach(function(a){ if (a.effect && a.effect.target === t) return; try { a.finish(); } catch (x) { a.cancel(); } });
 restaura(t);
@@ -1092,6 +1110,7 @@ restaura(t);
 [].forEach.call(t.querySelectorAll(".ap-regua-trilho i, .ap-regua-pino"), function(x){ x.style.transform = ""; x.classList.remove("dir"); });
 [].forEach.call(t.querySelectorAll(".ap-regua-pino b[data-final]"), function(b){ b.textContent = b.getAttribute("data-final"); });
 }
+
 function combinado(t, el){
 var outros = [].slice.call(t.querySelectorAll(".ap-pacote:not(.destaque)")), lis = el.querySelectorAll(".ap-checks li");
 [].forEach.call(lis, function(li, k){
@@ -1103,6 +1122,7 @@ if (de) { var op = getComputedStyle(de).opacity; anim(de, [{ boxShadow: "0 0 0 0
 });
 var deEl = el.querySelector(".ap-pc-de"); if (deEl && deEl.textContent) entra(deEl, 450 + lis.length * 320, 8, 600);
 }
+
 var revela = {
 "t-preco": function(t, els){
 els.forEach(function(el){
@@ -1110,6 +1130,7 @@ if (el.classList.contains("ap-bloco")) {
 entra(el, 0, 40, 800); entra(el.querySelector("h2, h3"), 120, 16, 700); entra(el.querySelector(".ap-bloco-sub"), 220, 10, 600);
 checks(el, 330);
 } else if (el.classList.contains("ap-preco-cartao")) {
+
 anim(el, [{ opacity: 0, transform: "scale(.9)" }, { opacity: 1, transform: "none" }], { duration: 750, easing: MOLA });
 entra(el.querySelector(".ap-preco-rot"), 200, 10, 600);
 var f = heroi(el.querySelector(".ap-preco-valor b"), 380);
@@ -1127,7 +1148,9 @@ entra(pts[1], 1300, 10, 600);
 "t-pacotes": function(t, els){
 els.forEach(function(el){
 /*valores{*/
+
 if (el.classList.contains("ap-teaser")) { anim(el, [{ opacity: 0 }, { opacity: 1 }], { duration: 250 }); entra(el.querySelector(".ap-chuva-tit"), 100, 20, 600);
+
 var tit = el.querySelector(".ap-chuva-tit"), sm = el.querySelector(".ap-teaser-soma b"), lei = function(x){ return Math.max(1500, (x ? x.textContent.length : 0) / 15 * 1000); }, t1 = 100 + lei(tit), t2 = t1 + lei(sm);
 anim(sm, [{ opacity: 0, transform: "scale(.85)" }, { opacity: 1, transform: "none" }], { duration: 500, delay: t1, easing: EXPO, fill: "backwards" });
 risca(el.querySelector(".ap-risco"), t2);
@@ -1135,6 +1158,7 @@ anim(sm, [{ transform: "none" }, { transform: "translateX(-7px)", offset: .25 },
 if (el.classList.contains("ap-chuva")) { anim(el, [{ opacity: 0 }, { opacity: 1 }], { duration: 250 }); entra(el.querySelector(".ap-chuva-tit"), 100, 20, 600);
 [].forEach.call(el.querySelectorAll("li"), function(li, k){ var g = (Math.random() * 40 - 20) + "deg"; anim(li, [{ opacity: 1, transform: "translateY(-110vh) rotate(" + g + ")" }, { opacity: 1, transform: "translateY(12px) rotate(0)", offset: .75 }, { opacity: 1, transform: "translateY(-6px)", offset: .88 }, { opacity: 1, transform: "none" }], { duration: 900, delay: 350 + k * 110, easing: "cubic-bezier(.3,.7,.4,1)" }); });
 brilho(t, 350 + el.querySelectorAll("li").length * 110); return; }
+
 if (el.classList.contains("ap-pc-base")) { anim(el, [{ opacity: 0, transform: "translateY(24px)" }, { opacity: 1, transform: "none" }], { duration: 700, easing: EXPO }); [].forEach.call(el.querySelectorAll(".ap-pc-base-itens li"), function(li, k){ entra(li, 250 + k * 120, 12, 500); }); if (!el.querySelector(".ap-pc-valor[data-e]")) heroi(el.querySelector(".ap-pc-valor b"), 250); return; }
 if (el.classList.contains("ap-pc-valor") && el.closest(".ap-pc-base")) { heroi(el.querySelector("b"), 100); return; }
 if (el.classList.contains("ap-pc-cond")) {
@@ -1144,6 +1168,7 @@ var g = heroi(el.querySelector("b"), 380); entra(el.querySelector("small"), g - 
 if (el.classList.contains("ap-pc-cond-nota") || el.classList.contains("ap-pc-cond-texto") || /^H[12]$/.test(el.tagName)) { entra(el, el.classList.contains("ap-pc-cond-nota") ? 900 : 0, 14, 700); return; }
 /*}valores*/
 if (el.classList.contains("ap-pc-valor")) {
+
 var card = el.closest(".ap-pacote"), s = card && card.querySelector(".ap-pc-de s");
 if (s) try { s.animate([{ transform: "scaleX(0)" }, { transform: "none" }], { pseudoElement: "::after", duration: 550, easing: EXPO, fill: "backwards" }); } catch (x) {}
 var f = heroi(el.querySelector("b"), 450); entra(el.querySelector("small"), f - 500, 8, 500);
@@ -1158,6 +1183,8 @@ else { heroi(el.querySelector(".ap-pc-valor b"), 300); entra(el.querySelector(".
 });
 },
 /*so:palco{*/
+
+
 "t-palco": function(t, els){
 els.forEach(function(el){
 if (el.classList.contains("ap-pal-x")) { risca(el, 0); var nb = t.querySelector(".ap-pal-num"); if (nb) anim(nb, [{ transform: "none" }, { transform: "translateX(-8px)", offset: .25 }, { transform: "translateX(7px)", offset: .5 }, { transform: "translateX(-3px)", offset: .75 }, { transform: "none" }], { duration: 320, delay: 600, fill: "none" }); }
@@ -1173,12 +1200,14 @@ else entra(el, 0, 16, 700);
 },
 /*}so*/
 /*so:semana{*/
+
 "t-semana": function(t, els){
 els.forEach(function(el){
 if (el.classList.contains("ap-se-linha")) {
 entra(el.querySelector(".ap-se-rot"), 0, 10, 600);
 [].forEach.call(el.querySelectorAll(".ap-se-p"), function(p, k){ anim(p, [{ opacity: 0, transform: "scale(.4)" }, { opacity: 1, transform: "scale(1.08)", offset: .7 }, { opacity: 1, transform: "none" }], { duration: 420, delay: 150 + k * 70, easing: "ease-out" }); });
 } else if (el.classList.contains("ap-se-tres")) {
+
 [].forEach.call(el.querySelectorAll(".ap-se-cal"), function(c, j){
 entra(c.querySelector(".ap-se-mrot"), j * 650, 10, 600);
 [].forEach.call(c.querySelectorAll(".ap-se-q"), function(q, k){ anim(q, [{ opacity: 0, transform: "scale(0)" }, { opacity: 1, transform: "none" }], { duration: 300, delay: j * 650 + 150 + k * 9, easing: "ease-out" }); });
@@ -1190,6 +1219,7 @@ anim(el, [{ opacity: 0 }, { opacity: 1 }], { duration: 250 });
 });
 },
 /*}so*/
+
 "t-passos": function(t, els){
 var vertical = !matchMedia("(min-width:860px)").matches;
 els.forEach(function(li){
@@ -1213,10 +1243,12 @@ els.forEach(function(el){
 if (el.classList.contains("ap-resumo")) {
 [].forEach.call(el.querySelectorAll(".ap-rs-linha, .ap-rs-op"), function(l, k){ entra(l, k * 120, 16, 700); });
 /*valores{*/
+
 if (el.querySelector(".ap-rs-tab")) { [].forEach.call(el.querySelectorAll(".ap-rs-valor b"), function(b, k){ heroi(b, 350 + k * 260); }); brilho(t, 300); }
 /*}valores*/
 pulsa(el.querySelector(".ap-rs-linha.destaque"), 1100, 1.03);
 } else /*valores{*/if (el.classList.contains("ap-painel")) { anim(el, [{ opacity: 0, transform: "translateY(40px)" }, { opacity: 1, transform: "none" }], { duration: 500, easing: EXPO }); entra(el.querySelector("h3"), 150, 16, 600); [].forEach.call(el.querySelectorAll("li, .ap-rs-validade"), function(li, k){ anim(li, [{ opacity: 0, transform: "translateX(-40px)" }, { opacity: 1, transform: "none" }], { duration: 550, delay: 400 + k * 260, easing: EXPO }); }); } else if (el.classList.contains("ap-rs-camada")) { depois(D, function(){ carimbo(t, el); }); } else if (el.classList.contains("ap-rs-v")) {
+
 heroi(el, 100 + D);
 } else if (el.classList.contains("ap-pergunta-final")) { entra(el, 500 + D, 16, 600);
 } else if (el.classList.contains("ap-rs-eco")) { anim(el, [{ opacity: 0, transform: "scale(.3) rotate(-8deg)" }, { opacity: 1, transform: "scale(1.25) rotate(3deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 500, delay: 300 + D, easing: "cubic-bezier(.5,0,.6,1)" });
@@ -1225,6 +1257,7 @@ heroi(el, 100 + D);
 });
 }
 };
+
 function iceberg(t, el){
 var ul = t.querySelector(".ap-itens");
 if (ul) anim(ul, [{ transform: "none" }, { transform: "translateY(-12px) scale(.97)", offset: .45 }, { transform: "none" }], { duration: 1300, easing: SUAVE, fill: "none" });
@@ -1232,6 +1265,7 @@ anim(el.querySelector(".ap-fecho-linha"), [{ transform: "scaleX(0)" }, { transfo
 anim(el, [{ clipPath: "inset(0 0 100% 0 round 10px)" }, { clipPath: "inset(0 0 0 0 round 10px)" }], { duration: 900, delay: 350, easing: EXPO });
 palavras(el.querySelector(".ap-fecho-txt"), 600);
 }
+
 function palavras(tx, at){
 if (!tx || tx.hasAttribute("data-html")) return;
 var txt = tx.textContent.trim(); tx.setAttribute("data-html", tx.innerHTML); tx.setAttribute("aria-label", txt);
@@ -1240,11 +1274,13 @@ var ws = tx.querySelectorAll(".ap-dig");
 [].forEach.call(ws, function(w, k){ w.animate([{ transform: "translateY(110%)" }, { transform: "none" }], { duration: 850, delay: at + k * 70, easing: EXPO, fill: "backwards" }); });
 depois(at + ws.length * 70 + 900, function(){ restauraHtml(tx); });
 }
+
 function carimbo(t, el){
 anim(el, [{ opacity: 0, transform: "scale(2.3) rotate(-7deg)" }, { opacity: 1, transform: "scale(.95) rotate(1deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 560, delay: 80, easing: "cubic-bezier(.5,0,.6,1)" });
 anim(t.querySelector(".ap-miolo"), [{ transform: "none" }, { transform: "translateY(4px)", offset: .3 }, { transform: "translateY(-1px)", offset: .65 }, { transform: "none" }], { duration: 280, delay: 420, fill: "none" });
 }
 /*so:palco{*/
+
 function rola(b, dur){
 var alvo = b.textContent, de = +b.getAttribute("data-de"), para = +alvo.replace(/\D/g, "");
 if (!de || !para) return; var t0 = null;
@@ -1254,9 +1290,14 @@ requestAnimationFrame(passo);
 }
 /*}so*/
 /*valores{*/
+
+
 function brilho(t, ms){ var f = document.createElement("div"); f.className = "ap-clarao"; f.setAttribute("aria-hidden", "true"); t.appendChild(f);
 var a = anim(f, [{ opacity: 0 }, { opacity: 1, offset: .2 }, { opacity: 0 }], { duration: 900, delay: ms || 0, easing: "ease-out", fill: "both" });
 if (a) a.onfinish = function(){ f.remove(); }; else f.remove(); }
+
+
+
 function suspenso(t, els){
 var c = els.filter(function(e){ return e.classList.contains("ap-rs-camada") && e.getAttribute("data-suspense"); })[0];
 if (!c) return 0;
@@ -1269,6 +1310,7 @@ var velho = v.querySelector(".ap-sus-velho"), novo = v.querySelector(".ap-sus-no
 anim(velho, [{ opacity: 0, transform: "scale(.85)" }, { opacity: 1, transform: "none" }], { duration: 420, delay: 80, easing: EXPO });
 anim(v.querySelector(".ap-x"), [{ opacity: 0, transform: "scale(2.6) rotate(-25deg)" }, { opacity: 1, transform: "scale(.9) rotate(4deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 480, delay: 520, easing: "cubic-bezier(.5,0,.6,1)" });
 anim(velho, [{ transform: "none" }, { transform: "translateX(-6px)", offset: .25 }, { transform: "translateX(5px)", offset: .5 }, { transform: "translateX(-3px)", offset: .75 }, { transform: "none" }], { duration: 300, delay: 820, fill: "none" });
+
 anim(velho, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(90px) rotate(6deg) scale(.8)" }], { duration: 450, delay: 1500, easing: "ease-in", fill: "forwards" });
 anim(novo, [{ opacity: 0, transform: "translateY(-70px) scale(1.4)" }, { opacity: 1, transform: "translateY(6px) scale(1)", offset: .7 }, { opacity: 1, transform: "none" }], { duration: 650, delay: 1750, easing: "cubic-bezier(.3,.8,.3,1)", fill: "both" });
 anim(caiu, [{ opacity: 0, transform: "scale(.3) rotate(-10deg)" }, { opacity: 1, transform: "scale(1.2) rotate(3deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 550, delay: 2250, easing: "cubic-bezier(.5,0,.6,1)", fill: "both" });
@@ -1280,7 +1322,9 @@ var a = anim(v, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "tr
 if (a) a.onfinish = function(){ v.remove(); }; else v.remove();
 return 3600;
 }
+
 function risca(x, ms){ if (!x) return; [].forEach.call(x.querySelectorAll("i"), function(b, k){ var g = getComputedStyle(b).transform; g = g === "none" ? "" : g + " "; anim(b, [{ transform: g + "scaleX(0)" }, { transform: g + "scaleX(1.06)", offset: .8 }, { transform: g + "scaleX(1)" }], { duration: 300, delay: (ms || 0) + k * 280, easing: "cubic-bezier(.6,0,.4,1)", fill: "backwards" }); }); }
+
 function festa(t, el, ms){
 var rt = t.getBoundingClientRect(), re = el.getBoundingClientRect(), cores = ["#ffffff", "#ffffff", "#dfe5e0", "#00bf63", "#007a3f"];
 var x0 = re.left - rt.left + re.width / 2, y0 = re.top - rt.top + t.scrollTop + re.height / 2;
@@ -1298,6 +1342,7 @@ function geral(t, els){ els.forEach(function(el, j){
 if (el.classList.contains("ap-fecho")) return iceberg(t, el);
 if (el.classList.contains("ap-abre-destaque")) { carimbo(t, el); return; }
 if (el.classList.contains("ap-depois")) {
+
 entra(el.querySelector(".ap-nav"), 0, 24, 700);
 var cel = el.querySelector(".ap-cel-sobre");
 anim(cel, [{ opacity: 0, transform: "translateY(40px) scale(.85)" }, { opacity: 1, transform: "none" }], { duration: 800, delay: 380, easing: MOLA });
@@ -1308,6 +1353,7 @@ entra(el, j * 90); dados(el, 180 + j * 90);
 }); }
 function nEt(t){ return +t.getAttribute("data-etapas") || 0; }
 function et(t){ return +t.getAttribute("data-etapa") || 0; }
+
 function poeEtapa(t, e, animar){
 var tot = nEt(t); e = Math.max(0, Math.min(tot, e)); t.setAttribute("data-etapa", e);
 var novos = [];
@@ -1318,21 +1364,28 @@ if (e > 0 && e < tot) t.setAttribute("data-meio", ""); else t.removeAttribute("d
 if (e >= tot) t.setAttribute("data-completa", ""); else t.removeAttribute("data-completa");
 if (!animar) finaliza(t);
 else if (novos.length) {
+
 rolaAte(t, novos[0]);
 if (!reduz.matches && t.animate) { var f = null; for (var c in revela) if (t.classList.contains(c)) f = revela[c]; (f || geral)(t, novos); }
 }
 botoes();
 }
+
 function rolaAte(t, alvo){
 var tr = t.getBoundingClientRect(), r = alvo.getBoundingClientRect(), pe = Math.min(tr.bottom, ctl ? ctl.getBoundingClientRect().top : innerHeight);
 var modo = reduz.matches ? "auto" : "smooth";
 if (r.bottom > pe - 8) t.scrollBy({ top: Math.min(r.top - tr.top - 12, r.bottom - pe + 24), behavior: modo });
+
+
+
+
 else if (alvo.matches("h1, h2") && t.scrollTop > 0) t.scrollTo({ top: 0, behavior: modo });
 else if (r.top < tr.top + 8) t.scrollBy({ top: r.top - tr.top - 12, behavior: modo });
 }
 function botoes(){ if (i < 0) return; var t = telas[i], tot = nEt(t), e = et(t), fimDe = i === n - 1 && e >= tot;
 if (fimDe && d.activeElement === prox) ant.focus();
 some(ant, i === 0); some(prox, fimDe);
+
 [].forEach.call(pontos.children, function(b, j){ b.style.setProperty("--prog", j === i && tot ? e / tot : 1); }); }
 function avanca(){ if (ocupado) return; var t = telas[i]; if (et(t) < nEt(t)) { poeEtapa(t, et(t) + 1, true); marca(); } else if (i < n - 1) { empurra = true; vai(i + 1); } }
 function daHash(){ var k = parseInt((location.hash || "").slice(1), 10); return k >= 1 && k <= n ? k - 1 : 0; }
@@ -1340,6 +1393,7 @@ function some(b, sim){ b.setAttribute("aria-hidden", sim ? "true" : "false"); b.
 function mostra(t){ t.classList.add("ap-vis"); t.inert = false; t.setAttribute("aria-hidden", "false"); }
 function esconde(t){ t.classList.remove("ap-vis", "ap-cima"); t.inert = true; t.setAttribute("aria-hidden", "true"); }
 function solta(t){ t.getAnimations().forEach(function(a){ if (a.effect && a.effect.target === t) a.cancel(); }); }
+
 var NOMES = [[".ap-chapeu", "ap-vt-chapeu"], [".ap-pergunta", "ap-vt-perg"], ["h1, h2", "ap-vt-tit"]];
 function nomeia(t, sim){ NOMES.forEach(function(p){ var e = [].filter.call(t.querySelectorAll(p[0]), function(x){ return !x.closest("[data-e]"); })[0]; if (e) e.style.viewTransitionName = sim ? p[1] : ""; }); }
 function troca(de, para, frente, entra){
@@ -1355,6 +1409,7 @@ var a = anim(para, [{ opacity: 0, transform: "translateX(" + (frente ? 24 : -24)
 entra();
 return a.finished.then(function(){ esconde(de); solta(de); para.classList.remove("ap-cima"); });
 }
+
 var comHash = /^#\d+$/.test(location.hash);
 function vai(k, semAnimar){
 k = Math.max(0, Math.min(n - 1, k));
@@ -1363,9 +1418,12 @@ var frente = i < 0 ? !comHash : k > i;
 var de = i < 0 ? null : telas[i], para = telas[k]; i = k;
 limpa(); if (de) { finaliza(de); soltaToques(de); }
 para.classList.add("ap-entrou");
+
 para.scrollTop = 0;
 poeEtapa(para, frente ? 0 : nEt(para), false);
 telas.forEach(function(t){ if (t !== para && t !== de) esconde(t); t.inert = t !== para; t.setAttribute("aria-hidden", t === para ? "false" : "true"); });
+
+
 if (!de || semAnimar || reduz.matches) { if (de) esconde(de); mostra(para); }
 else {
 ocupado = true;
@@ -1395,6 +1453,7 @@ else if (k === "End") { e.preventDefault(); empurra = true; vai(n - 1); }
 });
 window.addEventListener("popstate", function(){ var k = daHash(); if (k !== i) vai(k); });
 window.addEventListener("hashchange", function(){ var k = daHash(); if (k !== i) vai(k); });
+
 function num(el){ return +((el && el.getAttribute("data-numero")) || 0); }
 function soltaToques(t){
 [].forEach.call(t.querySelectorAll(".ap-sel"), function(x){ x.classList.remove("ap-sel"); });
@@ -1408,6 +1467,7 @@ function liga(sel, f){ [].forEach.call(trilho.querySelectorAll(sel), function(el
 el.addEventListener("click", function(ev){ var t = el.closest(".tela"); if (oculto(el) || !t.hasAttribute("data-completa") || ev.target.closest("a")) return; f(el, t); });
 }); }
 function dica(alvo, txt, dentro){ if (!alvo) return; var p = d.createElement("p"); p.className = "ap-dica"; p.textContent = txt; if (dentro) alvo.appendChild(p); else alvo.after(p); }
+
 [].forEach.call(trilho.querySelectorAll(".ap-barras"), function(ul){
 if (!ul.querySelector(".ap-barra.destaque") || !ul.querySelector(".ap-barra:not(.destaque) [data-numero]")) return;
 ul.classList.add("ap-toca");
@@ -1429,6 +1489,7 @@ sub.textContent = Math.abs(dif).toLocaleString("pt-BR") + (un ? " " + un : "") +
 anim(sub, [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 400, easing: EXPO }); }
 rolaAte(t, li);
 });
+
 [].forEach.call(trilho.querySelectorAll(".t-aneis"), function(t){
 var card = t.querySelector(".ap-vel-cartao.destaque"), hoje = t.querySelector(".ap-mini li.fora");
 if (!card || !hoje || !card.querySelector(".ap-aneis")) return;
@@ -1449,6 +1510,7 @@ if (reduz.matches) return;
 if (k === 0) anim(fora, [{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 450, easing: EXPO }); else dados(card, 0);
 }); });
 });
+
 [].forEach.call(trilho.querySelectorAll(".ap-pacotes[data-base]"), function(ul){ ul.classList.add("ap-toca"); dica(ul, "Toque num pacote para ver o total."); });
 liga(".ap-toca .ap-pacote", function(c, t){
 var ul = c.parentNode, sel = c.classList.contains("ap-sel"), r = t.querySelector(".ap-resumo-toque");
@@ -1467,6 +1529,8 @@ if (!reduz.matches) anim(r, novo ? [{ opacity: 0, transform: "translateY(12px)" 
 rolaAte(t, r);
 });
 var bloqueiaClique = false;
+
+
 [].forEach.call(trilho.querySelectorAll("[data-visor]"), function(v){
 var ims = [].slice.call(v.querySelectorAll("img")), q = ims.length, k = 0;
 var ctl = d.createElement("div"); ctl.className = "ap-visor-ctl";
@@ -1474,6 +1538,7 @@ ctl.innerHTML = '<button type="button" class="ap-visor-seta" aria-label="Tela an
 v.after(ctl);
 var bts = ctl.querySelectorAll("button"), pts = ctl.querySelector(".ap-visor-pontos");
 ims.forEach(function(){ pts.appendChild(d.createElement("i")); });
+
 var esconde0 = null;
 function vis(js){ ims.forEach(function(im, j){ im.style.visibility = js.indexOf(j) >= 0 ? "visible" : "hidden"; }); }
 function poe(x, mexe){
@@ -1502,6 +1567,8 @@ if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); e.sto
 }); });
 poe(0, false);
 });
+
+
 var ampla = d.createElement("dialog"); ampla.className = "ap-ampla"; ampla.setAttribute("aria-label", "Imagem ampliada");
 var amplaImg = d.createElement("img"); amplaImg.alt = "";
 var fecha = d.createElement("button"); fecha.type = "button"; fecha.textContent = "Fechar";
@@ -1516,6 +1583,7 @@ function abre(){ amplaImg.src = im.currentSrc || im.src; amplaImg.alt = im.alt |
 im.addEventListener("click", function(e){ if (bloqueiaClique) return; e.stopPropagation(); abre(); });
 im.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abre(); } });
 });
+
 function marca(){
 var t = telas[i]; if (!t) return;
 var mais = t.scrollHeight - t.clientHeight - t.scrollTop > 4;
