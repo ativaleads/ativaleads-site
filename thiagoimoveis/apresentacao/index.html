@@ -327,12 +327,12 @@ p{text-wrap:pretty}
 .tela:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--acento-t)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--escuro-texto)}
 @media (min-width:860px){
-.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:30ch;margin-bottom:calc(var(--respiro)*.6)}
+.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:min(42ch,100%);margin-bottom:calc(var(--respiro)*.6)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) .ap-pergunta{color:var(--escuro-texto)}
-.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:46ch}
+.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:min(74ch,100%)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) h2,.tela[data-fundo="escuro"]:has(.ap-pergunta) h1.ap-h2{color:var(--escuro-texto)}
-.tela h2,.tela h1.ap-h2{max-width:34ch}
-.tela h1{max-width:20ch}
+.tela h2,.tela h1.ap-h2{max-width:min(46ch,100%)}
+.tela h1{max-width:min(26ch,100%)}
 }
 @media (max-height:640px){
 .js .tela{padding-top:12px;padding-bottom:12px}
@@ -493,17 +493,17 @@ p{text-wrap:pretty}
 <section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" data-etapas="2" aria-label="Tela 1 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Thiago Imóveis</p>
-<h1 class="ap-e" style="--i:1">Quem respondeu o cliente que pediu informação?</h1>
+<h1 class="ap-e" style="--i:1"><span class="m">Quem respondeu</span> <span class="m">o cliente que pediu</span> <span class="m">informação?</span></h1>
 <p class="ap-texto ap-e" style="--i:2" data-e="1">No Reel de 24/11, duas pessoas comentaram “Eu quero” e “Quero mais informações”. No post, nenhuma das duas teve resposta.</p>
-<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2">E no WhatsApp, você vê?</p>
+<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2"><span class="m">E no WhatsApp,</span> <span class="m">você vê?</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="1">Instagram @thiagoimoveisoficial, lido em 01/12/2026.</p>
 </div>
 </section>
 <section class="tela tela-midia" id="2" data-tela="2" data-fundo="creme" data-etapas="1" aria-label="Tela 2 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">No celular do cliente</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o cliente vê quando procura?</p>
-<h2 class="ap-e" style="--i:2">No bairro, a Thiago não aparece. Pelo nome, <span style="color:var(--alerta)">os outros vêm antes.</span></h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o cliente vê</span> <span class="m">quando procura?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">No bairro,</span> <span class="m">a Thiago não aparece.</span> <span class="m">Pelo nome,</span> <span style="color:var(--alerta)"><span class="m">os outros vêm antes.</span></span></h2>
 <p class="ap-texto ap-e" style="--i:3">Em imobiliária no Belenzinho, o mapa mostra Allegranci, Organização Belém e Açores. Pelo nome, a primeira tela é de anúncio de outras empresas. E sem o www, o endereço abre um alerta de segurança.</p>
 <div class="ap-midia" style="--n:3;--soma:1.6040;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 24px + 0px + 0px);--moldura:42px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-cel"><div class="ap-quadro"><img src="img/google_belenzinho_empresas.webp" alt="Print do Google no celular, busca “imobiliária belenzinho”: no bloco Empresas aparecem Allegranci Imóveis, Org. Imobiliária Belém e Imobiliária Açores; a Thiago Imóveis não aparece." width="540" height="1010" draggable="false" style="--ar:540/1010"></div></div><figcaption><b>No bairro</b>Google, 01/12/2026</figcaption></figure>
@@ -515,8 +515,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia lado" id="3" data-tela="3" data-fundo="creme" data-etapas="1" aria-label="Tela 3 de 14" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">O que já funciona</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que a Thiago tem que a concorrência não tem?</p>
-<h2 class="ap-e" style="--i:2">O Thiago aparece, explica e vende lançamento de cinco construtoras.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que a Thiago tem</span> <span class="m">que a concorrência</span> <span class="m">não tem?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">O Thiago aparece,</span> <span class="m">explica e vende</span> <span class="m">lançamento</span> <span class="m">de cinco construtoras.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">A Thiago ganha na corretagem de venda, aluguel e, agora, lançamento. Então o objetivo é um só: conversa no WhatsApp que vira visita. O conteúdo é do Thiago, que já grava. O custo é o tempo dele na frente da câmera, e a gente assume isso de olho aberto: chega tudo pronto, ele só grava.</p>
 </div><div class="ap-midia" style="--n:1;--soma:1.7182;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 0px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/ig_grade.webp" alt="Grade do Instagram da Thiago Imóveis: o post da nova identidade, o Thiago em vídeo, lançamentos da Cury e do Mundo Apto e carrosséis sobre comprar na planta." width="1000" height="582" draggable="false" style="--ar:1000/582"></div><figcaption><b>Instagram</b>@thiagoimoveisoficial, 01/12/2026</figcaption></figure>
@@ -526,8 +526,8 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="4" data-tela="4" data-fundo="claro" data-etapas="2" aria-label="Tela 4 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Como está hoje</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o cliente encontra quando procura a Thiago?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Os portais e o Instagram trabalham. O site e o Google atrapalham.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o cliente encontra</span> <span class="m">quando procura</span> <span class="m">a Thiago?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Os portais e o Instagram</span> <span class="m">trabalham.</span> <span class="m">O site e o Google</span> <span class="m">atrapalham.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item tem-alerta est-ruim ap-e" style="--i:3" data-e="1"><span class="ap-rot">Site <span class="ap-alerta"><svg aria-hidden="true"><use href="#i-alerta"/></svg>Para resolver já</span></span><h3>Sem o www, abre um alerta de segurança</h3><p>Quem passa do alerta cai na 2i Inteligência Imobiliária. No teste de velocidade do Google, o site tira 44 de 100 no celular.</p><a class="ap-link" href="https://www.thiagoimoveissp.com.br/" target="_blank" rel="noopener">thiagoimoveissp.<wbr>com.<wbr>br<svg aria-hidden="true"><use href="#i-fora"/></svg></a></li>
 <li class="ap-item est-ruim ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google</span><h3>Nota 3,6 com 40 avaliações</h3><p>As 10 do último ano dão média 2,1. Só 7 das 40 têm resposta.</p><span></span></li>
@@ -539,8 +539,8 @@ p{text-wrap:pretty}
 <section class="tela t-barras lado" id="5" data-tela="5" data-fundo="creme" data-etapas="2" aria-label="Tela 5 de 14" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Perfil no Google</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem responde quem reclama?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Mesmo bairro, mesmo tamanho. A Sasso tem 4,5; a Thiago, 3,6.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem responde</span> <span class="m">quem reclama?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Mesmo bairro,</span> <span class="m">mesmo tamanho.</span> <span class="m">A Sasso tem 4,5;</span> <span class="m">a Thiago, 3,6.</span></h2>
 <p class="ap-texto ap-e" style="--i:3" data-e="2">Na Sasso, a última queixa, de um mês atrás, já tem resposta. Na Thiago, 7 das 10 avaliações do último ano tiveram 1 ou 2 estrelas. <span style="color:var(--alerta)">As queixas falam de atendimento e de WhatsApp.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="2">Contagem do Google Maps em 01/12/2026.</p>
 </div><ul class="ap-barras">
@@ -554,8 +554,8 @@ p{text-wrap:pretty}
 <section class="tela t-buscas" id="6" data-tela="6" data-fundo="claro" data-etapas="2" aria-label="Tela 6 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Onde o cliente te acha</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem o cliente encontra quando procura o que a Thiago vende?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Ganha no nome. Some no bairro.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem o cliente encontra</span> <span class="m">quando procura</span> <span class="m">o que a Thiago vende?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Ganha no nome.</span> <span class="m">Some no bairro.</span></h2>
 <p class="ap-texto ap-e" style="--i:3" data-e="2">O site tem 81 imóveis para alugar. Quem procura aluguel no Belenzinho cai no QuintoAndar.</p>
 <ul class="ap-buscas">
 <li class="est-medio ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>thiago imóveis</b><small>site em 1º, mas depois dos anúncios de outras empresas</small></span><span class="ap-selo">1º orgânico</span></li>
@@ -570,8 +570,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia" id="7" data-tela="7" data-fundo="creme" data-etapas="2" aria-label="Tela 7 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Site novo</p>
-<p class="ap-pergunta ap-e" style="--i:1">E quando o cliente clicar no site?</p>
-<h2 class="ap-e" style="--i:2">O endereço certo, com os imóveis e o WhatsApp à vista.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">E quando o cliente</span> <span class="m">clicar no site?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">O endereço certo,</span> <span class="m">com os imóveis</span> <span class="m">e o WhatsApp à vista.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Hoje, sem o www, o celular mostra um alerta. O novo abre com a busca por bairro, os imóveis em destaque e o botão do WhatsApp.</p>
 <div class="ap-midia tem-antes" style="--n:1;--soma:1.6000;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 64px + 0px);--moldura:52px">
 <figure class="ap-fig ap-antes ap-e" style="--i:4" data-e="1"><div class="ap-disp"><div class="ap-nav"><img src="img/hoje_pc.webp" alt="O site de hoje, www.thiagoimoveissp.com.br, no computador em 01/12/2026." width="960" height="600" draggable="false" style="--ar:960/600"></div><div class="ap-cel ap-cel-sobre"><img src="img/sem_www_cel.webp" alt="O endereço sem www no celular: alerta “Sua conexão não é particular”." width="540" height="1010" draggable="false"></div></div><figcaption>Hoje: no computador com o www; no celular, sem o www, 01/12/2026</figcaption></figure>
@@ -582,8 +582,8 @@ p{text-wrap:pretty}
 <section class="tela t-aneis" id="8" data-tela="8" data-fundo="claro" data-etapas="3" aria-label="Tela 8 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">PageSpeed do Google</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quanto tempo o cliente espera antes de ir para a próxima?</p>
-<h2 class="ap-e" style="--i:2" data-e="3">No celular, a Thiago tira 44 de 100. A Sasso, 72. O site novo tira 100.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quanto tempo</span> <span class="m">o cliente espera</span> <span class="m">antes de ir</span> <span class="m">para a próxima?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="3"><span class="m">No celular,</span> <span class="m">a Thiago tira 44 de 100.</span> <span class="m">A Sasso, 72.</span> <span class="m">O site novo tira 100.</span></h2>
 <div class="ap-vel duplo" style="--colunas:3">
 <div class="ap-vel-cartao ap-e" style="--i:3" data-e="1"><p class="ap-vel-nome"><b>Thiago hoje</b> <small>thiagoimoveissp.com.br</small></p><ul class="ap-aneis"><li class="nota-ruim"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.44"/></svg><b data-numero="44">44</b><span>Desempenho</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.74"/></svg><b data-numero="74">74</b><span>Acessibilidade</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.92"/></svg><b data-numero="92">92</b><span>Boas práticas</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>6,6 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 64 · 77 · 92 · 100 · <a href="https://pagespeed.web.dev/analysis/https-www-thiagoimoveissp-com-br/u3qefajbezi7qw7b18882j?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
 <div class="ap-vel-cartao ap-vel-ranking ap-e" style="--i:4" data-e="1"><p class="ap-vel-nome"><b>Os concorrentes, medidos no mesmo dia</b></p><ul class="ap-mini"><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.97"/></svg><b data-numero="97">97</b><span>Allegranci</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.95"/></svg><b data-numero="95">95</b><span>Org. Imobiliária Belém</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.84"/></svg><b data-numero="84">84</b><span>BEG Imóveis</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.72"/></svg><b data-numero="72">72</b><span>Sasso Imóveis</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.56"/></svg><b data-numero="56">56</b><span>Imobiliária Açores</span></li></ul></div>
@@ -596,8 +596,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia" id="9" data-tela="9" data-fundo="creme" data-etapas="1" aria-label="Tela 9 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Instagram e Facebook</p>
-<p class="ap-pergunta ap-e" style="--i:1">Por que o cliente lembraria da Thiago na hora de alugar ou comprar?</p>
-<h2 class="ap-e" style="--i:2">Toda semana, um motivo para chamar a Thiago no WhatsApp.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Por que o cliente</span> <span class="m">lembraria da Thiago</span> <span class="m">na hora de alugar</span> <span class="m">ou comprar?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Toda semana,</span> <span class="m">um motivo para chamar</span> <span class="m">a Thiago no WhatsApp.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Para o proprietário, para quem vai alugar e para quem procura lançamento.</p>
 <div class="ap-midia" style="--n:3;--soma:2.1625;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 34px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/post_vazio.webp" alt="Post de exemplo para proprietário: “Imóvel vazio também paga condomínio e IPTU.”, com um chaveiro escrito “vazio, há quantos meses?”, o botão do WhatsApp e o CRECI 23375-J." width="540" height="675" draggable="false" loading="lazy" style="--ar:540/675"></div><figcaption><b>Post</b>Imóvel vazio também paga condomínio e IPTU.</figcaption></figure>
@@ -609,20 +609,20 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="10" data-tela="10" data-fundo="claro" data-etapas="2" aria-label="Tela 10 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Feito para esta conversa</p>
-<h2 class="ap-e" style="--i:1">Isto a Thiago já recebeu.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Isto a Thiago</span> <span class="m">já recebeu.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Site</span><h3>A primeira tela do site novo</h3><p>Com os imóveis e o WhatsApp à vista, na marca nova.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3>1 post, 1 carrossel e 1 Reel animado</h3><p>Com o CRECI em todas as peças.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google</span><h3>5 buscas e 5 concorrentes medidos</h3><p>Com o print do celular de quem procura.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Diagnóstico</span><h3>40 avaliações lidas, uma a uma</h3><p>E os 2 pedidos de informação sem resposta no Instagram.</p><span></span></li>
 </ul>
-<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt">Mas isso é só a ponta do iceberg.</span></p>
+<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt"><span class="m">Mas isso é só</span> <span class="m">a ponta do iceberg.</span></span></p>
 </div>
 </section>
 <section class="tela t-lista" id="11" data-tela="11" data-fundo="escuro" data-etapas="1" aria-label="Tela 11 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">O que fazemos</p>
-<h2 class="ap-e" style="--i:1">Primeiro, o plano. Depois, a execução.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Primeiro, o plano.</span> <span class="m">Depois, a execução.</span></h2>
 <ul class="ap-itens numerados quatro" style="--colunas:4">
 <li class="ap-item destaque ap-e" style="--i:2" data-e="1"><span class="ap-rot"><span class="ap-num">01</span></span><h3>Relatório estratégico</h3><p>A estratégia da imobiliária: diagnóstico completo, concorrência, metas para 3, 6 e 12 meses e o plano dos primeiros 90 dias.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3>WhatsApp no CRM, site e perfis</h3><p>O WhatsApp da imobiliária dentro do CRM: cada conversa vira um card no quadro, e você vê quem atendeu e o que falta. Site novo no endereço certo, e Google, Instagram e Facebook repaginados.</p><span></span></li>
@@ -634,7 +634,7 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="12" data-tela="12" data-fundo="creme" data-etapas="1" aria-label="Tela 12 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Antes de decidir</p>
-<h2 class="ap-e" style="--i:1">Pouco muda na rotina, e o WhatsApp fica à vista.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Pouco muda na rotina,</span> <span class="m">e o WhatsApp</span> <span class="m">fica à vista.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Redes</span><h3>“Já posto toda semana.”</h3><p>E posta bem. Só que nada disso chega ao Google, e quem comenta “Eu quero” fica sem resposta no post.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Portais</span><h3>“Os portais já me trazem cliente.”</h3><p>Trazem, e o estoque está lá. Mas quem procura imobiliária no Belenzinho encontra a Allegranci, a Belém e a Açores no mapa.</p><span></span></li>
@@ -646,7 +646,7 @@ p{text-wrap:pretty}
 <section class="tela t-passos" id="13" data-tela="13" data-fundo="claro" data-etapas="4" aria-label="Tela 13 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Próximos passos</p>
-<h2 class="ap-e" style="--i:1">O primeiro passo é uma conversa.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">O primeiro passo</span> <span class="m">é uma conversa.</span></h2>
 <ol class="ap-passos" style="--n:4">
 <li class="ap-e" style="--i:2" data-e="1"><span class="ap-ps-n" aria-hidden="true">1</span><span class="ap-ps-t">Conversa para escolher o pacote e por onde começar.</span></li>
 <li class="ap-e" style="--i:3" data-e="2"><span class="ap-ps-n" aria-hidden="true">2</span><span class="ap-ps-t">Relatório estratégico apresentado em reunião.</span></li>
@@ -658,7 +658,7 @@ p{text-wrap:pretty}
 <section class="tela tela-fim" id="14" data-tela="14" data-fundo="escuro" aria-label="Tela 14 de 14" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Thiago Imóveis</p>
-<h2 class="ap-e" style="--i:1">Quer ver todo atendimento do WhatsApp num quadro só?</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Quer ver</span> <span class="m">todo atendimento</span> <span class="m">do WhatsApp</span> <span class="m">num quadro só?</span></h2>
 <p class="ap-texto ap-e" style="--i:2">Hoje, quem procura imobiliária no Belenzinho encontra a Allegranci, a Belém e a Açores, e quem pede informação no Instagram fica sem resposta. Do site ao relatório semanal, a gente cuida de tudo. Da sua parte, é só decidir por onde começar.</p>
 </div>
 <footer class="rodape-padrao"><div class="rodape-padrao-fim"><a href="https://ativaleads.com.br/ativaleads/" aria-label="Ativaleads"><img src="img/ativaleads-2026-branco-300.webp" alt="Ativaleads" width="300" height="49" loading="lazy"></a><div class="rodape-padrao-textos"><p class="rodape-padrao-prop">Proposta para Thiago Imóveis · dezembro de 2026</p><p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p></div></div></footer>
