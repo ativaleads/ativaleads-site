@@ -18,3 +18,7 @@
 # Apresentação em telas da Braavo! (S99): fora da busca, inclusive imagens e o Reel.
 /braavo/*
   X-Robots-Tag: noindex, nofollow
+
+# Proposta da Thiago Imóveis (S98): apresentação em telas e primeira página de exemplo, fora da busca, inclusive imagens.
+/thiagoimoveis/*
+  X-Robots-Tag: noindex, nofollow
