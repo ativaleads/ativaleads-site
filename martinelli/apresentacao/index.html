@@ -94,9 +94,9 @@ p{text-wrap:pretty}
 .t-lista .ap-itens.numerados .ap-item{grid-template-columns:none}
 .ap-itens.numerados .ap-rot{grid-row:auto}
 .ap-itens.numerados .ap-item>:not(.ap-rot){grid-column:auto}
-.ap-itens.numerados .ap-item h3{margin-top:10px}
-.ap-item h3{margin-top:10px}
-.ap-item p{margin-top:8px}
+.ap-itens.numerados .ap-item h3{margin-top:clamp(12px,2.6svh,20px)}
+.ap-item h3{margin-top:clamp(12px,2.6svh,20px)}
+.ap-item p{margin-top:clamp(10px,2.2svh,18px)}
 }
 .ap-passos{list-style:none;padding:0;margin-top:var(--respiro);display:grid;gap:0}
 .ap-passos li{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;padding:0 0 clamp(12px,2.4svh,22px)}
@@ -104,7 +104,7 @@ p{text-wrap:pretty}
 .ap-ps-t{padding-top:8px}
 .ap-passos li:not(:last-child)::after{content:"";position:absolute;left:18.5px;top:44px;bottom:4px;width:3px;border-radius:2px;background:var(--acento-t);opacity:.45;transform-origin:top center}
 .js .ap-passos li:has(+ li[data-e]:not(.ap-revelado))::after{opacity:0}
-@media (min-width:860px){.ap-passos{grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:0 24px;margin-top:calc(var(--respiro)*1.6)}.ap-passos li{grid-template-columns:none;gap:14px;padding:0}.ap-ps-t{padding-top:0}.ap-passos li:not(:last-child)::after{left:48px;right:-16px;top:18.5px;bottom:auto;width:auto;height:3px;transform-origin:left center}}
+@media (min-width:860px){.ap-passos{grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:0 24px;margin-top:calc(var(--respiro)*1.6)}.ap-passos li{grid-template-columns:none;gap:14px;padding:0;align-content:start}.ap-ps-t{padding-top:0}.ap-passos li:not(:last-child)::after{left:48px;right:-16px;top:18.5px;bottom:auto;width:auto;height:3px;transform-origin:left center}}
 .ap-midia{display:flex;justify-content:center;align-items:flex-start;gap:var(--gap,14px);margin-top:var(--respiro)}
 .ap-fig{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0}
 .ap-fig img{width:auto;height:var(--alt-img,360px);aspect-ratio:var(--ar);object-fit:contain;border-radius:6px;box-shadow:0 18px 36px -22px rgba(0,0,0,.55)}
@@ -208,7 +208,7 @@ p{text-wrap:pretty}
 .ap-vel-cartao.destaque{border:2px solid var(--acento-t)}
 .ap-vel-nome{font-size:var(--tn)}.ap-vel-nome b{font-size:calc(var(--tx)*1.02);font-weight:600;margin-right:6px}
 .ap-aneis{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:clamp(6px,1.2svh,14px)}
-.ap-aneis li{display:grid;justify-items:center;text-align:center;font-size:12.5px;line-height:1.2;gap:4px}
+.ap-aneis li{display:grid;justify-items:center;align-content:start;text-align:center;font-size:12.5px;line-height:1.2;gap:4px}
 .ap-aneis svg{grid-area:1/1;width:clamp(42px,min(12.5vw,7.6svh),66px);height:auto;transform:rotate(-90deg)}
 .ap-aneis b{grid-area:1/1;align-self:center;position:relative;z-index:1;font:700 clamp(14px,min(4vw,2.5svh),20px)/1 var(--f-texto);font-variant-numeric:tabular-nums}
 .ap-aneis i{grid-area:1/1;align-self:start;justify-self:end;font-style:normal;font-weight:700;position:relative;z-index:1}
@@ -239,7 +239,9 @@ p{text-wrap:pretty}
 .ap-itens.quatro .ap-item p{font-size:var(--tn);line-height:1.35}
 .ap-aneis{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:6px}
 .ap-aneis li{min-width:0}
-.ap-aneis span{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;max-width:100%}
+.ap-aneis span{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;max-width:100%}
+.ap-vel:not(.duplo) .ap-aneis{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+.ap-vel:not(.duplo) .ap-aneis li{justify-self:center}
 }
 .ap-mini{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:4px;margin-top:clamp(6px,1.2svh,14px)}
 .ap-mini li{display:grid;justify-items:center;text-align:center;gap:3px;font-size:12px;line-height:1.2}
@@ -397,6 +399,7 @@ p{text-wrap:pretty}
 .js .tela-midia .ap-miolo,.js .tela-fim .ap-miolo{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:safe center}
 .js .tela-midia .ap-midia{flex:1 1 auto;min-height:0;container-type:size}
 .js .ap-fig img{--alt-img:min(calc(100cqh - var(--leg,0px)),calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1)))}
+@media (max-width:859px){.js .ap-fig img{--alt-img:max(min(220px,calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1))),min(calc(100cqh - var(--leg,0px)),calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1))))}}
 .js .tela-fim{padding-bottom:0}
 .tela-fim[data-fundo="escuro"] .rodape-padrao{border-top:1px solid rgba(255,255,255,.25)}
 .js .tela-fim .rodape-padrao{flex:none;margin:clamp(10px,2svh,24px) calc(var(--lado)*-1) 0}
@@ -513,7 +516,7 @@ p{text-wrap:pretty}
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">O que já funciona</p>
 <p class="ap-pergunta ap-e" style="--i:1">O que diz quem já comprou aí?</p>
 <h2 class="ap-e" style="--i:2">Quem compra na Martinelli elogia. O que falta é o cliente achar a madeireira.</h2>
-<p class="ap-texto ap-e" style="--i:3">Preço que ganha a cotação, vendedoras citadas pelo nome e entrega no prazo, nas palavras de quem comprou.</p>
+<p class="ap-texto ap-e" style="--i:3">A Martinelli vende por orçamento no WhatsApp, então o objetivo agora é um só: orçamento pedido. O conteúdo é da loja, das obras e da equipe que os clientes já citam pelo nome. O custo é que os primeiros meses vão para o site e o Google, e a gente assume isso de olho aberto.</p>
 </div><div class="ap-midia" style="--n:1;--soma:0.7117;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 0px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/google_avaliacoes_tres.webp" alt="Três avaliações de 5 estrelas da Madeireira Martinelli no Google, com o nome de quem avaliou apagado: “Só tenho elogios a eles. Fiz cotação com 4 madeireiras e eles tiveram o melhor preço mesmo com uma madeira mais nobre.” (há 5 anos); “Atendimento nota mil comprei madeira com a vendedora Dayana, foram entregues com agilidade e as madeiras são de alta qualidade.” (há 6 meses); “Excelente atendimento, a Marcella é incrível! Empresa séria e confiável. Entrega no prazo combinado.” (há 4 anos)." width="780" height="1096" draggable="false" style="--ar:780/1096"></div><figcaption><b>Google</b>3 das 39 avaliações de 5 estrelas, 27/11/2026</figcaption></figure>
 </div>
@@ -536,12 +539,12 @@ p{text-wrap:pretty}
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Perfil no Google</p>
 <p class="ap-pergunta ap-e" style="--i:1">Quem cuida do seu nome no Google?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Mesma nota da vizinha, com metade das avaliações.</h2>
+<h2 class="ap-e" style="--i:2" data-e="2">Mesma nota da Avanço, com metade das avaliações.</h2>
 <p class="ap-texto ap-e" style="--i:3" data-e="2">No mapa, quem tem mais avaliações ganha destaque. <span style="color:var(--alerta)">A última reclamação, de agosto, está sem resposta.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="2">Contagem do Google Maps em 27/11/2026.</p>
 </div><ul class="ap-barras">
 <li class="ap-barra destaque ap-e" style="--i:5"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Madeireira Martinelli</b><small>nota 4,5 · sem resposta desde junho</small></span><span class="ap-barra-valor"><b data-numero="46">46</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.1811"></i></div></li>
-<li class="ap-barra ap-e" style="--i:6" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Avanço Madeiras</b><small>nota 4,5 · vizinha, mesma região</small></span><span class="ap-barra-valor"><b data-numero="97">97</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.3819"></i></div></li>
+<li class="ap-barra ap-e" style="--i:6" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Avanço Madeiras</b><small>nota 4,5 · mesma região</small></span><span class="ap-barra-valor"><b data-numero="97">97</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.3819"></i></div></li>
 <li class="ap-barra ap-e" style="--i:7" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Madeireira Bom Sucesso</b><small>nota 4,9</small></span><span class="ap-barra-valor"><b data-numero="128">128</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.5039"></i></div></li>
 <li class="ap-barra ap-e" style="--i:8" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Morumbi Madeiras</b><small>nota 4,0 · 1ª no Maps</small></span><span class="ap-barra-valor"><b data-numero="254">254</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:1.0000"></i></div></li>
 </ul>
@@ -552,7 +555,7 @@ p{text-wrap:pretty}
 <p class="ap-chapeu ap-e" style="--i:0">Onde o cliente te acha</p>
 <p class="ap-pergunta ap-e" style="--i:1">Quem o cliente encontra quando procura o que a Martinelli vende?</p>
 <h2 class="ap-e" style="--i:2" data-e="2">Ganha em pergolado. Some em telhado, deck e telhas.</h2>
-<p class="ap-texto ap-e" style="--i:3" data-e="2">O site antigo dizia “especialistas em telhado”. Hoje, quem procura telhado encontra a vizinha.</p>
+<p class="ap-texto ap-e" style="--i:3" data-e="2">O site antigo dizia “especialistas em telhado”. Hoje, quem procura telhado encontra a Avanço, a Bom Sucesso e a Morumbi.</p>
 <ul class="ap-buscas">
 <li class="est-bom ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>pergolado de madeira</b><small>Facebook e Instagram também na primeira página</small></span><span class="ap-selo">1ª no mapa</span></li>
 <li class="est-medio ap-e" style="--i:5" data-e="1"><span class="ap-busca-termo"><b>madeireira</b><small>sem site; 5ª no Maps entre 55 lojas</small></span><span class="ap-selo">3ª no mapa</span></li>
@@ -633,8 +636,8 @@ p{text-wrap:pretty}
 <h2 class="ap-e" style="--i:1">Primeiro, o plano. Depois, a execução.</h2>
 <ul class="ap-itens numerados quatro" style="--colunas:4">
 <li class="ap-item destaque ap-e" style="--i:2" data-e="1"><span class="ap-rot"><span class="ap-num">01</span></span><h3>Relatório estratégico</h3><p>A estratégia da madeireira: diagnóstico completo, concorrência, metas para 3, 6 e 12 meses e o plano dos primeiros 90 dias.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3>Site, fotos e perfis</h3><p>Site de volta com uma página por produto, sessão de fotos profissional, Google, Instagram e Facebook repaginados e CRM com a origem de cada orçamento.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot"><span class="ap-num">03</span></span><h3>Redes e Google</h3><p>Por semana: 3 Reels, 2 carrosséis e 3 posts no 1º mês; 3 de cada no 2º; 4 de cada a partir do 3º. No Google, 4 publicações por mês.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3>Site, fotos e perfis</h3><p>Site de volta com uma página por produto, sessão de fotos profissional, Google, Instagram e Facebook repaginados. O WhatsApp da madeireira dentro do CRM: cada conversa vira orçamento no quadro, e a ANA atende 24h por dia.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot"><span class="ap-num">03</span></span><h3>Redes e Google</h3><p>Por semana: 3 Reels, 2 carrosséis e 3 posts no 1º mês; 3 de cada no 2º; 4 de cada a partir do 3º. No Google, todo post também vai para o perfil: 184 no ano.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot"><span class="ap-num">04</span></span><h3>Campanhas</h3><p>No Instagram, no Facebook e no Google Ads, com criativos feitos pela Ativaleads e relatório semanal. A verba é paga pela madeireira direto à Meta e ao Google.</p><span></span></li>
 </ul>
 </div>
@@ -645,7 +648,7 @@ p{text-wrap:pretty}
 <h2 class="ap-e" style="--i:1">Pouco muda na rotina, e nada prende a madeireira.</h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Indicação</span><h3>“Meu cliente vem por indicação.”</h3><p>A indicação continua sendo ouro. Só que, se o cliente indicado procurar o nome no Google, o primeiro link abre a página fora do ar.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3>“Já postamos e não deu nada.”</h3><p>Faltou rotina, não vontade: foram 8 posts em 3 semanas e depois 13 meses de silêncio. Com a gente é toda semana, e você acompanha tudo no relatório semanal.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3>“Já postamos e não deu nada.”</h3><p>Faltou rotina: 8 posts em 3 semanas e depois 13 meses de silêncio. E post solto não vende telhado. Obra entregue e orçamento pelo WhatsApp vendem, toda semana.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Tempo</span><h3>“Não tenho tempo para isso.”</h3><p>Você cuida da madeireira, a gente cuida do resto. Da sua parte, só os acessos e o “ok” no material.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Risco</span><h3>“E se não der certo?”</h3><p>Sem fidelidade. Toda semana você vê no relatório o que andou e decide se a gente continua.</p><span></span></li>
 </ul>
