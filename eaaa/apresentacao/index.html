@@ -5,13 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Proposta em telas · Emilson Antunes e Advogados Associados · Ativaleads</title>
-<meta name="description" content="Proposta da Ativaleads para o escritório Emilson Antunes e Advogados Associados: como está hoje, como pode ficar e o próximo passo.">
+<meta name="description" content="Proposta da Ativaleads para o escritório Emilson Antunes e Advogados Associados: onde o cliente procura advogado hoje, como o escritório pode aparecer e o próximo passo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Ativaleads">
+<meta property="og:title" content="Diagnóstico Emilson Antunes e Advogados Associados">
+<meta property="og:description" content="Proposta da Ativaleads para o escritório Emilson Antunes e Advogados Associados: onde o cliente procura advogado hoje, como o escritório pode aparecer e o próximo passo.">
+<meta property="og:image" content="https://ativaleads.com.br/assets/og/ativaleads-og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da Ativaleads">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#007A3F">
 <script>document.documentElement.className+=' js'</script>
 <style>@font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(../../assets/fonts/manrope-latin.woff2) format('woff2')}
-@font-face{font-family:'Kit Newsreader';font-style:normal;font-weight:400 500;font-display:swap;src:url(../fonts/newsreader.woff2) format('woff2')}
-@font-face{font-family:'Kit Plex';font-style:normal;font-weight:400 600;font-display:swap;src:url(../fonts/plex.woff2) format('woff2')}
-:root{--fundo:#ffffff;--texto:#14212b;--creme:#f3f4f1;--cartao:#ffffff;--linha:#dfe5e0;--escuro:#007a3f;--escuro-texto:#ffffff;--acento:#ffffff;--acento-t:#007a3f;--alerta:#b3261e;--f-titulo:'Manrope','Segoe UI',Arial,sans-serif;--f-texto:'Manrope','Segoe UI',Arial,sans-serif;--f-rotulo:'Manrope','Segoe UI',Arial,sans-serif;--peso-titulo:800;--rotulo-peso:700;--ruim:#b3261e;--bom:#007a3f;--medio:#b85a00;--f-pergunta:'Manrope','Segoe UI',Arial,sans-serif;--peso-pergunta:600;--titulo-espaco:-.03em;--texto-2:#55646d}
+:root{--fundo:#ffffff;--texto:#14212b;--creme:#f3f4f1;--cartao:#ffffff;--linha:#dfe5e0;--escuro:#007a3f;--escuro-texto:#ffffff;--acento:#ffffff;--acento-t:#007a3f;--alerta:#b3261e;--ruim:#b3261e;--bom:#007a3f;--medio:#b85a00;--f-titulo:'Manrope','Segoe UI',Arial,sans-serif;--f-texto:'Manrope','Segoe UI',Arial,sans-serif;--f-rotulo:'Manrope','Segoe UI',Arial,sans-serif;--f-pergunta:'Manrope','Segoe UI',Arial,sans-serif;--peso-titulo:800;--rotulo-peso:700;--peso-pergunta:600;--titulo-espaco:-.03em;--texto-2:#55646d}
 :root{
 --verde:#007A3F;
 --escuro-fundo:radial-gradient(ellipse 120% 90% at 50% 40%,#12603b 0%,#0b4a2c 55%,#07301d 100%);
@@ -53,7 +61,7 @@ p{text-wrap:pretty}
 .ap-chapeu::before{content:"";width:30px;height:3px;background:currentColor;flex:none}
 [data-fundo="escuro"] .ap-chapeu{color:var(--acento)}
 .tela h1{font-size:var(--t1);max-width:17ch}
-.tela h2{font-size:var(--t2);max-width:28ch}
+.tela h2,.tela h1.ap-h2{font-size:var(--t2);max-width:28ch}
 .ap-texto{margin-top:var(--respiro);max-width:58ch}
 .ap-nota{margin-top:calc(var(--respiro)*.7);font-size:var(--tn);max-width:62ch}
 [data-fundo="escuro"] .ap-texto,[data-fundo="escuro"] .ap-nota{color:var(--escuro-texto)}
@@ -86,14 +94,17 @@ p{text-wrap:pretty}
 .t-lista .ap-itens.numerados .ap-item{grid-template-columns:none}
 .ap-itens.numerados .ap-rot{grid-row:auto}
 .ap-itens.numerados .ap-item>:not(.ap-rot){grid-column:auto}
-.ap-itens.numerados .ap-item h3{margin-top:10px}
-.ap-item h3{margin-top:10px}
-.ap-item p{margin-top:8px}
+.ap-itens.numerados .ap-item h3{margin-top:clamp(12px,2.6svh,20px)}
+.ap-item h3{margin-top:clamp(12px,2.6svh,20px)}
+.ap-item p{margin-top:clamp(10px,2.2svh,18px)}
 }
-.ap-passos{list-style:none;padding:0;margin-top:var(--respiro);display:grid;gap:8px;counter-reset:p}
-.ap-passos li{counter-increment:p;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:10px 0;border-top:1px solid var(--linha)}
-.ap-passos li::before{content:counter(p);display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--escuro);color:var(--escuro-texto);font:var(--peso-titulo) calc(var(--tx)*1.05)/1 var(--f-titulo)}
-@media (min-width:860px){.ap-passos{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px;margin-top:calc(var(--respiro)*1.4)}.ap-passos li{padding:16px 0}}
+.ap-passos{list-style:none;padding:0;margin-top:var(--respiro);display:grid;gap:0}
+.ap-passos li{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;padding:0 0 clamp(12px,2.4svh,22px)}
+.ap-ps-n{position:relative;z-index:1;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--escuro);color:var(--escuro-texto);font:var(--peso-titulo) calc(var(--tx)*1.05)/1 var(--f-titulo)}
+.ap-ps-t{padding-top:8px}
+.ap-passos li:not(:last-child)::after{content:"";position:absolute;left:18.5px;top:44px;bottom:4px;width:3px;border-radius:2px;background:var(--acento-t);opacity:.45;transform-origin:top center}
+.js .ap-passos li:has(+ li[data-e]:not(.ap-revelado))::after{opacity:0}
+@media (min-width:860px){.ap-passos{grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:0 24px;margin-top:calc(var(--respiro)*1.6)}.ap-passos li{grid-template-columns:none;gap:14px;padding:0;align-content:start}.ap-ps-t{padding-top:0}.ap-passos li:not(:last-child)::after{left:48px;right:-16px;top:18.5px;bottom:auto;width:auto;height:3px;transform-origin:left center}}
 .ap-midia{display:flex;justify-content:center;align-items:flex-start;gap:var(--gap,14px);margin-top:var(--respiro)}
 .ap-fig{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0}
 .ap-fig img{width:auto;height:var(--alt-img,360px);aspect-ratio:var(--ar);object-fit:contain;border-radius:6px;box-shadow:0 18px 36px -22px rgba(0,0,0,.55)}
@@ -108,6 +119,53 @@ p{text-wrap:pretty}
 .ap-botao.pdf{background:var(--acento);color:var(--escuro)}
 .tela:not([data-fundo="escuro"]) .ap-botao.pdf{background:var(--escuro);color:var(--escuro-texto)}
 .ap-botao.whats{background:#1a7f45;color:#fff}
+.ap-abre-destaque{width:fit-content;max-width:100%;margin:calc(var(--respiro)*.9) 0 0;padding:.16em .42em .2em;border:3px solid currentColor;border-radius:8px;font:var(--peso-titulo) calc(var(--t2)*.8)/1.1 var(--f-titulo);letter-spacing:var(--titulo-espaco,0);color:var(--escuro-texto);text-wrap:balance}
+.tela:not([data-fundo="escuro"]) .ap-abre-destaque{color:var(--acento-t)}
+.js .ap-midia.tem-antes{display:grid;justify-items:center;align-items:start}
+.js .ap-midia.tem-antes>.ap-fig{grid-area:1/1}
+.js .ap-midia.tem-antes:has(.ap-depois.ap-revelado) .ap-antes{opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
+.ap-antes figcaption{margin-top:6px;color:var(--ruim);font-weight:700;overflow-wrap:anywhere}
+.ap-depois .ap-cel-sobre{width:30%}
+@media (max-width:859px){.ap-depois .ap-cel-sobre{width:40%}}
+.ap-vel-col{display:flex;flex-direction:column;gap:clamp(6px,1.2svh,10px);min-width:0}
+.ap-vel-col .ap-nota{margin-top:0}
+@media (min-width:860px){.ap-vel:has(.ap-vel-col){grid-template-rows:auto auto;row-gap:clamp(6px,1.2svh,10px);align-items:stretch}.ap-vel:has(.ap-vel-col)>.ap-vel-cartao{grid-row:1;align-self:stretch}.ap-vel-col{display:grid;grid-row:1/span 2;grid-template-rows:subgrid}.ap-vel-col>.ap-vel-cartao{align-self:stretch}}
+.js .t-identidade[data-meio] .ap-id-caminhos>li:not(.ap-agora){display:none}
+.js .t-identidade[data-meio] .ap-id-hoje.ap-revelado{opacity:1}
+.js .t-identidade[data-meio] .ap-id-caminhos>li.ap-agora{display:block}
+.js .t-identidade[data-meio] .ap-id-caminhos>li.ap-agora p{margin:0 0 10px}
+.js .t-identidade[data-meio] .ap-id-fundos{gap:12px;flex-wrap:nowrap}
+.js .t-identidade[data-meio] .ap-id-fundos img{height:min(34svh,calc((min(100vw - 2 * var(--lado),1080px) - 24px) / var(--soma,6.6)))}
+@media (max-width:859px){.js .t-identidade[data-meio] .ap-id-fundos{flex-direction:column;align-items:flex-start;gap:8px}.js .t-identidade[data-meio] .ap-id-fundos img{height:auto;width:min(100%,calc((100svh - 330px) / 3 * 2.1))}}
+.ap-visor{position:relative;overflow:hidden;touch-action:pan-y pinch-zoom;border-radius:6px}
+.ap-visor img:not(:first-child){display:none}
+.js .ap-visor img:not(:first-child){display:block;position:absolute;inset:0;width:100%;height:100%}
+.js .ap-visor img{will-change:transform;user-select:none;-webkit-user-select:none}
+.ap-visor:focus-visible{outline:3px solid var(--acento-t);outline-offset:3px}
+.ap-visor-ctl{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:6px;min-height:28px}
+.ap-visor-seta{display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:50%;border:1px solid var(--texto);background:transparent;color:var(--texto);cursor:pointer;transition:transform .12s ease-out}
+.ap-visor-seta:active{transform:scale(.92)}
+.ap-visor-seta svg{width:14px;height:14px}
+.ap-visor-seta[aria-hidden="true"]{visibility:hidden}
+[data-fundo="escuro"] .ap-visor-seta{border-color:#fff;color:#fff}
+.ap-visor-pontos{display:flex;gap:4px}
+.ap-visor-pontos i{width:6px;height:6px;border-radius:50%;background:var(--linha)}
+.ap-visor-pontos i.atual{background:var(--acento-t)}
+.js .ap-midia:has(.ap-visor-ctl) .ap-fig:not(:has(.ap-visor-ctl)) figcaption{margin-top:42px}
+@media (max-width:859px){.ap-visor-ctl{gap:3px}.ap-visor-seta{width:24px;height:24px}.ap-visor-pontos{gap:3px}.ap-visor-pontos i{width:5px;height:5px}}
+.ap-fecho{position:relative;margin:calc(var(--respiro)*1.1) 0 0;background:var(--escuro-fundo,var(--escuro));color:#fff;border-radius:10px;padding:clamp(16px,3.2svh,36px) 26px;font:var(--peso-titulo) calc(var(--t2)*.95)/1.1 var(--f-titulo);letter-spacing:var(--titulo-espaco,0);text-wrap:balance}
+.ap-fecho-linha{position:absolute;left:0;right:0;top:0;height:3px;border-radius:10px 10px 0 0;background:rgba(255,255,255,.6);transform-origin:left center}
+.ap-fecho-txt{display:block}
+[data-fundo="escuro"] .ap-fecho{background:rgba(255,255,255,.1)}
+.tela:not([data-fundo="escuro"]) .ap-item.destaque{border:2px solid var(--acento-t);box-shadow:0 14px 30px -20px rgba(7,48,29,.55)}
+[data-fundo="escuro"] .ap-item.destaque,[data-fundo="escuro"] .ap-itens.numerados .ap-item.destaque{background:#fff;color:var(--texto);border-color:#fff;box-shadow:0 18px 40px -22px rgba(0,0,0,.6)}
+[data-fundo="escuro"] .ap-item.destaque p{color:var(--texto-2,var(--texto))}
+[data-fundo="escuro"] .ap-item.destaque .ap-num,[data-fundo="escuro"] .ap-item.destaque .ap-rot{color:var(--acento-t)}
+@media (max-width:859px){[data-fundo="escuro"] .ap-itens.numerados .ap-item.destaque{border-radius:6px;padding:10px 12px;margin:2px 0}}
+.ap-botao.valores{background:var(--acento);color:var(--escuro)}
+.tela:not([data-fundo="escuro"]) .ap-botao.valores{background:var(--escuro);color:var(--escuro-texto)}
+.ap-botao.pdf.segundo{background:transparent;color:var(--escuro-texto);box-shadow:inset 0 0 0 1.5px currentColor}
+.tela:not([data-fundo="escuro"]) .ap-botao.pdf.segundo{background:transparent;color:var(--texto)}
 @media (max-width:479px){.ap-botao{width:100%}}
 .rodape-padrao{background:var(--verde);color:#fff;padding:18px 0 20px}
 .rodape-padrao-fim{max-width:1080px;margin:0 auto;padding:0 var(--lado);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px}
@@ -127,7 +185,7 @@ p{text-wrap:pretty}
 [data-fundo="escuro"] .ap-pergunta{border-left-color:var(--acento);color:var(--escuro-texto)}
 .est-ruim{--est:var(--ruim,#b3261e)}.est-bom{--est:var(--bom,#2e7d32)}.est-medio{--est:var(--medio,#9a5b00)}
 .ap-item[class*="est-"]{border-top:4px solid var(--est)}
-@media (max-width:859px){.ap-itens.quatro{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:8px}.ap-itens.quatro .ap-item{padding:10px 12px;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}.ap-itens.quatro .ap-item h3{margin-top:4px}.ap-itens.quatro .ap-item p{margin-top:4px}.ap-itens.quatro .ap-rot{letter-spacing:.08em;align-self:start}.ap-itens.quatro .ap-alerta{text-wrap:balance;line-height:1.15}.ap-itens.quatro .ap-link{overflow-wrap:normal;font-size:12.5px}}
+@media (max-width:859px){.ap-itens.quatro:not(.numerados){grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:8px}.ap-itens.quatro:not(.numerados) .ap-item{padding:10px 12px;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}.ap-itens.quatro:not(.numerados) .ap-item h3{margin-top:4px}.ap-itens.quatro:not(.numerados) .ap-item p{margin-top:4px}.ap-itens.quatro:not(.numerados) .ap-rot{letter-spacing:.08em;align-self:start}.ap-itens.quatro:not(.numerados) .ap-alerta{text-wrap:balance;line-height:1.15}.ap-itens.quatro:not(.numerados) .ap-link{overflow-wrap:normal;font-size:12.5px}}
 .ap-barras{list-style:none;padding:0;margin-top:var(--respiro);display:grid;gap:clamp(6px,1.2svh,12px)}
 .ap-barra{background:var(--cartao);border:1px solid var(--linha);border-radius:6px;padding:clamp(7px,1.4svh,14px) 16px}
 .ap-barra.destaque{border:2px solid var(--acento-t)}
@@ -145,12 +203,13 @@ p{text-wrap:pretty}
 .ap-barra-trilho i{display:block;height:100%;border-radius:5px;background:var(--acento-t);transform-origin:left center;transform:scaleX(var(--v))}
 [data-fundo="escuro"] .ap-barra-trilho i{background:var(--acento)}
 .ap-barra[class*="est-"] .ap-barra-trilho i{background:var(--est)}
+.ap-barra.destaque[class*="est-"]{border-color:var(--est)}
 .ap-vel{display:grid;gap:clamp(8px,1.4svh,16px);margin-top:var(--respiro)}
 .ap-vel-cartao{background:var(--cartao);border:1px solid var(--linha);border-radius:8px;padding:clamp(10px,1.8svh,20px) 16px}
 .ap-vel-cartao.destaque{border:2px solid var(--acento-t)}
 .ap-vel-nome{font-size:var(--tn)}.ap-vel-nome b{font-size:calc(var(--tx)*1.02);font-weight:600;margin-right:6px}
 .ap-aneis{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:clamp(6px,1.2svh,14px)}
-.ap-aneis li{display:grid;justify-items:center;text-align:center;font-size:12.5px;line-height:1.2;gap:4px}
+.ap-aneis li{display:grid;justify-items:center;align-content:start;text-align:center;font-size:12.5px;line-height:1.2;gap:4px}
 .ap-aneis svg{grid-area:1/1;width:clamp(42px,min(12.5vw,7.6svh),66px);height:auto;transform:rotate(-90deg)}
 .ap-aneis b{grid-area:1/1;align-self:center;position:relative;z-index:1;font:700 clamp(14px,min(4vw,2.5svh),20px)/1 var(--f-texto);font-variant-numeric:tabular-nums}
 .ap-aneis i{grid-area:1/1;align-self:start;justify-self:end;font-style:normal;font-weight:700;position:relative;z-index:1}
@@ -181,7 +240,9 @@ p{text-wrap:pretty}
 .ap-itens.quatro .ap-item p{font-size:var(--tn);line-height:1.35}
 .ap-aneis{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:6px}
 .ap-aneis li{min-width:0}
-.ap-aneis span{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;max-width:100%}
+.ap-aneis span{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;max-width:100%}
+.ap-vel:not(.duplo) .ap-aneis{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+.ap-vel:not(.duplo) .ap-aneis li{justify-self:center}
 }
 .ap-mini{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:4px;margin-top:clamp(6px,1.2svh,14px)}
 .ap-mini li{display:grid;justify-items:center;text-align:center;gap:3px;font-size:12px;line-height:1.2}
@@ -195,9 +256,6 @@ p{text-wrap:pretty}
 .ap-mini .nota-ruim{--anel:#f33;--anel-fundo:#ffe8e8;color:#c00}
 .ap-mini span{color:var(--texto)}
 .ap-mini small{display:block;color:#b3261e;font-weight:600;font-size:12px}
-.js .ap-mini .a{stroke-dashoffset:150.8;transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1) calc(var(--i,0) * 90ms + 400ms)}
-.js .ap-entrou .ap-mini .a{stroke-dashoffset:calc(150.8 * (1 - var(--p)))}
-@media (prefers-reduced-motion:reduce){.js .ap-mini .a{stroke-dashoffset:calc(150.8 * (1 - var(--p)));transition:none}}
 .ap-buscas{list-style:none;padding:0;margin-top:var(--respiro);display:grid;gap:clamp(5px,1svh,8px)}
 .ap-buscas li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(5px,0.85svh,12px) 14px;background:var(--cartao);border:1px solid var(--linha);border-left:5px solid var(--est,var(--linha));border-radius:6px}
 .ap-busca-termo{min-width:0}
@@ -258,17 +316,22 @@ p{text-wrap:pretty}
 .ap-cel-sobre{position:absolute;right:0;bottom:0;width:22%;padding:4px;border-radius:14px}
 .ap-cel-sobre img{width:100%;height:auto;border-radius:10px}
 .tela-midia:has(.ap-disp) .ap-midia{justify-content:center}
-@media (max-width:859px){.ap-fig figcaption{align-self:stretch;contain:inline-size}.ap-disp{padding:0 18px 34px 0}.ap-cel-sobre{width:32%}}
+@media (max-width:859px){.ap-fig figcaption{align-self:stretch;contain:inline-size}.ap-disp{padding:0 18px 34px 0}.ap-cel-sobre{width:38%}}
 .ap-quadro{position:relative;line-height:0}
 .ap-quadro iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:6px;background:transparent;pointer-events:none}
+.js [data-e]:not(.ap-revelado){opacity:0;pointer-events:none}
+.ap-mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .02em .1em;margin:0 -.02em -.1em}
+.ap-dig{display:inline-block}
 .tela:not([data-fundo="escuro"]) :is(.ap-texto,.ap-nota,.ap-item p,.ap-barra-nome small,.ap-busca-termo small,.ap-fig figcaption,.ap-vel-linha,.ap-paleta small,.ap-id-caminhos p){color:var(--texto-2,var(--texto))}
 .tela:not([data-fundo="escuro"]) .ap-fig figcaption b,.tela:not([data-fundo="escuro"]) .ap-id-caminhos b{color:var(--acento-t)}
+.tela:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--acento-t)}
+.tela[data-fundo="escuro"]:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--escuro-texto)}
 @media (min-width:860px){
 .tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:30ch;margin-bottom:calc(var(--respiro)*.6)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) .ap-pergunta{color:var(--escuro-texto)}
-.tela:has(.ap-pergunta) h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:46ch}
-.tela[data-fundo="escuro"]:has(.ap-pergunta) h2{color:var(--escuro-texto)}
-.tela h2{max-width:34ch}
+.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:46ch}
+.tela[data-fundo="escuro"]:has(.ap-pergunta) h2,.tela[data-fundo="escuro"]:has(.ap-pergunta) h1.ap-h2{color:var(--escuro-texto)}
+.tela h2,.tela h1.ap-h2{max-width:34ch}
 .tela h1{max-width:20ch}
 }
 @media (max-height:640px){
@@ -289,7 +352,7 @@ p{text-wrap:pretty}
 }
 @media (max-height:600px) and (max-width:859px){
 .ap-pergunta{font-size:15px;line-height:1.22;margin-bottom:6px}
-.tela h2{font-size:19.5px}
+.tela h2,.tela h1.ap-h2{font-size:19.5px}
 .js .tela:not(.t-abertura){padding-top:8px}
 .ap-vel-tempo{font-size:13.5px}.ap-vel-tempo b{font-size:16px}
 .ap-aneis{margin-top:4px}
@@ -316,12 +379,13 @@ p{text-wrap:pretty}
 .ap-regra{gap:6px}
 }
 .ap-controle{display:none}
-.js body{height:100vh;height:100svh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.js body{height:100vh;height:100svh;height:100dvh;display:flex;flex-direction:column;overflow-x:clip}
 .js .ap-topo,.js .ap-controle{flex:none}
 .js .ap-palco{flex:1 1 auto;min-height:0;overflow:clip}
-.js .ap-trilho{display:flex;height:100%;transition:transform .45s cubic-bezier(.25,.8,.25,1);will-change:transform}
-.js .tela{flex:0 0 100%;height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;display:flex;flex-direction:column;justify-content:safe center;padding:clamp(12px,2.6svh,44px) var(--lado);visibility:hidden}
-.js .tela.ap-vis{visibility:visible}
+.js .ap-trilho{position:relative;height:100%}
+.js .tela{position:absolute;inset:0;width:100%;height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior-x:contain;scrollbar-width:none;display:flex;flex-direction:column;justify-content:safe center;padding:clamp(12px,2.6svh,44px) var(--lado);visibility:hidden}
+.js .tela.ap-vis{visibility:visible;z-index:1}
+.js .tela.ap-cima{z-index:2}
 .js .tela::-webkit-scrollbar{display:none}
 .js .ap-palco::after{content:"";position:absolute;left:0;right:0;bottom:0;height:44px;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--fade,#fff) 85%);opacity:0;transition:opacity .2s}
 .js .ap-palco.ap-mais::after{opacity:1}
@@ -336,6 +400,7 @@ p{text-wrap:pretty}
 .js .tela-midia .ap-miolo,.js .tela-fim .ap-miolo{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:safe center}
 .js .tela-midia .ap-midia{flex:1 1 auto;min-height:0;container-type:size}
 .js .ap-fig img{--alt-img:min(calc(100cqh - var(--leg,0px)),calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1)))}
+@media (max-width:859px){.js .ap-fig img{--alt-img:max(min(220px,calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1))),min(calc(100cqh - var(--leg,0px)),calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1))))}}
 .js .tela-fim{padding-bottom:0}
 .tela-fim[data-fundo="escuro"] .rodape-padrao{border-top:1px solid rgba(255,255,255,.25)}
 .js .tela-fim .rodape-padrao{flex:none;margin:clamp(10px,2svh,24px) calc(var(--lado)*-1) 0}
@@ -344,7 +409,10 @@ p{text-wrap:pretty}
 .js .t-barras.lado .ap-miolo{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
 .t-barras.lado .ap-barras{margin-top:0}
 .ap-vel{grid-template-columns:repeat(var(--colunas,2),minmax(0,1fr))}
-.js .tela-midia.lado .ap-midia{height:100%;margin-top:0;width:min(42vw,440px)}
+.js .tela-midia.lado .ap-midia{height:min(100%,70svh);margin-top:0;width:min(42vw,440px);align-items:center;align-self:center}
+.js .tela-midia.lado:has(.ap-disp) .ap-miolo{grid-template-columns:minmax(300px,.8fr) minmax(0,1.2fr);gap:40px}
+.js .tela-midia.lado:has(.ap-disp) .ap-midia{width:100%}
+.tela-midia .ap-disp .ap-cel-sobre{width:30%}
 .tela-midia:not(.lado) .ap-midia{justify-content:flex-start;gap:24px}
 }
 .js .ap-controle{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px var(--lado) calc(6px + env(safe-area-inset-bottom));background:var(--fundo);border-top:1px solid var(--linha)}
@@ -353,28 +421,57 @@ p{text-wrap:pretty}
 .ap-bt svg{width:18px;height:18px}
 .ap-bt.prox{background:var(--escuro);border-color:var(--escuro);color:var(--escuro-texto)}
 .ap-bt[aria-hidden="true"]{visibility:hidden}
+.ap-bt{transition:transform .12s ease-out}
+.ap-bt:active{transform:scale(.96)}
 .ap-meio{display:flex;align-items:center;gap:12px;flex:0 1 auto;min-width:0}
 .ap-pontos{display:none;gap:0}
 @media (min-width:480px){.ap-pontos{display:flex}}
 .ap-pontos button{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .ap-pontos button::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--linha)}
-.ap-pontos button[aria-current="true"]::before{background:var(--texto);width:20px;border-radius:5px}
+.ap-pontos button[aria-current="true"]::before{width:30px;border-radius:5px;background:linear-gradient(90deg,var(--texto) calc(var(--prog,1) * 100%),var(--linha) 0);transition:width .3s cubic-bezier(.16,1,.3,1)}
+.ap-pontos button[aria-current="true"]{width:38px}
 .ap-conta{font:600 14px/1 var(--f-texto);color:var(--texto);font-variant-numeric:tabular-nums;min-width:2.6em;text-align:center}
 @media (max-width:359px){.ap-bt{padding:0 14px}}
 @media (min-width:860px){.ap-controle>*{flex:none}.js .ap-controle{padding-left:max(var(--lado),calc(50vw - 540px));padding-right:max(var(--lado),calc(50vw - 540px))}}
-.js .ap-e{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 90ms + 80ms)}
-.js .ap-entrou .ap-e{opacity:1;transform:none}
-.js .ap-barra-trilho i{transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.7,.2,1) calc(var(--i,0) * 90ms + 350ms)}
-.js .ap-entrou .ap-barra-trilho i{transform:scaleX(var(--v))}
-.js .ap-aneis .a{stroke-dashoffset:150.8;transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1) calc(var(--i,0) * 90ms + 300ms)}
-.js .ap-entrou .ap-aneis .a{stroke-dashoffset:calc(150.8 * (1 - var(--p)))}
-.js .ap-selo{transform:scale(.4);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s ease;transition-delay:calc(var(--i,0) * 90ms + 450ms)}
-.js .ap-entrou .ap-selo{transform:none;opacity:1}
+.js [data-e]{transition:opacity .45s ease}
+.js .tela[data-meio] .ap-revelado:not(.ap-agora){opacity:.38}
+.ap-topo{view-transition-name:ap-topo}
+.ap-controle{view-transition-name:ap-controle}
+::view-transition-group(ap-topo),::view-transition-group(ap-controle){animation:none}
+::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-old(root){animation:.22s ease-in both ap-some}
+::view-transition-new(root){animation:.55s cubic-bezier(.16,1,.3,1) .08s both ap-surge}
+.ap-volta::view-transition-new(root){animation-name:ap-surge-volta}
+@keyframes ap-some{to{opacity:0}}
+@keyframes ap-surge{from{opacity:0;transform:translateX(24px)}}
+@keyframes ap-surge-volta{from{opacity:0;transform:translateX(-24px)}}
+.ap-dica{display:none;margin:8px 0 0;font:600 var(--tn)/1.3 var(--f-texto);color:var(--acento-t)}
+.tela[data-completa] .ap-dica{display:block}
+.tela[data-fundo="escuro"] .ap-dica{color:var(--escuro-texto)}
+.tela[data-completa] .ap-toca .ap-barra:not(.destaque),.tela[data-completa] .ap-toca .ap-pacote{cursor:pointer}
+.ap-barra-trilho{position:relative}
+.ap-dif{position:absolute;top:0;height:100%;background:var(--medio);transform-origin:left center}
+.ap-barra.ap-sel{border-color:var(--medio);box-shadow:0 0 0 1px var(--medio)}
+.tela:not([data-fundo="escuro"]) .ap-barra-nome small.ap-dif-txt{color:var(--medio);font-weight:700}
+.ap-pacote{transition:opacity .3s,transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s}
+.ap-pacotes.ap-escolheu .ap-pacote:not(.ap-sel){opacity:.5;transform:scale(.98)}
+.ap-pacote.ap-sel{box-shadow:0 0 0 3px var(--acento-t),0 18px 40px -22px rgba(7,48,29,.6)}
+.ap-pacote.destaque.ap-sel{box-shadow:0 0 0 3px #5fd39a,0 18px 40px -22px rgba(7,48,29,.6)}
+.ap-resumo-toque{margin:clamp(8px,1.4svh,14px) 0 0;background:var(--cartao);border:1px solid var(--linha);border-left:4px solid var(--acento-t);border-radius:8px;padding:10px 14px;font:600 var(--tx)/1.4 var(--f-texto);color:var(--texto)}
+.ap-resumo-toque b{color:var(--acento-t);font-weight:800}
+.ap-resumo-toque small{display:block;font-weight:500;font-size:var(--tn);color:var(--texto-2,var(--texto));margin-top:2px}
+.ap-hoje{display:inline-flex;gap:2px;margin-left:8px;vertical-align:middle;background:var(--creme);border-radius:999px;padding:2px}
+.ap-hoje button{font:700 12px/1 var(--f-texto);border:0;background:none;padding:6px 10px;border-radius:999px;cursor:pointer;color:var(--texto);min-height:28px}
+.ap-hoje button[aria-pressed="true"]{background:var(--acento-t);color:#fff}
+.ap-fora-hoje{display:none;align-items:center;gap:10px;margin:clamp(6px,1.2svh,12px) 0;font:700 var(--tx)/1.35 var(--f-texto);color:var(--ruim)}
+.ap-fora-hoje svg{width:34px;height:34px;flex:none}
+.ap-vel-cartao.ap-ehoje .ap-fora-hoje{display:flex}
+.ap-vel-cartao.ap-ehoje :is(.ap-vel-nome small,.ap-aneis,.ap-vel-tempo,.ap-vel-linha){display:none}
+.ap-vel-cartao.ap-ehoje{border-color:var(--ruim)}
 @media (prefers-reduced-motion:reduce){
-.js .ap-e,.js .ap-selo{opacity:1;transform:none;transition:none}
-.js .ap-barra-trilho i{transform:scaleX(var(--v));transition:none}
-.js .ap-aneis .a{stroke-dashoffset:calc(150.8 * (1 - var(--p)));transition:none}
-.js .ap-trilho{transition:none}
+.js [data-e],.ap-bt,.ap-pacote,.ap-pontos button::before{transition:none}
+::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+.js .ap-sobe,.js .ap-sm-parc,.js .ap-sm-parc:first-child,.js .ap-sm-parc:nth-child(3),.js .ap-sm-total b::after{transform:none;transition:none}
 }</style>
 </head>
 <body>
@@ -383,6 +480,7 @@ p{text-wrap:pretty}
   <symbol id="i-baixar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></symbol>
   <symbol id="i-alerta" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 1 21h22L12 2Zm1 15h-2v-2h2v2Zm0-4h-2V9h2v4Z"/></symbol>
   <symbol id="i-fora" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4 10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-ant" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0 6-6m-6 6 6 6"/></symbol>
   <symbol id="i-prox" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0-6-6m6 6-6 6"/></symbol>
 </svg>
@@ -392,159 +490,208 @@ p{text-wrap:pretty}
 </header>
 <main class="ap-palco" id="palco" aria-roledescription="apresentação">
   <div class="ap-trilho" id="trilho">
-<section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" aria-label="Tela 1 de 11" tabindex="-1">
+<section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" data-etapas="2" aria-label="Tela 1 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Emilson Antunes e Advogados Associados</p>
 <h1 class="ap-e" style="--i:1">Quanto custa não ser achado pelo cliente certo?</h1>
-<p class="ap-texto ap-e" style="--i:2">No Google, quem busca “advogado tributário Tatuapé” vê três escritórios do bairro, com 103 a 144 avaliações cada, e não vê o Emilson Antunes. O mesmo vale para trabalhista, empresarial e “escritório de advocacia Tatuapé”.</p>
-<p class="ap-nota ap-e" style="--i:3">Primeira página do Google, busca feita em 17/11/2026 com localização no Tatuapé.</p>
+<p class="ap-texto ap-e" style="--i:2" data-e="1">Quem procura “advogado tributário Tatuapé” no Google encontra Marcos Viveiro, Vinícius Santiago e Bantim, com 103 a 395 avaliações. A gente fez mais quatro buscas: trabalhista, empresarial, civil e “escritório de advocacia”.</p>
+<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2">O Emilson Antunes não aparece em nenhuma das cinco.</p>
+<p class="ap-nota ap-e" style="--i:4" data-e="1">Primeira página do Google no celular, com localização no Tatuapé, 01/12/2026.</p>
 </div>
 </section>
-<section class="tela t-lista" id="2" data-tela="2" data-fundo="claro" aria-label="Tela 2 de 11" tabindex="-1">
+<section class="tela tela-midia" id="2" data-tela="2" data-fundo="creme" data-etapas="1" aria-label="Tela 2 de 15" tabindex="-1">
+<div class="ap-miolo">
+<p class="ap-chapeu ap-e" style="--i:0">No celular do cliente</p>
+<p class="ap-pergunta ap-e" style="--i:1">O que o cliente vê quando procura um advogado?</p>
+<h2 class="ap-e" style="--i:2">O Google mostra a concorrência. Quem procura o seu nome acha um perfil <span style="color:var(--alerta)">sem nenhuma avaliação.</span></h2>
+<p class="ap-texto ap-e" style="--i:3">Quem busca “advogado tributário Tatuapé” vê três escritórios com nota 5,0. O perfil do escritório no Google não tem dono.</p>
+<div class="ap-midia" style="--n:2;--soma:0.8845;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 24px + 0px + 0px);--moldura:28px">
+<figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-cel"><div class="ap-quadro"><img src="img/g_cel_tributario_2026-12-01.webp" alt="Print do Google no celular, busca “advogado tributário Tatuapé”: no mapa aparecem Marcos Viveiro Advogados (5,0, 103 avaliações), Vinícius Santiago Advocacia (5,0, 145) e Bantim Advogados (5,0, 395); o Emilson Antunes não aparece." width="540" height="1221" draggable="false" style="--ar:540/1221"></div></div><figcaption><b>Tributário</b>Google, 01/12/2026</figcaption></figure>
+<figure class="ap-fig ap-e" style="--i:5" data-e="1"><div class="ap-cel"><div class="ap-quadro"><img src="img/g_cel_nome_2026-12-01.webp" alt="Print do Google no celular, busca “Emilson Antunes advogados”: o perfil do escritório aparece com fotos do prédio e botões, sem nenhuma estrela nem avaliação." width="540" height="1221" draggable="false" style="--ar:540/1221"></div></div><figcaption><b>Pelo nome</b>Google, 01/12/2026</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="tela tela-midia lado" id="3" data-tela="3" data-fundo="creme" data-etapas="1" aria-label="Tela 3 de 15" tabindex="-1">
+<div class="ap-miolo">
+<div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">O que já funciona</p>
+<p class="ap-pergunta ap-e" style="--i:1">Quem já acompanha o escritório?</p>
+<h2 class="ap-e" style="--i:2">6.683 pessoas seguem o escritório no Instagram. E o escritório não fala com elas.</h2>
+<p class="ap-texto ap-e" style="--i:3">O escritório atende empresas, e o dono de empresa contrata advogado em quem já confia. Então o objetivo agora é contato, e o conteúdo é de um dos sócios explicando a lei em vídeo curto. O custo é o tempo dele, um vídeo por semana gravado em lote, e a gente assume isso de olho aberto.</p>
+</div><div class="ap-midia" style="--n:1;--soma:1.8000;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 0px);--moldura:0px">
+<figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/ig_perfil_2026-11-11.webp" alt="Perfil @emilsonantunes_aa no Instagram: 0 posts, 6.683 seguidores e “Ainda não há nenhum post”." width="720" height="400" draggable="false" style="--ar:720/400"></div><figcaption><b>Instagram</b>@emilsonantunes_aa, 11/11/2026</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="tela t-lista" id="4" data-tela="4" data-fundo="claro" data-etapas="2" aria-label="Tela 4 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Como está hoje</p>
 <p class="ap-pergunta ap-e" style="--i:1">O que o cliente encontra quando te pesquisa?</p>
-<h2 class="ap-e" style="--i:2">Quatro canais, nenhum trabalhando a favor do escritório.</h2>
+<h2 class="ap-e" style="--i:2" data-e="2">Quatro canais no ar. Nenhum trabalha pelo escritório.</h2>
 <ul class="ap-itens quatro" style="--colunas:4">
-<li class="ap-item tem-alerta est-ruim ap-e" style="--i:3"><span class="ap-rot">Site <span class="ap-alerta"><svg aria-hidden="true"><use href="#i-alerta"/></svg>Para resolver já</span></span><h3>Tema pronto de 2016</h3><p>Ainda mostra páginas de demonstração do tema e frases de autoelogio.</p><a class="ap-link" href="https://eaaa.com.br/lawyer/william-stiller/" target="_blank" rel="noopener">eaaa.<wbr>com.<wbr>br/<wbr>lawyer/<wbr>william-stiller<svg aria-hidden="true"><use href="#i-fora"/></svg></a></li>
-<li class="ap-item est-ruim ap-e" style="--i:4"><span class="ap-rot">Facebook</span><h3>Parado desde 2022</h3><p>179 publicações, no máximo 4 reações cada.</p><span></span></li>
-<li class="ap-item est-medio ap-e" style="--i:5"><span class="ap-rot">Instagram</span><h3>Público sem conteúdo</h3><p>6.683 seguidores e nenhuma publicação visível.</p><span></span></li>
-<li class="ap-item est-ruim ap-e" style="--i:6"><span class="ap-rot">Google</span><h3>Perfil sem dono</h3><p>Não reivindicado e sem avaliações.</p><span></span></li>
+<li class="ap-item tem-alerta est-ruim ap-e" style="--i:3" data-e="1"><span class="ap-rot">Site <span class="ap-alerta"><svg aria-hidden="true"><use href="#i-alerta"/></svg>Para resolver já</span></span><h3>Tema pronto de 2016</h3><p>Ainda abre páginas de demonstração do tema, com advogado e depoimento que não existem.</p><a class="ap-link" href="https://eaaa.com.br/lawyer/william-stiller/" target="_blank" rel="noopener">eaaa.<wbr>com.<wbr>br/<wbr>lawyer/<wbr>william-stiller<svg aria-hidden="true"><use href="#i-fora"/></svg></a></li>
+<li class="ap-item est-ruim ap-e" style="--i:4" data-e="1"><span class="ap-rot">Facebook</span><h3>Parado desde 2022</h3><p>179 publicações, no máximo 4 reações cada.</p><span></span></li>
+<li class="ap-item est-medio ap-e" style="--i:5" data-e="1"><span class="ap-rot">Instagram</span><h3>Nenhuma publicação</h3><p>O perfil existe, tem seguidores e está vazio.</p><span></span></li>
+<li class="ap-item est-ruim ap-e" style="--i:6" data-e="1"><span class="ap-rot">Google</span><h3>Perfil sem dono</h3><p>O escritório não administra o próprio perfil.</p><span></span></li>
 </ul>
 </div>
 </section>
-<section class="tela t-barras lado" id="3" data-tela="3" data-fundo="creme" aria-label="Tela 3 de 11" tabindex="-1">
+<section class="tela t-barras lado" id="5" data-tela="5" data-fundo="creme" data-etapas="2" aria-label="Tela 5 de 15" tabindex="-1">
 <div class="ap-miolo">
-<div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Google</p>
+<div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Perfil no Google</p>
 <p class="ap-pergunta ap-e" style="--i:1">Quem cuida do seu nome no Google?</p>
-<h2 class="ap-e" style="--i:2">O primeiro contato de muita gente.</h2>
-<p class="ap-nota ap-e" style="--i:3">Mapa do Google para “advogado tributário Tatuapé” em 26/11/2026.</p>
+<h2 class="ap-e" style="--i:2" data-e="2">Os três escritórios do mapa somam 643 avaliações. O Emilson Antunes tem zero.</h2>
+<p class="ap-nota ap-e" style="--i:3" data-e="2">Mapa do Google para “advogado tributário Tatuapé”, 01/12/2026.</p>
 </div><ul class="ap-barras">
 <li class="ap-barra destaque est-ruim ap-e" style="--i:4"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Emilson Antunes</b><small>perfil sem dono</small></span><span class="ap-barra-valor"><b data-numero="0">0</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.0000"></i></div></li>
-<li class="ap-barra ap-e" style="--i:5"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Vinícius Santiago Advocacia</b><small>nota 5,0</small></span><span class="ap-barra-valor"><b data-numero="145">145</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.3699"></i></div></li>
-<li class="ap-barra ap-e" style="--i:6"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Marcos Viveiro Advogados</b><small>nota 5,0</small></span><span class="ap-barra-valor"><b data-numero="103">103</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.2628"></i></div></li>
-<li class="ap-barra ap-e" style="--i:7"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Bantim Advogados</b><small>nota 5,0</small></span><span class="ap-barra-valor"><b data-numero="392">392</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:1.0000"></i></div></li>
+<li class="ap-barra ap-e" style="--i:5" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Marcos Viveiro Advogados</b><small>nota 5,0</small></span><span class="ap-barra-valor"><b data-numero="103">103</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.2608"></i></div></li>
+<li class="ap-barra ap-e" style="--i:6" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Vinícius Santiago Advocacia</b><small>nota 5,0</small></span><span class="ap-barra-valor"><b data-numero="145">145</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:0.3671"></i></div></li>
+<li class="ap-barra ap-e" style="--i:7" data-e="1"><div class="ap-barra-topo"><span class="ap-barra-nome"><b>Bantim Advogados</b><small>nota 5,0</small></span><span class="ap-barra-valor"><b data-numero="395">395</b> <small>avaliações</small></span></div><div class="ap-barra-trilho" aria-hidden="true"><i style="--v:1.0000"></i></div></li>
 </ul>
 </div>
 </section>
-<section class="tela t-buscas" id="4" data-tela="4" data-fundo="claro" aria-label="Tela 4 de 11" tabindex="-1">
+<section class="tela t-buscas" id="6" data-tela="6" data-fundo="claro" data-etapas="2" aria-label="Tela 6 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Onde o cliente te acha</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem o cliente encontra quando procura um advogado no Tatuapé?</p>
-<h2 class="ap-e" style="--i:2">Nas cinco buscas, o escritório não aparece.</h2>
+<p class="ap-pergunta ap-e" style="--i:1">Quem o cliente encontra quando procura advogado no Tatuapé?</p>
+<h2 class="ap-e" style="--i:2" data-e="2">Cinco buscas. Em nenhuma o escritório aparece.</h2>
 <ul class="ap-buscas">
-<li class="est-ruim ap-e" style="--i:3"><span class="ap-busca-termo"><b>advogado tributário</b><small>aparecem Vinícius Santiago, Marcos Viveiro e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
-<li class="est-ruim ap-e" style="--i:4"><span class="ap-busca-termo"><b>advogado trabalhista</b><small>aparecem Marcos Viveiro, Zanellato e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
-<li class="est-ruim ap-e" style="--i:5"><span class="ap-busca-termo"><b>advogado empresarial</b><small>aparecem Bantim, Marcos Viveiro e Moreira e Roschel</small></span><span class="ap-selo">Não aparece</span></li>
-<li class="est-ruim ap-e" style="--i:6"><span class="ap-busca-termo"><b>advogado civil</b><small>aparecem Mayara Carpanezi, Marcos Viveiro e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
-<li class="est-ruim ap-e" style="--i:7"><span class="ap-busca-termo"><b>escritório de advocacia</b><small>aparecem Marcos Viveiro, Mayara Carpanezi e Moreira e Roschel</small></span><span class="ap-selo">Não aparece</span></li>
+<li class="est-ruim ap-e" style="--i:3" data-e="1"><span class="ap-busca-termo"><b>advogado tributário</b><small>aparecem Marcos Viveiro, Vinícius Santiago e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
+<li class="est-ruim ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>advogado trabalhista</b><small>aparecem Moreira e Roschel, Marcos Viveiro e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
+<li class="est-ruim ap-e" style="--i:5" data-e="1"><span class="ap-busca-termo"><b>advogado empresarial</b><small>aparecem Moreira e Roschel, Bantim e Marcos Viveiro</small></span><span class="ap-selo">Não aparece</span></li>
+<li class="est-ruim ap-e" style="--i:6" data-e="1"><span class="ap-busca-termo"><b>advogado civil</b><small>aparecem Oliveira e Nishihata, Marcos Viveiro e Raphael Araujo</small></span><span class="ap-selo">Não aparece</span></li>
+<li class="est-ruim ap-e" style="--i:7" data-e="1"><span class="ap-busca-termo"><b>escritório de advocacia</b><small>aparecem Moreira e Roschel, Marcos Viveiro e Bantim</small></span><span class="ap-selo">Não aparece</span></li>
 </ul>
-<p class="ap-nota ap-e" style="--i:8">Buscas com “Tatuapé”, primeira página do Google com localização no bairro, em 26/11/2026.</p>
+<p class="ap-nota ap-e" style="--i:8" data-e="2">Buscas com “Tatuapé”, primeira página do Google no celular, 01/12/2026.</p>
 </div>
 </section>
-<section class="tela t-kit" id="5" data-tela="5" data-fundo="claro" aria-label="Tela 5 de 11" tabindex="-1">
+<section class="tela t-buscas" id="7" data-tela="7" data-fundo="creme" data-etapas="2" aria-label="Tela 7 de 15" tabindex="-1">
 <div class="ap-miolo">
-<p class="ap-chapeu ap-e" style="--i:0">Kit do site</p>
-<h2 class="ap-e" style="--i:1">As cores e as letras do site novo.</h2>
-<div class="ap-kit"><ul class="ap-letras"><li class="ap-e" style="--i:2"><p class="ap-letra-rot"><b>Newsreader</b> títulos</p><p class="ap-letra-amostra" style="font-family:'Kit Newsreader',Georgia,serif;font-weight:400">O jurídico da empresa, do contrato ao tribunal.</p></li><li class="ap-e" style="--i:3"><p class="ap-letra-rot"><b>IBM Plex Sans</b> texto e botões</p><p class="ap-letra-amostra" style="font-family:'Kit Plex',system-ui,sans-serif;font-weight:400">Consultoria preventiva e atuação em processos judiciais e administrativos.</p></li></ul><div class="ap-kit-cores"><div class="ap-kit-logo ap-e" style="--i:4;background:#141f2b"><img src="img/logo_escritorio.webp" alt="Logo do escritório Emilson Antunes e Advogados Associados, o mesmo de hoje" width="747" height="96" draggable="false"></div><ul class="ap-paleta ap-e" style="--i:5"><li><i style="background:#141f2b"></i><b>Azul-tinta</b><small>topo, capa e rodapé</small></li><li><i style="background:#1a2430"></i><b>Tinta</b><small>textos</small></li><li><i style="background:#c9a66b"></i><b>Dourado</b><small>botões e destaques no escuro</small></li><li><i style="background:#82632e"></i><b>Dourado escuro</b><small>destaques no claro</small></li><li><i style="background:#f3efe7"></i><b>Creme</b><small>faixas claras</small></li><li><i style="background:#ffffff"></i><b>Branco</b><small>fundo do site</small></li></ul>
-</div></div>
+<p class="ap-chapeu ap-e" style="--i:0">Quanto vale o clique</p>
+<p class="ap-pergunta ap-e" style="--i:1">Quanto vale um cliente empresa para o escritório?</p>
+<h2 class="ap-e" style="--i:2" data-e="2">O clique em “advogado empresarial” chega a R$ 71 em São Paulo. Quem paga isso sabe quanto vale um cliente.</h2>
+<ul class="ap-buscas">
+<li class=" ap-e" style="--i:3" data-e="1"><span class="ap-busca-termo"><b>advogado empresarial</b><small>100 a 1 mil buscas por mês</small></span><span class="ap-selo">até R$ 70,93</span></li>
+<li class=" ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>assessoria jurídica empresarial</b><small>10 a 100 buscas por mês</small></span><span class="ap-selo">até R$ 73,41</span></li>
+<li class=" ap-e" style="--i:5" data-e="1"><span class="ap-busca-termo"><b>escritório de advocacia empresarial</b><small>10 a 100 buscas por mês</small></span><span class="ap-selo">até R$ 71,09</span></li>
+<li class=" ap-e" style="--i:6" data-e="1"><span class="ap-busca-termo"><b>advogado trabalhista para empresas</b><small>10 a 100 buscas por mês</small></span><span class="ap-selo">até R$ 56,93</span></li>
+<li class=" ap-e" style="--i:7" data-e="1"><span class="ap-busca-termo"><b>advogado tributarista</b><small>100 a 1 mil buscas por mês</small></span><span class="ap-selo">até R$ 34,29</span></li>
+</ul>
+<p class="ap-nota ap-e" style="--i:8" data-e="2">Planejador de palavras-chave do Google Ads, cidade de São Paulo, média de nov/2025 a out/2026; maior lance para o topo da página, 01/12/2026.</p>
 </div>
 </section>
-<section class="tela tela-midia" id="6" data-tela="6" data-fundo="creme" aria-label="Tela 6 de 11" tabindex="-1">
+<section class="tela tela-midia" id="8" data-tela="8" data-fundo="creme" data-etapas="2" aria-label="Tela 8 de 15" tabindex="-1">
 <div class="ap-miolo">
-<p class="ap-chapeu ap-e" style="--i:0">Site novo</p>
-<h2 class="ap-e" style="--i:1">Moderno, direto, com a sede e as pessoas do escritório à frente.</h2>
-<p class="ap-texto ap-e" style="--i:2">Cada área tem página própria com o que o escritório faz e perguntas frequentes. Feito para aparecer no Google e nas respostas de IA.</p>
-<div class="ap-midia" style="--n:1;--soma:1.6000;--leg:calc(0px + 0px + 64px);--moldura:52px">
-<figure class="ap-fig ap-disp ap-e" style="--i:3"><div class="ap-nav"><img src="img/capa_pc.webp" alt="Primeira tela do site de exemplo do escritório no computador." width="960" height="600" draggable="false" style="--ar:960/600"></div><div class="ap-cel ap-cel-sobre"><img src="img/capa_cel.webp" alt="A mesma primeira tela no celular, com “O jurídico da empresa, do contrato ao tribunal.” e o botão Falar pelo WhatsApp." width="540" height="994" draggable="false"></div></figure>
+<p class="ap-chapeu ap-e" style="--i:0">Site de hoje e site novo</p>
+<p class="ap-pergunta ap-e" style="--i:1">E quando o cliente clicar em “Site”?</p>
+<h2 class="ap-e" style="--i:2">Sai a foto genérica. Entra a sede do escritório.</h2>
+<p class="ap-texto ap-e" style="--i:3">Hoje o site abre com foto genérica e a faixa de cookies na frente. No site de exemplo, cada área tem página própria, com perguntas frequentes, e o WhatsApp fica sempre à vista no celular. <a href="https://ativaleads.com.br/eaaa/" target="_blank" rel="noopener">Ver o site de exemplo completo</a></p>
+<div class="ap-midia tem-antes" style="--n:1;--soma:1.6000;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 64px + 0px);--moldura:52px">
+<figure class="ap-fig ap-antes ap-e" style="--i:4" data-e="1"><div class="ap-disp"><div class="ap-nav"><img src="img/hoje_pc_s100.webp" alt="O site eaaa.com.br de hoje no computador: foto de banco de imagem com pessoas num escritório, “Direito do Trabalho” e a faixa de cookies por cima." width="960" height="600" draggable="false" style="--ar:960/600"></div><div class="ap-cel ap-cel-sobre"><img src="img/hoje_cel_s100.webp" alt="O mesmo site no celular, com a faixa de cookies cobrindo a tela." width="540" height="994" draggable="false"></div></div><figcaption>eaaa.com.br hoje, 01/12/2026</figcaption></figure>
+<figure class="ap-fig ap-disp ap-depois ap-e" style="--i:5" data-e="2"><div class="ap-nav"><img src="img/capa_pc.webp" alt="Primeira tela do site de exemplo do escritório no computador, com a foto da sede no Edifício Geon." width="960" height="600" draggable="false" style="--ar:960/600"></div><div class="ap-cel ap-cel-sobre"><img src="img/capa_cel.webp" alt="A mesma primeira tela no celular, com “O jurídico da empresa, do contrato ao tribunal.” e o botão Falar pelo WhatsApp." width="540" height="994" draggable="false"></div></figure>
 </div>
 </div>
 </section>
-<section class="tela t-aneis" id="7" data-tela="7" data-fundo="claro" aria-label="Tela 7 de 11" tabindex="-1">
+<section class="tela t-aneis" id="9" data-tela="9" data-fundo="claro" data-etapas="3" aria-label="Tela 9 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">PageSpeed do Google</p>
 <p class="ap-pergunta ap-e" style="--i:1">Quanto tempo o cliente espera antes de ir para o próximo?</p>
-<h2 class="ap-e" style="--i:2">Velocidade e qualidade: site atual × site novo.</h2>
+<h2 class="ap-e" style="--i:2" data-e="3">No celular, o site de hoje leva 9,9 s para abrir. O novo, 1,7 s.</h2>
 <div class="ap-vel duplo" style="--colunas:2">
-<div class="ap-vel-cartao ap-e" style="--i:3"><p class="ap-vel-nome"><b>Site atual</b> <small>eaaa.com.br</small></p><ul class="ap-aneis"><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.58"/></svg><b data-numero="58">58</b><span>Desempenho</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.98"/></svg><b data-numero="98">98</b><span>Acessibilidade</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.77"/></svg><b data-numero="77">77</b><span>Boas práticas</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.92"/></svg><b data-numero="92">92</b><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>9,8 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 80 · 91 · 77 · 92 · <a href="https://pagespeed.web.dev/analysis/https-eaaa-com-br/rp05j6qs6f?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
-<div class="ap-vel-cartao destaque ap-e" style="--i:4"><p class="ap-vel-nome"><b>Site novo</b> <small>proposta</small></p><ul class="ap-aneis"><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Desempenho</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Acessibilidade</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Boas práticas</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.66"/></svg><b data-numero="66">66</b><i>*</i><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>1,6 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 100 · 100 · 100 · 66* · <a href="https://pagespeed.web.dev/analysis/https-ativaleads-com-br-eaaa/cqjpvlwg67?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
+<div class="ap-vel-cartao ap-e" style="--i:3" data-e="1"><p class="ap-vel-nome"><b>Site de hoje</b> <small>eaaa.com.br</small></p><ul class="ap-aneis"><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.58"/></svg><b data-numero="58">58</b><span>Desempenho</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.98"/></svg><b data-numero="98">98</b><span>Acessibilidade</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.77"/></svg><b data-numero="77">77</b><span>Boas práticas</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.92"/></svg><b data-numero="92">92</b><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>9,9 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 80 · 91 · 77 · 92 · <a href="https://pagespeed.web.dev/analysis/https-eaaa-com-br/x380wn2zygfi0sucgdt4h9?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
+<div class="ap-vel-col"><div class="ap-vel-cartao destaque ap-e" style="--i:4" data-e="2"><p class="ap-vel-nome"><b>Site novo</b> <small>site de exemplo</small></p><ul class="ap-aneis"><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Desempenho</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Acessibilidade</span></li><li class="nota-bom"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:1.00"/></svg><b data-numero="100">100</b><span>Boas práticas</span></li><li class="nota-medio"><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="24"/><circle class="a" cx="28" cy="28" r="24" style="--p:0.66"/></svg><b data-numero="66">66</b><i>*</i><span>SEO</span></li></ul><p class="ap-vel-tempo"><b>1,7 s</b> para mostrar o conteúdo principal no celular</p><p class="ap-vel-linha">No computador: 100 · 100 · 100 · 66* · <a href="https://pagespeed.web.dev/analysis/https-ativaleads-com-br-eaaa/mirn3jk4bx5cslh43sxukb?form_factor=mobile" target="_blank" rel="noopener">ver relatório</a></p></div>
+<p class="ap-nota ap-e" style="--i:5" data-e="3">Notas do celular, de 0 a 100 (Google, 01/12/2026). *SEO em 66 porque a proposta está fechada para o Google.</p>
 </div>
-<p class="ap-nota ap-e" style="--i:5">Notas do celular, de 0 a 100 (Google, 17/11/2026). *SEO em 66 porque a proposta está fechada para o Google.</p>
+</div>
 </div>
 </section>
-<section class="tela tela-midia" id="8" data-tela="8" data-fundo="creme" aria-label="Tela 8 de 11" tabindex="-1">
+<section class="tela tela-midia" id="10" data-tela="10" data-fundo="creme" data-etapas="1" aria-label="Tela 10 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Instagram e Facebook</p>
-<p class="ap-pergunta ap-e" style="--i:1">Que dúvida o seu cliente leva ao Google antes de te ligar?</p>
-<h2 class="ap-e" style="--i:2">Temas que o escritório já tratou, refeitos.</h2>
-<div class="ap-midia" style="--n:2;--soma:1.6000;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px);--moldura:0px">
-<figure class="ap-fig ap-e" style="--i:3"><div class="ap-quadro"><img src="img/carrossel_tributario.webp" alt="Primeira tela do carrossel de exemplo “Pagou tributo a mais? O que a lei prevê.”" width="540" height="675" draggable="false" loading="lazy" style="--ar:540/675"></div><figcaption><b>Carrossel</b>Pagou tributo a mais? O que a lei prevê.</figcaption></figure>
-<figure class="ap-fig ap-e" style="--i:4"><div class="ap-quadro"><img src="img/carrossel_trabalhista.webp" alt="Primeira tela do carrossel de exemplo “Contratar como PJ? Quando vira vínculo de emprego.”" width="540" height="675" draggable="false" loading="lazy" style="--ar:540/675"></div><figcaption><b>Carrossel</b>Contratar como PJ? Quando vira vínculo de emprego.</figcaption></figure>
+<p class="ap-pergunta ap-e" style="--i:1">Que dúvida o cliente leva ao Google antes de te ligar?</p>
+<h2 class="ap-e" style="--i:2">Toda semana, o escritório explica a lei que mexe com o negócio do cliente.</h2>
+<p class="ap-texto ap-e" style="--i:3">Amostras feitas para esta conversa: um post, um carrossel e um Reel.</p>
+<div class="ap-midia" style="--n:3;--soma:2.1625;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 34px);--moldura:0px">
+<figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/post_cbs.webp" alt="Post de exemplo: “Em 2027, sua empresa para de pagar PIS e Cofins. E começa a pagar outra coisa.”, com a CBS da reforma tributária e a Lei Complementar 214/2025." width="540" height="675" draggable="false" loading="lazy" style="--ar:540/675"></div><figcaption><b>Post</b>PIS e Cofins acabam em 2027.</figcaption></figure>
+<figure class="ap-fig ap-e" style="--i:5" data-e="1"><div class="ap-quadro ap-visor" data-visor data-contador="arte" tabindex="0" aria-roledescription="carrossel" aria-label="Carrossel"><img src="img/carrossel_trib_1.webp" alt="Capa do carrossel de exemplo “Pagou tributo a mais? O que a lei prevê.”; nas telas seguintes, quem pode pedir a restituição, até quando e por onde começa." width="540" height="675" draggable="false" style="--ar:540/675"><img src="img/carrossel_trib_2.webp" alt="Capa do carrossel de exemplo “Pagou tributo a mais? O que a lei prevê.”; nas telas seguintes, quem pode pedir a restituição, até quando e por onde começa. · tela 2 de 6" width="540" height="675" draggable="false" loading="lazy"><img src="img/carrossel_trib_3.webp" alt="Capa do carrossel de exemplo “Pagou tributo a mais? O que a lei prevê.”; nas telas seguintes, quem pode pedir a restituição, até quando e por onde começa. · tela 3 de 6" width="540" height="675" draggable="false" loading="lazy"><img src="img/carrossel_trib_4.webp" alt="Capa do carrossel de exemplo “Pagou tributo a mais? O que a lei prevê.”; nas telas seguintes, quem pode pedir a restituição, até quando e por onde começa. · tela 4 de 6" width="540" height="675" draggable="false" loading="lazy"><img src="img/carrossel_trib_5.webp" alt="Capa do carrossel de exemplo “Pagou tributo a mais? O que a lei prevê.”; nas telas seguintes, quem pode pedir a restituição, até quando e por onde começa. · tela 5 de 6" width="540" height="675" draggable="false" loading="lazy"><img src="img/carrossel_trib_6.webp" alt="Capa do carrossel de exemplo “Pagou tributo a mais? O que a lei prevê.”; nas telas seguintes, quem pode pedir a restituição, até quando e por onde começa. · tela 6 de 6" width="540" height="675" draggable="false" loading="lazy"></div><figcaption><b>Carrossel</b>Tributo pago a mais.</figcaption></figure>
+<figure class="ap-fig ap-e" style="--i:6" data-e="1"><div class="ap-quadro" data-reel="reels/reel.html" data-reel-titulo="Reel de exemplo “O contrato de PJ, sozinho, não protege a sua empresa.”: os quatro sinais de vínculo de emprego da CLT, um por vez, e o fecho “Cada caso depende dos fatos.”"><img src="img/reel_pj.webp" alt="Reel de exemplo “O contrato de PJ, sozinho, não protege a sua empresa.”: os quatro sinais de vínculo de emprego da CLT, um por vez, e o fecho “Cada caso depende dos fatos.”" width="540" height="960" draggable="false" loading="lazy" style="--ar:540/960"></div><figcaption><b>Reel</b>Quando o PJ vira vínculo.</figcaption></figure>
 </div>
 </div>
 </section>
-<section class="tela t-lista" id="9" data-tela="9" data-fundo="escuro" aria-label="Tela 9 de 11" tabindex="-1">
+<section class="tela t-lista" id="11" data-tela="11" data-fundo="claro" data-etapas="2" aria-label="Tela 11 de 15" tabindex="-1">
+<div class="ap-miolo">
+<p class="ap-chapeu ap-e" style="--i:0">Feito para esta conversa</p>
+<h2 class="ap-e" style="--i:1">Isto o escritório já recebeu.</h2>
+<ul class="ap-itens quatro" style="--colunas:4">
+<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Site</span><h3>Um site de exemplo, com as quatro áreas</h3><p>Amostra para esta conversa, com nota 100 no PageSpeed do Google.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3>1 post, 1 carrossel e 1 Reel animado</h3><p>Amostras com a identidade do escritório e dentro da regra da OAB.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google</span><h3>5 buscas e 6 escritórios concorrentes</h3><p>As 643 avaliações de quem lidera o mapa e o preço do clique.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Diagnóstico</span><h3>Os quatro canais, um por um</h3><p>Site, Facebook, Instagram e o perfil do Google.</p><span></span></li>
+</ul>
+<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt">Mas isso é só a ponta do iceberg.</span></p>
+</div>
+</section>
+<section class="tela t-lista" id="12" data-tela="12" data-fundo="escuro" data-etapas="1" aria-label="Tela 12 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">O que fazemos</p>
-<h2 class="ap-e" style="--i:1">Relatório, site, redes e tráfego.</h2>
-<ul class="ap-itens numerados" style="--colunas:3">
-<li class="ap-item ap-e" style="--i:2"><span class="ap-rot"><span class="ap-num">01</span></span><h3>Relatório estratégico</h3><p>Onde o escritório está hoje, o que a concorrência faz e o que fazer nos próximos 90 dias.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:3"><span class="ap-rot"><span class="ap-num">02</span></span><h3>Site, perfis e Google</h3><p>Site novo no endereço de sempre, perfil do Google e redes repaginados e CRM ligado.</p><span></span></li>
-<li class="ap-item ap-e" style="--i:4"><span class="ap-rot"><span class="ap-num">03</span></span><h3>Redes, Google e anúncios</h3><p>Publicações e um vídeo curto por semana com um advogado; anúncio só de conteúdo informativo.</p><span></span></li>
+<h2 class="ap-e" style="--i:1">Primeiro, o plano. Depois, a execução.</h2>
+<ul class="ap-itens numerados quatro" style="--colunas:4">
+<li class="ap-item destaque ap-e" style="--i:2" data-e="1"><span class="ap-rot"><span class="ap-num">01</span></span><h3>Relatório estratégico</h3><p>A estratégia do escritório: diagnóstico completo, concorrência, quem aparece no conteúdo, metas para 3, 6 e 12 meses e o plano dos primeiros 90 dias.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3>Site, fotos e perfis</h3><p>Site novo no endereço de sempre, sessão de fotos profissional, perfil do Google com dono, Instagram e Facebook repaginados. E o CRM: de onde veio cada contato e se virou cliente, sem o conteúdo do caso.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot"><span class="ap-num">03</span></span><h3>Redes e Google</h3><p>Por semana: 3 Reels, 2 carrosséis e 3 posts no 1º mês; 3 de cada no 2º; 4 de cada a partir do 3º. São 548 peças no 1º ano. Um Reel por semana é com um dos sócios, os outros são animados. No Google, todo post também vai para o perfil: 184 no ano. Todo texto conferido pela regra da OAB.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot"><span class="ap-num">04</span></span><h3>Campanhas</h3><p>No Instagram, no Facebook e no Google Ads, com criativos feitos pela Ativaleads e só com conteúdo informativo, como a OAB pede. A verba é paga pelo escritório direto à Meta e ao Google.</p><span></span></li>
 </ul>
 </div>
 </section>
-<section class="tela t-passos" id="10" data-tela="10" data-fundo="claro" aria-label="Tela 10 de 11" tabindex="-1">
+<section class="tela t-lista" id="13" data-tela="13" data-fundo="creme" data-etapas="1" aria-label="Tela 13 de 15" tabindex="-1">
+<div class="ap-miolo">
+<p class="ap-chapeu ap-e" style="--i:0">Antes de decidir</p>
+<h2 class="ap-e" style="--i:1">Nada sai da regra da OAB, e nada prende o escritório.</h2>
+<ul class="ap-itens quatro" style="--colunas:4">
+<li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">OAB</span><h3>“A OAB não deixa.”</h3><p>Deixa conteúdo que explica a lei, com o nome e a inscrição do escritório. É só isso que a gente publica, e cada texto passa pelo escritório antes.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Indicação</span><h3>“Cliente de advogado vem por indicação.”</h3><p>E o indicado procura o nome do escritório no Google antes de ligar. Hoje ele acha um perfil sem nenhuma avaliação.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Tempo</span><h3>“Não tenho tempo para gravar.”</h3><p>Um vídeo de 30 a 40 segundos por semana, gravado em lote. Roteiro, edição e publicação ficam com a gente.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Risco</span><h3>“E se não der certo?”</h3><p>Sem fidelidade. Toda semana o relatório mostra o que andou, e o escritório decide se a gente continua.</p><span></span></li>
+</ul>
+</div>
+</section>
+<section class="tela t-passos" id="14" data-tela="14" data-fundo="claro" data-etapas="4" aria-label="Tela 14 de 15" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Próximos passos</p>
-<h2 class="ap-e" style="--i:1">Do esboço ao ar.</h2>
-<ol class="ap-passos">
-<li class="ap-e" style="--i:2">Conversa para escolher a direção visual e responder o que falta.</li>
-<li class="ap-e" style="--i:3">Relatório estratégico apresentado em reunião.</li>
-<li class="ap-e" style="--i:4">Sessão de fotos e revisão dos textos pelo escritório.</li>
-<li class="ap-e" style="--i:5">Site no ar, CRM ligado e Instagram retomado.</li>
+<h2 class="ap-e" style="--i:1">Implantação pronta em até 15 dias depois das fotos e do “ok” do escritório.</h2>
+<ol class="ap-passos" style="--n:4">
+<li class="ap-e" style="--i:2" data-e="1"><span class="ap-ps-n" aria-hidden="true">1</span><span class="ap-ps-t">Conversa para escolher o pacote e qual dos sócios grava os vídeos.</span></li>
+<li class="ap-e" style="--i:3" data-e="2"><span class="ap-ps-n" aria-hidden="true">2</span><span class="ap-ps-t">Relatório estratégico apresentado em reunião.</span></li>
+<li class="ap-e" style="--i:4" data-e="3"><span class="ap-ps-n" aria-hidden="true">3</span><span class="ap-ps-t">Sessão de fotos e revisão dos textos pelo escritório.</span></li>
+<li class="ap-e" style="--i:5" data-e="4"><span class="ap-ps-n" aria-hidden="true">4</span><span class="ap-ps-t">Site no ar, Google com dono, CRM ligado e Instagram retomado.</span></li>
 </ol>
 </div>
 </section>
-<section class="tela tela-fim" id="11" data-tela="11" data-fundo="escuro" aria-label="Tela 11 de 11" tabindex="-1">
+<section class="tela tela-fim" id="15" data-tela="15" data-fundo="escuro" aria-label="Tela 15 de 15" tabindex="-1">
 <div class="ap-miolo">
-<p class="ap-chapeu ap-e" style="--i:0">Ativaleads · novembro de 2026</p>
-<h2 class="ap-e" style="--i:1">Proposta de valores</h2>
-<p class="ap-texto ap-e" style="--i:2">Implantação e as opções de pacotes mensais, em PDF.</p>
-<div class="ap-botoes ap-e" style="--i:3"><a class="ap-botao pdf" href="../social/Proposta_Ativaleads_EAAA.pdf" download><svg aria-hidden="true"><use href="#i-baixar"/></svg>Baixar o PDF</a></div>
+<p class="ap-chapeu ap-e" style="--i:0">Emilson Antunes e Advogados Associados</p>
+<h2 class="ap-e" style="--i:1">Hoje quem dá depoimento pelo escritório é o Tyrion Lannister. Quer um cliente de verdade no lugar dele?</h2>
+<p class="ap-texto ap-e" style="--i:2">O personagem de Game of Thrones assina um depoimento no site de hoje, com o nome Emilson Antunes no topo e um texto de enchimento em latim (<a href="https://eaaa.com.br/testimonial/tyrion-lannister/" target="_blank" rel="noopener">eaaa.com.br/testimonial/tyrion-lannister</a>). Do site ao relatório semanal, a gente cuida de tudo. Da sua parte, é só decidir por onde começar.</p>
 </div>
-<footer class="rodape-padrao"><div class="rodape-padrao-fim"><a href="https://ativaleads.com.br/ativaleads/" aria-label="Ativaleads"><img src="img/ativaleads-2026-branco-300.webp" alt="Ativaleads" width="300" height="49" loading="lazy"></a><div class="rodape-padrao-textos"><p class="rodape-padrao-prop">Proposta para Emilson Antunes e Advogados Associados · novembro de 2026</p><p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p><p class="rodape-padrao-extra">Esboço para conversa. Textos legais devem ser revisados pelo escritório antes de qualquer publicação.</p></div></div></footer>
+<footer class="rodape-padrao"><div class="rodape-padrao-fim"><a href="https://ativaleads.com.br/ativaleads/" aria-label="Ativaleads"><img src="img/ativaleads-2026-branco-300.webp" alt="Ativaleads" width="300" height="49" loading="lazy"></a><div class="rodape-padrao-textos"><p class="rodape-padrao-prop">Proposta para Emilson Antunes e Advogados Associados · dezembro de 2026</p><p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p><p class="rodape-padrao-extra">Esboço para conversa. Textos legais devem ser revisados pelo escritório antes de qualquer publicação.</p></div></div></footer>
 </section>
   </div>
 </main>
 <div class="ap-controle" role="group" aria-label="Navegação entre as telas">
   <button type="button" class="ap-bt ant" data-ap="ant"><svg aria-hidden="true"><use href="#i-ant"/></svg>Voltar</button>
-  <div class="ap-meio"><div class="ap-pontos" data-ap="pontos"></div><span class="ap-conta" data-ap="conta" aria-live="polite">1/11</span></div>
+  <div class="ap-meio"><div class="ap-pontos" data-ap="pontos"></div><span class="ap-conta" data-ap="conta" aria-live="polite">1/15</span></div>
   <button type="button" class="ap-bt prox" data-ap="prox">Avançar<svg aria-hidden="true"><use href="#i-prox"/></svg></button>
 </div>
 <script>(function(){
-var d = document, trilho = d.getElementById("trilho"), palco = d.getElementById("palco");
-var telas = [].slice.call(trilho.children), n = telas.length, i = -1;
+var d = document, B = d.body, trilho = d.getElementById("trilho"), palco = d.getElementById("palco");
+var telas = [].slice.call(trilho.children), n = telas.length, i = -1, ocupado = false, empurra = false;
 var ant = d.querySelector('[data-ap="ant"]'), prox = d.querySelector('[data-ap="prox"]');
 var conta = d.querySelector('[data-ap="conta"]'), pontos = d.querySelector('[data-ap="pontos"]');
 var reduz = window.matchMedia("(prefers-reduced-motion: reduce)");
-var espera = null;
+var ctl = d.querySelector(".ap-controle");
 telas.forEach(function(t, k){
 var b = d.createElement("button"); b.type = "button"; b.setAttribute("aria-label", "Tela " + (k + 1) + " de " + n);
-b.addEventListener("click", function(){ vai(k, true); }); pontos.appendChild(b);
+b.addEventListener("click", function(){ if (k !== i) { empurra = true; vai(k); } }); pontos.appendChild(b);
 });
-
-function conta0(t){
-if (reduz.matches) return;
-[].forEach.call(t.querySelectorAll("[data-numero]"), function(b){
-var fim = +b.getAttribute("data-numero"), t0 = null, atraso = 350;
-if (!fim) return;
-b.textContent = "0";
-function passo(ts){ if (t0 === null) t0 = ts + atraso; var p = Math.max(0, Math.min(1, (ts - t0) / 1000)); var v = Math.round(fim * (1 - Math.pow(1 - p, 3))); b.textContent = v.toLocaleString("pt-BR"); if (p < 1) requestAnimationFrame(passo); }
-requestAnimationFrame(passo);
-setTimeout(function(){ b.textContent = fim.toLocaleString("pt-BR"); }, 1700);
-});
-}
 
 function reels(k){
 telas.forEach(function(t, j){
@@ -555,42 +702,442 @@ else if (j !== k && f) q.removeChild(f);
 });
 });
 }
+
+
+
+
+
+
+
+
+var EXPO = "cubic-bezier(.16,1,.3,1)", MOLA = "cubic-bezier(.34,1.56,.64,1)", SUAVE = "cubic-bezier(.65,0,.35,1)", DADO = "cubic-bezier(.35,.1,.35,1)";
+var relogios = [];
+function depois(ms, f){ relogios.push(setTimeout(f, ms)); }
+function anim(el, kf, o){ if (!el || !el.animate) return null; o = o || {}; if (!o.fill) o.fill = "backwards"; return el.animate(kf, o); }
+function restaura1(b){ if (b.hasAttribute("data-txt")) { b.textContent = b.getAttribute("data-txt"); b.removeAttribute("data-txt"); b.removeAttribute("aria-label"); } }
+function restaura(raiz){ [].forEach.call((raiz || d).querySelectorAll("[data-txt]"), restaura1); }
+function limpa(){ relogios.forEach(clearTimeout); relogios = []; }
+function oculto(el){ return !!el.closest("[data-e]:not(.ap-revelado)"); }
+
+function pulsa(el, ms, s){ if (!el) return; depois(ms, function(){ var b = getComputedStyle(el).transform; b = b === "none" ? "" : b + " ";
+el.animate([{ transform: b + "scale(1)" }, { transform: b + "scale(" + (s || 1.06) + ")" }, { transform: b + "scale(1)" }], { duration: 300, easing: "ease-out" }); }); }
+
+function entra(el, ms, dy, dur){ anim(el, [{ opacity: 0, transform: "translateY(" + (dy == null ? 18 : dy) + "px)" }, { opacity: 1, transform: "none" }], { duration: dur || 650, delay: ms || 0, easing: EXPO }); }
+
+function contar(b, dur, atraso){
+var fim = +b.getAttribute("data-numero"); if (!fim) return;
+if (!b.hasAttribute("data-txt")) b.setAttribute("data-txt", b.textContent);
+var t0 = null; b.textContent = "0";
+function passo(ts){ if (!b.hasAttribute("data-txt")) return; if (t0 === null) t0 = ts + atraso;
+var p = Math.max(0, Math.min(1, (ts - t0) / dur)); p = 1 - Math.pow(1 - p, 2.2);
+b.textContent = Math.round(fim * p).toLocaleString("pt-BR"); if (p < 1) requestAnimationFrame(passo); else restaura1(b); }
+requestAnimationFrame(passo);
+}
+
+function dados(el, atraso){
+atraso = atraso || 0;
+[].forEach.call(el.querySelectorAll(".ap-barra-trilho i"), function(f){
+var v = parseFloat(f.style.getPropertyValue("--v")) || 1, dur = 380 + 1700 * v;
+anim(f, [{ transform: "scaleX(0)" }, { transform: "scaleX(" + v + ")" }], { duration: dur, delay: atraso, easing: DADO });
+var b = f.closest("li").querySelector("[data-numero]"); if (b) contar(b, dur, atraso);
+});
+[].forEach.call(el.querySelectorAll(".ap-aneis li, .ap-mini li"), function(li, k){
+var c = li.querySelector(".a"); if (!c) return;
+var p = parseFloat(c.style.getPropertyValue("--p")) || 1, dur = 380 + 1500 * p, at = atraso + k * 70;
+anim(c, [{ strokeDashoffset: 150.8 }, { strokeDashoffset: 150.8 * (1 - p) }], { duration: dur, delay: at, easing: DADO });
+var b = li.querySelector("[data-numero]"); if (b) contar(b, dur, at);
+});
+}
+
+function heroi(b, ms){
+if (!b) return 0; var txt = b.getAttribute("data-txt") || b.textContent; ms = ms || 0;
+b.setAttribute("data-txt", txt); b.setAttribute("aria-label", txt);
+b.innerHTML = '<span class="ap-mask" aria-hidden="true">' + txt.split("").map(function(c){ return '<span class="ap-dig">' + (/\s/.test(c) ? "&nbsp;" : c) + "</span>"; }).join("") + "</span>";
+var ds = b.querySelectorAll(".ap-dig");
+[].forEach.call(ds, function(dg, k){ dg.animate([{ transform: "translateY(110%)" }, { transform: "none" }], { duration: 900, delay: ms + k * 55, easing: EXPO, fill: "backwards" }); });
+var fim = ms + ds.length * 55 + 950;
+depois(fim, function(){ restaura1(b); });
+return fim;
+}
+function checks(el, at){
+[].forEach.call(el.querySelectorAll(".ap-checks li"), function(li, k){ entra(li, at + k * 110, 12, 600);
+var u = li.querySelector("use"); if (u) anim(u, [{ strokeDashoffset: 20 }, { strokeDashoffset: 0 }], { duration: 380, delay: at + 140 + k * 110, easing: "ease-out" }); });
+}
+
+function entrou(t, base){
+var tit = [].filter.call(t.querySelectorAll(".ap-chapeu, .ap-pergunta, h1, h2"), function(e){ return !e.closest("[data-e]"); });
+var at = base;
+if (!t._vt) { tit.forEach(function(e, k){ entra(e, base + k * 80); }); at = base + tit.length * 90; } else at = base + 120;
+t._vt = false;
+var bl = [].filter.call(t.querySelectorAll(".ap-e"), function(e){ return tit.indexOf(e) < 0 && !oculto(e) && !(e.parentElement && e.parentElement.closest(".ap-e")); });
+bl.forEach(function(e, k){ entra(e, at + k * 90); dados(e, at + 150 + k * 90); });
+}
+
+function regua(t, fase){
+var r = t.querySelector(".ap-regua"); if (!r) return;
+var lim = parseFloat(r.style.getPropertyValue("--lim")) || .6, tri = r.querySelector(".ap-regua-trilho"), W = tri.getBoundingClientRect().width;
+var pino = r.querySelector(".ap-regua-pino"), rot = pino.querySelector("b"), max = +pino.getAttribute("data-max"), teto = +pino.getAttribute("data-lim");
+var de = fase === 1 ? 0 : lim, ate = fase === 1 ? lim : 1, at = fase === 1 ? 500 : 150, D = fase === 1 ? 1300 : 1000;
+var fill = tri.querySelector(fase === 1 ? ".dentro" : ".acima"), acima = tri.querySelector(".acima");
+if (!rot.getAttribute("data-final")) rot.setAttribute("data-final", rot.textContent);
+fill.style.transform = "";
+if (fase === 1) acima.style.transform = "scaleX(0)";
+fill.animate([{ transform: "scaleX(0)" }, { transform: "none" }], { duration: D, delay: at, easing: SUAVE, fill: "backwards" });
+var px = function(p){ return "translateX(" + (-(1 - p) * W) + "px)"; };
+pino.style.transform = fase === 1 ? px(lim) : "";
+pino.animate([{ transform: px(de) }, { transform: px(ate) }], { duration: D, delay: at, easing: SUAVE, fill: "backwards" });
+var t0 = null, ease = function(p){ return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; };
+function passo(ts){
+if (t0 === null) t0 = ts + at;
+var p = ease(Math.max(0, Math.min(1, (ts - t0) / D))), pos = de + (ate - de) * p;
+pino.classList.toggle("dir", pos < .5);
+rot.textContent = "R$ " + (Math.round(max * pos / 100) * 100).toLocaleString("pt-BR");
+if (p < 1 && t.classList.contains("ap-vis")) requestAnimationFrame(passo);
+else { rot.textContent = fase === 1 ? "R$ " + teto.toLocaleString("pt-BR") : rot.getAttribute("data-final"); pino.classList.toggle("dir", fase === 1 && lim < .5); }
+}
+requestAnimationFrame(passo);
+if (fase === 1) { entra(r.querySelector(".ap-regua-legenda .dentro"), at + D - 200, 8, 500); pulsa(r.querySelector(".ap-regua-marcas .m1"), at + D - 120, 1.15); }
+}
+
+function finaliza(t){
+if (t.getAnimations) t.getAnimations({ subtree: true }).forEach(function(a){ if (a.effect && a.effect.target === t) return; try { a.finish(); } catch (x) { a.cancel(); } });
+restaura(t);
+[].forEach.call(t.querySelectorAll("[data-html]"), restauraHtml);
+[].forEach.call(t.querySelectorAll(".ap-regua-trilho i, .ap-regua-pino"), function(x){ x.style.transform = ""; x.classList.remove("dir"); });
+[].forEach.call(t.querySelectorAll(".ap-regua-pino b[data-final]"), function(b){ b.textContent = b.getAttribute("data-final"); });
+}
+
+function combinado(t, el){
+var outros = [].slice.call(t.querySelectorAll(".ap-pacote:not(.destaque)")), lis = el.querySelectorAll(".ap-checks li");
+[].forEach.call(lis, function(li, k){
+var nome = li.textContent.replace(/^Tudo d[ao] /, "").trim(), at = 450 + k * 320;
+var de = outros.filter(function(c){ var h = c.querySelector("h3"); return h && h.textContent.trim() === nome; })[0];
+entra(li, at, 12, 600);
+var u = li.querySelector("use"); if (u) anim(u, [{ strokeDashoffset: 20 }, { strokeDashoffset: 0 }], { duration: 380, delay: at + 140, easing: "ease-out" });
+if (de) { var op = getComputedStyle(de).opacity; anim(de, [{ boxShadow: "0 0 0 0 rgba(0,122,63,0)", opacity: op }, { boxShadow: "0 0 0 3px rgba(0,122,63,.9)", opacity: 1, offset: .3 }, { boxShadow: "0 0 0 0 rgba(0,122,63,0)", opacity: op }], { duration: 900, delay: at - 120, easing: "ease-out", fill: "none" }); }
+});
+var deEl = el.querySelector(".ap-pc-de"); if (deEl && deEl.textContent) entra(deEl, 450 + lis.length * 320, 8, 600);
+}
+
+var revela = {
+"t-preco": function(t, els){
+els.forEach(function(el){
+if (el.classList.contains("ap-bloco")) {
+entra(el, 0, 40, 800); entra(el.querySelector("h2, h3"), 120, 16, 700); entra(el.querySelector(".ap-bloco-sub"), 220, 10, 600);
+checks(el, 330);
+} else if (el.classList.contains("ap-preco-cartao")) {
+
+anim(el, [{ opacity: 0, transform: "scale(.9)" }, { opacity: 1, transform: "none" }], { duration: 750, easing: MOLA });
+entra(el.querySelector(".ap-preco-rot"), 200, 10, 600);
+var f = heroi(el.querySelector(".ap-preco-valor b"), 380);
+entra(el.querySelector(".ap-preco-sub"), f - 600, 10, 600);
+entra(el.querySelector(".ap-preco-cond"), f - 350, 14, 700);
+} else if (el.classList.contains("ap-prazo")) {
+var pts = el.querySelectorAll(".ap-pz-pto");
+entra(pts[0], 0, 10, 600);
+anim(el.querySelector(".ap-pz-linha i"), [{ transform: "scaleX(0)" }, { transform: "none" }], { duration: 1100, delay: 300, easing: SUAVE });
+anim(el.querySelector(".ap-pz-linha b"), [{ opacity: 0, transform: "translate(-50%,10px)" }, { opacity: 1, transform: "translateX(-50%)" }], { duration: 600, delay: 800, easing: EXPO });
+entra(pts[1], 1300, 10, 600);
+}
+});
+},
+"t-pacotes": function(t, els){
+els.forEach(function(el){
+if (el.classList.contains("ap-pc-valor")) {
+
+var card = el.closest(".ap-pacote"), s = card && card.querySelector(".ap-pc-de s");
+if (s) try { s.animate([{ transform: "scaleX(0)" }, { transform: "none" }], { pseudoElement: "::after", duration: 550, easing: EXPO, fill: "backwards" }); } catch (x) {}
+var f = heroi(el.querySelector("b"), 450); entra(el.querySelector("small"), f - 500, 8, 500);
+} else if (el.classList.contains("ap-pc-selo")) entra(el, 1250, -10, 600);
+else if (el.classList.contains("ap-pacote")) {
+anim(el, [{ opacity: 0, transform: "translateY(40px) scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 800, easing: EXPO });
+entra(el.querySelector("h3"), 120, 14, 650); entra(el.querySelector(".ap-pc-sub"), 200, 10, 600);
+if (el.classList.contains("destaque")) combinado(t, el);
+else { heroi(el.querySelector(".ap-pc-valor b"), 300); entra(el.querySelector(".ap-pc-valor small"), 800, 8, 500); checks(el, 420); }
+}
+});
+},
+
+"t-passos": function(t, els){
+var vertical = !matchMedia("(min-width:860px)").matches;
+els.forEach(function(li){
+var ant = li.previousElementSibling, at = 0;
+if (ant) { try { ant.animate([{ transform: vertical ? "scaleY(0)" : "scaleX(0)", opacity: .45 }, { transform: "none", opacity: .45 }], { pseudoElement: "::after", duration: 600, easing: SUAVE, fill: "backwards" }); } catch (x) {} at = 450; }
+anim(li, [{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: at });
+anim(li.querySelector(".ap-ps-n"), [{ opacity: 0, transform: "scale(2.2) rotate(-12deg)" }, { opacity: 1, transform: "scale(.92) rotate(2deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 520, delay: at, easing: "cubic-bezier(.5,0,.6,1)" });
+entra(li.querySelector(".ap-ps-t"), at + 300, 12, 650);
+});
+},
+"t-conta": function(t, els){
+els.forEach(function(el){
+if (el.tagName === "LI") { entra(el, 0, 30, 750); entra(el.querySelector("span"), 200, 10, 650); }
+else if (el.classList.contains("ap-teto")) { entra(el, 0, 40, 800); entra(el.querySelector(".ap-teto-txt"), 200, 10, 600); regua(t, 1); }
+else if (el.classList.contains("acima")) { regua(t, 2); entra(el, 1000, 8, 600); pulsa(el, 1600, 1.06); }
+else if (el.classList.contains("ap-teto-ex")) entra(el, 1400, 12, 700);
+});
+},
+"tela-fim": function(t, els){
+els.forEach(function(el){
+if (el.classList.contains("ap-resumo")) {
+[].forEach.call(el.querySelectorAll(".ap-rs-linha, .ap-rs-op"), function(l, k){ entra(l, k * 120, 16, 700); });
+pulsa(el.querySelector(".ap-rs-linha.destaque"), 1100, 1.03);
+} else entra(el, el.classList.contains("ap-botoes") ? 200 : 0, 16, 700);
+});
+}
+};
+
+function iceberg(t, el){
+var ul = t.querySelector(".ap-itens");
+if (ul) anim(ul, [{ transform: "none" }, { transform: "translateY(-12px) scale(.97)", offset: .45 }, { transform: "none" }], { duration: 1300, easing: SUAVE, fill: "none" });
+anim(el.querySelector(".ap-fecho-linha"), [{ transform: "scaleX(0)" }, { transform: "none" }], { duration: 700, delay: 150, easing: EXPO });
+anim(el, [{ clipPath: "inset(0 0 100% 0 round 10px)" }, { clipPath: "inset(0 0 0 0 round 10px)" }], { duration: 900, delay: 350, easing: EXPO });
+palavras(el.querySelector(".ap-fecho-txt"), 600);
+}
+
+function palavras(tx, at){
+if (!tx || tx.hasAttribute("data-html")) return;
+var txt = tx.textContent.trim(); tx.setAttribute("data-html", tx.innerHTML); tx.setAttribute("aria-label", txt);
+tx.innerHTML = txt.split(/\s+/).map(function(w){ return '<span class="ap-mask" aria-hidden="true"><span class="ap-dig">' + w + "</span></span>"; }).join(" ");
+var ws = tx.querySelectorAll(".ap-dig");
+[].forEach.call(ws, function(w, k){ w.animate([{ transform: "translateY(110%)" }, { transform: "none" }], { duration: 850, delay: at + k * 70, easing: EXPO, fill: "backwards" }); });
+depois(at + ws.length * 70 + 900, function(){ restauraHtml(tx); });
+}
+
+function carimbo(t, el){
+anim(el, [{ opacity: 0, transform: "scale(2.3) rotate(-7deg)" }, { opacity: 1, transform: "scale(.95) rotate(1deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 560, delay: 80, easing: "cubic-bezier(.5,0,.6,1)" });
+anim(t.querySelector(".ap-miolo"), [{ transform: "none" }, { transform: "translateY(4px)", offset: .3 }, { transform: "translateY(-1px)", offset: .65 }, { transform: "none" }], { duration: 280, delay: 420, fill: "none" });
+}
+function restauraHtml(el){ if (el.hasAttribute("data-html")) { el.innerHTML = el.getAttribute("data-html"); el.removeAttribute("data-html"); el.removeAttribute("aria-label"); } }
+function geral(t, els){ els.forEach(function(el, j){
+if (el.classList.contains("ap-fecho")) return iceberg(t, el);
+if (el.classList.contains("ap-abre-destaque")) { carimbo(t, el); return; }
+if (el.classList.contains("ap-depois")) {
+
+entra(el.querySelector(".ap-nav"), 0, 24, 700);
+var cel = el.querySelector(".ap-cel-sobre");
+anim(cel, [{ opacity: 0, transform: "translateY(40px) scale(.85)" }, { opacity: 1, transform: "none" }], { duration: 800, delay: 380, easing: MOLA });
+pulsa(cel, 1300, 1.06); return;
+}
+entra(el, j * 90); dados(el, 180 + j * 90);
+[].forEach.call(el.classList.contains("destaque") ? [el] : el.querySelectorAll(".ap-item.destaque"), function(x){ pulsa(x, 700 + j * 90, 1.03); });
+}); }
+function nEt(t){ return +t.getAttribute("data-etapas") || 0; }
+function et(t){ return +t.getAttribute("data-etapa") || 0; }
+
+function poeEtapa(t, e, animar){
+var tot = nEt(t); e = Math.max(0, Math.min(tot, e)); t.setAttribute("data-etapa", e);
+var novos = [];
+[].forEach.call(t.querySelectorAll("[data-e]"), function(x){ var m = +x.getAttribute("data-e");
+x.classList.toggle("ap-agora", m === e);
+if (m <= e) { if (!x.classList.contains("ap-revelado")) { x.classList.add("ap-revelado"); if (m === e) novos.push(x); } } else x.classList.remove("ap-revelado"); });
+if (e > 0 && e < tot) t.setAttribute("data-meio", ""); else t.removeAttribute("data-meio");
+if (e >= tot) t.setAttribute("data-completa", ""); else t.removeAttribute("data-completa");
+if (!animar) finaliza(t);
+else if (novos.length) {
+
+rolaAte(t, novos[0]);
+if (!reduz.matches && t.animate) { var f = null; for (var c in revela) if (t.classList.contains(c)) f = revela[c]; (f || geral)(t, novos); }
+}
+botoes();
+}
+
+function rolaAte(t, alvo){
+var tr = t.getBoundingClientRect(), r = alvo.getBoundingClientRect(), pe = Math.min(tr.bottom, ctl ? ctl.getBoundingClientRect().top : innerHeight);
+var modo = reduz.matches ? "auto" : "smooth";
+if (r.bottom > pe - 8) t.scrollBy({ top: Math.min(r.top - tr.top - 12, r.bottom - pe + 24), behavior: modo });
+
+
+
+
+else if (alvo.matches("h1, h2") && t.scrollTop > 0) t.scrollTo({ top: 0, behavior: modo });
+else if (r.top < tr.top + 8) t.scrollBy({ top: r.top - tr.top - 12, behavior: modo });
+}
+function botoes(){ if (i < 0) return; var t = telas[i], tot = nEt(t), e = et(t), fimDe = i === n - 1 && e >= tot;
+if (fimDe && d.activeElement === prox) ant.focus();
+some(ant, i === 0); some(prox, fimDe);
+
+[].forEach.call(pontos.children, function(b, j){ b.style.setProperty("--prog", j === i && tot ? e / tot : 1); }); }
+function avanca(){ if (ocupado) return; var t = telas[i]; if (et(t) < nEt(t)) { poeEtapa(t, et(t) + 1, true); marca(); } else if (i < n - 1) { empurra = true; vai(i + 1); } }
 function daHash(){ var k = parseInt((location.hash || "").slice(1), 10); return k >= 1 && k <= n ? k - 1 : 0; }
 function some(b, sim){ b.setAttribute("aria-hidden", sim ? "true" : "false"); b.tabIndex = sim ? -1 : 0; }
-function deixa(a, b){ telas.forEach(function(t, k){ var ve = k >= Math.min(a, b) && k <= Math.max(a, b); t.classList.toggle("ap-vis", ve); }); }
-function vai(k, empurra, semAnimar){
+function mostra(t){ t.classList.add("ap-vis"); t.inert = false; t.setAttribute("aria-hidden", "false"); }
+function esconde(t){ t.classList.remove("ap-vis", "ap-cima"); t.inert = true; t.setAttribute("aria-hidden", "true"); }
+function solta(t){ t.getAnimations().forEach(function(a){ if (a.effect && a.effect.target === t) a.cancel(); }); }
+
+var NOMES = [[".ap-chapeu", "ap-vt-chapeu"], [".ap-pergunta", "ap-vt-perg"], ["h1, h2", "ap-vt-tit"]];
+function nomeia(t, sim){ NOMES.forEach(function(p){ var e = [].filter.call(t.querySelectorAll(p[0]), function(x){ return !x.closest("[data-e]"); })[0]; if (e) e.style.viewTransitionName = sim ? p[1] : ""; }); }
+function troca(de, para, frente, entra){
+if (d.startViewTransition) {
+B.classList.toggle("ap-volta", !frente);
+nomeia(de, true);
+var vt = d.startViewTransition(function(){ nomeia(de, false); esconde(de); mostra(para); nomeia(para, true); para._vt = true; entra(); });
+return vt.finished.then(function(){ nomeia(para, false); B.classList.remove("ap-volta"); });
+}
+mostra(para); para.classList.add("ap-cima");
+anim(de, [{ opacity: 1 }, { opacity: 0 }], { duration: 220, easing: "ease-in", fill: "forwards" });
+var a = anim(para, [{ opacity: 0, transform: "translateX(" + (frente ? 24 : -24) + "px)" }, { opacity: 1, transform: "none" }], { duration: 520, delay: 100, easing: EXPO });
+entra();
+return a.finished.then(function(){ esconde(de); solta(de); para.classList.remove("ap-cima"); });
+}
+
+var comHash = /^#\d+$/.test(location.hash);
+function vai(k, semAnimar){
 k = Math.max(0, Math.min(n - 1, k));
-var de = i < 0 ? k : i; i = k;
-clearTimeout(espera);
-trilho.style.transition = semAnimar || reduz.matches ? "none" : "";
-deixa(de, i);
-trilho.style.transform = "translate3d(" + (-100 * i) + "%,0,0)";
-espera = setTimeout(function(){ deixa(i, i); }, semAnimar || reduz.matches ? 0 : 480);
-telas.forEach(function(t, j){ var atual = j === i; t.inert = !atual; t.setAttribute("aria-hidden", atual ? "false" : "true"); });
-if (!telas[i].classList.contains("ap-entrou")) { telas[i].classList.add("ap-entrou"); conta0(telas[i]); }
+if (k === i || ocupado) { empurra = false; return; }
+var frente = i < 0 ? !comHash : k > i;
+var de = i < 0 ? null : telas[i], para = telas[k]; i = k;
+limpa(); if (de) { finaliza(de); soltaToques(de); }
+para.classList.add("ap-entrou");
+
+para.scrollTop = 0;
+poeEtapa(para, frente ? 0 : nEt(para), false);
+telas.forEach(function(t){ if (t !== para && t !== de) esconde(t); t.inert = t !== para; t.setAttribute("aria-hidden", t === para ? "false" : "true"); });
+
+
+if (!de || semAnimar || reduz.matches) { if (de) esconde(de); mostra(para); }
+else {
+ocupado = true;
+var fim = function(){ ocupado = false; marca(); };
+troca(de, para, frente, function(){ if (frente) entrou(para, 0); else para._vt = false; }).then(fim, function(){ esconde(de); mostra(para); fim(); });
+}
 reels(i);
 var foco = d.activeElement;
-some(ant, i === 0); some(prox, i === n - 1);
-if ((foco === ant && i === 0) || (foco === prox && i === n - 1)) (i === 0 ? prox : ant).focus();
+botoes();
+if ((foco === ant && i === 0) || (foco === prox && prox.getAttribute("aria-hidden") === "true")) (i === 0 ? prox : ant).focus();
 conta.textContent = (i + 1) + "/" + n;
 [].forEach.call(pontos.children, function(b, j){ b.setAttribute("aria-current", j === i ? "true" : "false"); });
 var alvo = "#" + (i + 1);
 if (location.hash !== alvo) { try { history[empurra ? "pushState" : "replaceState"](null, "", alvo); } catch (e) {} }
+empurra = false;
 }
-ant.addEventListener("click", function(){ vai(i - 1, true); });
-prox.addEventListener("click", function(){ vai(i + 1, true); });
+ant.addEventListener("click", function(){ empurra = true; vai(i - 1); });
+prox.addEventListener("click", avanca);
 d.addEventListener("keydown", function(e){
 if (e.altKey || e.ctrlKey || e.metaKey || (d.querySelector(".ap-ampla[open]"))) return;
 var k = e.key;
-if (k === "ArrowRight" || k === "PageDown") { e.preventDefault(); vai(i + 1, true); }
-else if (k === "ArrowLeft" || k === "PageUp") { e.preventDefault(); vai(i - 1, true); }
-else if (k === "Home") { e.preventDefault(); vai(0, true); }
-else if (k === "End") { e.preventDefault(); vai(n - 1, true); }
+if (k === "ArrowRight" || k === "PageDown" || (k === " " && !/^(BUTTON|A)$/.test((e.target || {}).tagName || ""))) { e.preventDefault(); avanca(); }
+else if (k === "ArrowDown" && nEt(telas[i]) && et(telas[i]) < nEt(telas[i])) { e.preventDefault(); poeEtapa(telas[i], nEt(telas[i]), false); marca(); }
+else if (k === "ArrowLeft" || k === "PageUp") { e.preventDefault(); empurra = true; vai(i - 1); }
+else if (k === "Home") { e.preventDefault(); empurra = true; vai(0); }
+else if (k === "End") { e.preventDefault(); empurra = true; vai(n - 1); }
 });
-window.addEventListener("popstate", function(){ var k = daHash(); if (k !== i) vai(k, false); });
-window.addEventListener("hashchange", function(){ var k = daHash(); if (k !== i) vai(k, false); });
+window.addEventListener("popstate", function(){ var k = daHash(); if (k !== i) vai(k); });
+window.addEventListener("hashchange", function(){ var k = daHash(); if (k !== i) vai(k); });
 
+function num(el){ return +((el && el.getAttribute("data-numero")) || 0); }
+function soltaToques(t){
+[].forEach.call(t.querySelectorAll(".ap-sel"), function(x){ x.classList.remove("ap-sel"); });
+[].forEach.call(t.querySelectorAll(".ap-dif, .ap-resumo-toque"), function(x){ x.remove(); });
+[].forEach.call(t.querySelectorAll("[data-sub]"), function(s){ s.textContent = s.getAttribute("data-sub"); s.removeAttribute("data-sub"); s.classList.remove("ap-dif-txt"); });
+[].forEach.call(t.querySelectorAll(".ap-escolheu"), function(x){ x.classList.remove("ap-escolheu"); });
+[].forEach.call(t.querySelectorAll(".ap-ehoje"), function(x){ x.classList.remove("ap-ehoje"); });
+[].forEach.call(t.querySelectorAll(".ap-hoje button"), function(b, k){ b.setAttribute("aria-pressed", k ? "true" : "false"); });
+}
+function liga(sel, f){ [].forEach.call(trilho.querySelectorAll(sel), function(el){
+el.addEventListener("click", function(ev){ var t = el.closest(".tela"); if (oculto(el) || !t.hasAttribute("data-completa") || ev.target.closest("a")) return; f(el, t); });
+}); }
+function dica(alvo, txt, dentro){ if (!alvo) return; var p = d.createElement("p"); p.className = "ap-dica"; p.textContent = txt; if (dentro) alvo.appendChild(p); else alvo.after(p); }
+
+[].forEach.call(trilho.querySelectorAll(".ap-barras"), function(ul){
+if (!ul.querySelector(".ap-barra.destaque") || !ul.querySelector(".ap-barra:not(.destaque) [data-numero]")) return;
+ul.classList.add("ap-toca");
+var lado = ul.parentNode.querySelector(".ap-lado-texto"); dica(lado || ul, "Toque numa concorrente para ver a diferença.", !!lado);
+});
+liga(".ap-toca .ap-barra:not(.destaque)", function(li, t){
+var base = li.parentNode.querySelector(".ap-barra.destaque"), sel = li.classList.contains("ap-sel");
+soltaToques(t); if (sel) return;
+li.classList.add("ap-sel");
+var vb = parseFloat(base.querySelector(".ap-barra-trilho i").style.getPropertyValue("--v")), vl = parseFloat(li.querySelector(".ap-barra-trilho i").style.getPropertyValue("--v"));
+var dif = num(li.querySelector("[data-numero]")) - num(base.querySelector("[data-numero]")), un = (li.querySelector(".ap-barra-valor small") || { textContent: "" }).textContent.trim();
+var s = d.createElement("span"); s.className = "ap-dif"; s.setAttribute("aria-hidden", "true");
+s.style.left = Math.min(vb, vl) * 100 + "%"; s.style.width = Math.abs(vl - vb) * 100 + "%";
+li.querySelector(".ap-barra-trilho").appendChild(s);
+anim(s, [{ transform: "scaleX(0)" }, { transform: "none" }], { duration: 600, easing: EXPO });
+var sub = li.querySelector(".ap-barra-nome small");
+if (sub) { sub.setAttribute("data-sub", sub.textContent); sub.classList.add("ap-dif-txt");
+sub.textContent = Math.abs(dif).toLocaleString("pt-BR") + (un ? " " + un : "") + (dif >= 0 ? " a mais" : " a menos");
+anim(sub, [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 400, easing: EXPO }); }
+rolaAte(t, li);
+});
+
+[].forEach.call(trilho.querySelectorAll(".t-aneis"), function(t){
+var card = t.querySelector(".ap-vel-cartao.destaque"), hoje = t.querySelector(".ap-mini li.fora");
+if (!card || !hoje || !card.querySelector(".ap-aneis")) return;
+var nome = card.querySelector(".ap-vel-nome"), sp = hoje.querySelector("span").cloneNode(true), st = sp.querySelector("small");
+var status = st ? st.textContent : ""; if (st) st.remove();
+var g = d.createElement("span"); g.className = "ap-hoje"; g.setAttribute("role", "group"); g.setAttribute("aria-label", "Comparar com hoje");
+g.innerHTML = '<button type="button" aria-pressed="false">Hoje</button><button type="button" aria-pressed="true"></button>';
+g.lastChild.textContent = nome.querySelector("b").textContent; nome.appendChild(g);
+var fora = d.createElement("p"); fora.className = "ap-fora-hoje";
+fora.innerHTML = '<svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="24" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 20l16 16M36 20 20 36" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg><span></span>';
+fora.lastChild.textContent = sp.textContent.trim() + (status ? ": " + status : "");
+nome.after(fora);
+[].forEach.call(g.children, function(b, k){ b.addEventListener("click", function(){
+if (b.getAttribute("aria-pressed") === "true") return;
+[].forEach.call(g.children, function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+card.classList.toggle("ap-ehoje", k === 0);
+if (reduz.matches) return;
+if (k === 0) anim(fora, [{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 450, easing: EXPO }); else dados(card, 0);
+}); });
+});
+
+[].forEach.call(trilho.querySelectorAll(".ap-pacotes[data-base]"), function(ul){ ul.classList.add("ap-toca"); dica(ul, "Toque num pacote para ver o total."); });
+liga(".ap-toca .ap-pacote", function(c, t){
+var ul = c.parentNode, sel = c.classList.contains("ap-sel"), r = t.querySelector(".ap-resumo-toque");
+[].forEach.call(ul.children, function(x){ x.classList.remove("ap-sel"); });
+if (sel) { ul.classList.remove("ap-escolheu"); if (r) r.remove(); return; }
+c.classList.add("ap-sel"); ul.classList.add("ap-escolheu");
+var base = ul.getAttribute("data-base").split("|"), verba = ul.getAttribute("data-verba");
+var v = c.querySelector(".ap-pc-valor"), vb = v.querySelector("b"), vs = v.querySelector("small");
+var novo = !r; if (novo) { r = d.createElement("p"); r.className = "ap-resumo-toque"; r.setAttribute("aria-live", "polite"); (ul.nextElementSibling && ul.nextElementSibling.classList.contains("ap-dica") ? ul.nextElementSibling : ul).after(r); }
+r.textContent = "";
+var add = function(tag, txt){ var x = d.createElement(tag); x.textContent = txt; r.appendChild(x); };
+r.appendChild(d.createTextNode(base[0] + " ")); add("b", base[1]); r.appendChild(d.createTextNode(" + " + c.querySelector("h3").textContent + " "));
+add("b", (vb.getAttribute("data-txt") || vb.textContent) + (vs ? vs.textContent : ""));
+if (verba && /tráfego|anúncio|campanha/i.test(c.textContent)) add("small", verba);
+if (!reduz.matches) anim(r, novo ? [{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }] : [{ opacity: .3, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 450, easing: EXPO });
+rolaAte(t, r);
+});
 var bloqueiaClique = false;
+
+
+[].forEach.call(trilho.querySelectorAll("[data-visor]"), function(v){
+var ims = [].slice.call(v.querySelectorAll("img")), q = ims.length, k = 0;
+var ctl = d.createElement("div"); ctl.className = "ap-visor-ctl";
+ctl.innerHTML = '<button type="button" class="ap-visor-seta" aria-label="Tela anterior do carrossel"><svg aria-hidden="true"><use href="#i-ant"/></svg></button><span class="ap-visor-pontos" aria-hidden="true"></span><button type="button" class="ap-visor-seta" aria-label="Próxima tela do carrossel"><svg aria-hidden="true"><use href="#i-prox"/></svg></button>';
+v.after(ctl);
+var bts = ctl.querySelectorAll("button"), pts = ctl.querySelector(".ap-visor-pontos");
+ims.forEach(function(){ pts.appendChild(d.createElement("i")); });
+
+var esconde0 = null;
+function vis(js){ ims.forEach(function(im, j){ im.style.visibility = js.indexOf(j) >= 0 ? "visible" : "hidden"; }); }
+function poe(x, mexe){
+var antes = k; k = Math.max(0, Math.min(q - 1, x));
+clearTimeout(esconde0);
+var anima = mexe && !reduz.matches;
+vis(anima ? [antes, k, k - 1, k + 1] : [k]);
+if (anima) esconde0 = setTimeout(function(){ vis([k]); }, 480);
+ims.forEach(function(im, j){ im.style.transition = anima ? "transform .45s cubic-bezier(.16,1,.3,1)" : "none"; im.style.transform = "translateX(" + (j - k) * 100 + "%)"; im.setAttribute("aria-hidden", j === k ? "false" : "true"); im.tabIndex = j === k ? 0 : -1; });
+[].forEach.call(pts.children, function(p, j){ p.classList.toggle("atual", j === k); });
+some(bts[0], k === 0); some(bts[1], k === q - 1);
+}
+bts[0].addEventListener("click", function(){ poe(k - 1, true); });
+bts[1].addEventListener("click", function(){ poe(k + 1, true); });
+var x0 = null, dx = 0, larg = 1;
+v.addEventListener("pointerdown", function(e){ if (e.button) return; x0 = e.clientX; dx = 0; larg = v.getBoundingClientRect().width || 1; });
+v.addEventListener("pointermove", function(e){
+if (x0 === null) return; dx = e.clientX - x0;
+if (Math.abs(dx) > 6) { if (!v.hasPointerCapture(e.pointerId)) v.setPointerCapture(e.pointerId); clearTimeout(esconde0); vis([k - 1, k, k + 1]); ims.forEach(function(im, j){ im.style.transition = "none"; im.style.transform = "translateX(calc(" + (j - k) * 100 + "% + " + dx + "px))"; }); }
+});
+function solta(){ if (x0 === null) return; var foi = Math.abs(dx) > 6; x0 = null;
+if (foi) { bloqueiaClique = true; setTimeout(function(){ bloqueiaClique = false; }, 0); poe(k + (dx < -larg * .18 ? 1 : dx > larg * .18 ? -1 : 0), true); } }
+v.addEventListener("pointerup", solta); v.addEventListener("pointercancel", solta);
+[v, ctl].forEach(function(el){ el.addEventListener("keydown", function(e){
+if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); e.stopPropagation(); poe(k + (e.key === "ArrowRight" ? 1 : -1), true); }
+}); });
+poe(0, false);
+});
+
 
 var ampla = d.createElement("dialog"); ampla.className = "ap-ampla"; ampla.setAttribute("aria-label", "Imagem ampliada");
 var amplaImg = d.createElement("img"); amplaImg.alt = "";
@@ -615,8 +1162,8 @@ palco.classList.toggle("ap-mais", mais);
 }
 telas.forEach(function(t){ t.addEventListener("scroll", marca, { passive: true }); });
 window.addEventListener("resize", marca);
-var vai0 = vai; vai = function(k, e, s){ vai0(k, e, s); marca(); };
-vai(daHash(), false, true);
+vai(daHash());
+marca();
 })();</script>
 </body>
 </html>
