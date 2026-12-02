@@ -4,8 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Valores · Madeireira Martinelli · Ativaleads</title>
-<meta name="description" content="Proposta de valores da Ativaleads para a Madeireira Martinelli: implantação, os três pacotes mensais e as condições.">
+<title>A entrega e os valores · Madeireira Martinelli · Ativaleads</title>
+<meta name="description" content="Segunda apresentação da Ativaleads para a Madeireira Martinelli: o que a madeireira recebe toda semana, o plano, as campanhas e os valores.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Ativaleads">
+<meta property="og:title" content="A entrega e os valores · Madeireira Martinelli · Ativaleads">
+<meta property="og:description" content="Segunda apresentação da Ativaleads para a Madeireira Martinelli: o que a madeireira recebe toda semana, o plano, as campanhas e os valores.">
+<meta property="og:image" content="https://ativaleads.com.br/assets/og/ativaleads-og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da Ativaleads">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#007A3F">
 <script>document.documentElement.className+=' js'</script>
 <style>@font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(../../assets/fonts/manrope-latin.woff2) format('woff2')}
@@ -84,9 +94,9 @@ p{text-wrap:pretty}
 .t-lista .ap-itens.numerados .ap-item{grid-template-columns:none}
 .ap-itens.numerados .ap-rot{grid-row:auto}
 .ap-itens.numerados .ap-item>:not(.ap-rot){grid-column:auto}
-.ap-itens.numerados .ap-item h3{margin-top:10px}
-.ap-item h3{margin-top:10px}
-.ap-item p{margin-top:8px}
+.ap-itens.numerados .ap-item h3{margin-top:clamp(12px,2.6svh,20px)}
+.ap-item h3{margin-top:clamp(12px,2.6svh,20px)}
+.ap-item p{margin-top:clamp(10px,2.2svh,18px)}
 }
 .ap-passos{list-style:none;padding:0;margin-top:var(--respiro);display:grid;gap:0}
 .ap-passos li{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;padding:0 0 clamp(12px,2.4svh,22px)}
@@ -94,7 +104,7 @@ p{text-wrap:pretty}
 .ap-ps-t{padding-top:8px}
 .ap-passos li:not(:last-child)::after{content:"";position:absolute;left:18.5px;top:44px;bottom:4px;width:3px;border-radius:2px;background:var(--acento-t);opacity:.45;transform-origin:top center}
 .js .ap-passos li:has(+ li[data-e]:not(.ap-revelado))::after{opacity:0}
-@media (min-width:860px){.ap-passos{grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:0 24px;margin-top:calc(var(--respiro)*1.6)}.ap-passos li{grid-template-columns:none;gap:14px;padding:0}.ap-ps-t{padding-top:0}.ap-passos li:not(:last-child)::after{left:48px;right:-16px;top:18.5px;bottom:auto;width:auto;height:3px;transform-origin:left center}}
+@media (min-width:860px){.ap-passos{grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:0 24px;margin-top:calc(var(--respiro)*1.6)}.ap-passos li{grid-template-columns:none;gap:14px;padding:0;align-content:start}.ap-ps-t{padding-top:0}.ap-passos li:not(:last-child)::after{left:48px;right:-16px;top:18.5px;bottom:auto;width:auto;height:3px;transform-origin:left center}}
 .ap-midia{display:flex;justify-content:center;align-items:flex-start;gap:var(--gap,14px);margin-top:var(--respiro)}
 .ap-fig{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0}
 .ap-fig img{width:auto;height:var(--alt-img,360px);aspect-ratio:var(--ar);object-fit:contain;border-radius:6px;box-shadow:0 18px 36px -22px rgba(0,0,0,.55)}
@@ -198,7 +208,7 @@ p{text-wrap:pretty}
 .ap-vel-cartao.destaque{border:2px solid var(--acento-t)}
 .ap-vel-nome{font-size:var(--tn)}.ap-vel-nome b{font-size:calc(var(--tx)*1.02);font-weight:600;margin-right:6px}
 .ap-aneis{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:clamp(6px,1.2svh,14px)}
-.ap-aneis li{display:grid;justify-items:center;text-align:center;font-size:12.5px;line-height:1.2;gap:4px}
+.ap-aneis li{display:grid;justify-items:center;align-content:start;text-align:center;font-size:12.5px;line-height:1.2;gap:4px}
 .ap-aneis svg{grid-area:1/1;width:clamp(42px,min(12.5vw,7.6svh),66px);height:auto;transform:rotate(-90deg)}
 .ap-aneis b{grid-area:1/1;align-self:center;position:relative;z-index:1;font:700 clamp(14px,min(4vw,2.5svh),20px)/1 var(--f-texto);font-variant-numeric:tabular-nums}
 .ap-aneis i{grid-area:1/1;align-self:start;justify-self:end;font-style:normal;font-weight:700;position:relative;z-index:1}
@@ -229,7 +239,9 @@ p{text-wrap:pretty}
 .ap-itens.quatro .ap-item p{font-size:var(--tn);line-height:1.35}
 .ap-aneis{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:6px}
 .ap-aneis li{min-width:0}
-.ap-aneis span{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;max-width:100%}
+.ap-aneis span{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;max-width:100%}
+.ap-vel:not(.duplo) .ap-aneis{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+.ap-vel:not(.duplo) .ap-aneis li{justify-self:center}
 }
 .ap-mini{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:4px;margin-top:clamp(6px,1.2svh,14px)}
 .ap-mini li{display:grid;justify-items:center;text-align:center;gap:3px;font-size:12px;line-height:1.2}
@@ -433,6 +445,261 @@ p{text-wrap:pretty}
 .ap-regua-pino{position:absolute;top:0;right:0;width:3px;height:42px;border-radius:2px;background:var(--texto)}
 .ap-regua-pino b{position:absolute;top:-1px;right:8px;white-space:nowrap;font:800 var(--tn)/1.2 var(--f-texto);color:var(--texto)}
 .ap-regua-pino.dir b{right:auto;left:8px}
+.ap-bloco.destaque{background:var(--escuro-fundo,var(--escuro));color:#fff;border-color:transparent}
+.tela .ap-bloco.destaque .ap-bloco-sub{color:#fff}
+.ap-bloco.destaque .ap-checks svg{color:#fff}
+@media (min-width:860px){.ap-preco.sem-preco{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+@media (max-width:859px){.ap-bloco.destaque{background:var(--escuro-fundo,var(--escuro));border-radius:8px;padding:10px 14px 12px}}
+.ap-pc-base{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;margin-top:var(--respiro);background:var(--cartao);border:1px solid var(--linha);border-radius:10px;padding:clamp(8px,1.4svh,16px) 16px}
+.ap-pc-base-nome{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.ap-pc-base-nome b{font:var(--peso-titulo) var(--t3)/1.2 var(--f-titulo)}
+.ap-pc-base-nome small{font-size:var(--tn)}
+.tela:not([data-fundo="escuro"]) .ap-pc-base-nome small{color:var(--texto-2,var(--texto))}
+.ap-pc-base .ap-pc-preco{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-end;gap:2px 14px;text-align:right;margin:0}
+.ap-pc-base.com-itens{background:var(--cartao);border:2px solid var(--acento-t);padding:clamp(10px,1.8svh,18px) 18px}
+.ap-pc-base.com-itens .ap-pc-base-nome b{font-size:var(--t2)}
+.ap-pc-base.com-itens .ap-pc-valor b{font-size:var(--t2)}
+.ap-pc-base-itens{flex-basis:100%;list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px}
+.ap-pc-base-itens li{font:700 var(--tn)/1.2 var(--f-titulo);color:var(--acento-t);background:color-mix(in srgb,var(--acento-t) 10%,#fff);padding:6px 12px;border-radius:999px}
+.ap-pc-base+.ap-pacotes{margin-top:clamp(8px,1.4svh,16px)}
+.ap-pc-tab{display:none}
+.ap-pc-cond{white-space:nowrap}
+.ap-pc-cond b{font:var(--peso-titulo) var(--t2)/1.05 var(--f-titulo);letter-spacing:-.02em;color:var(--acento-t)}
+.ap-pacote.destaque .ap-pc-cond b{color:#fff}
+.ap-pc-cond small{display:inline;font-size:var(--tn);font-weight:600;margin-left:3px}
+.ap-pc-preco:has(.ap-pc-cond) .ap-pc-valor{opacity:.6}
+.ap-pc-preco:has(.ap-pc-cond) .ap-pc-valor b{font-size:var(--tx)}
+.ap-pc-preco:has(.ap-pc-cond) .ap-pc-tab{display:inline}
+.js .ap-pc-preco:has(.ap-pc-cond:not(.ap-revelado)) .ap-pc-valor{opacity:1}
+.js .ap-pc-preco:has(.ap-pc-cond:not(.ap-revelado)) .ap-pc-valor b{font-size:var(--t2)}
+.js .ap-pc-base .ap-pc-preco:has(.ap-pc-cond:not(.ap-revelado)) .ap-pc-valor b{font-size:var(--t3)}
+.js .ap-pc-preco:has(.ap-pc-cond:not(.ap-revelado)) .ap-pc-tab{display:none}
+.ap-pc-base .ap-pc-valor b,.ap-pc-base .ap-pc-cond b{font-size:var(--t3)}
+.js .tela.t-pacotes[data-meio] .ap-revelado:has(.ap-agora){opacity:1}
+.js .tela.t-pacotes[data-meio] .ap-pc-base.ap-revelado{opacity:1}
+.ap-pc-cond-nota{margin-top:clamp(8px,1.4svh,14px);font-size:var(--tn);line-height:1.4}
+.ap-pc-cond-nota b{color:var(--acento-t);text-transform:uppercase;letter-spacing:.1em;font-size:var(--tr);margin-right:6px}
+.ap-pc-cond-texto{margin-top:clamp(4px,1svh,10px);font-size:calc(var(--tx)*.95);line-height:1.4;font-weight:600;max-width:760px}
+.ap-pacote .ap-checks:empty{display:none}
+.ap-pc-preco:has(.ap-pc-cond) .ap-pc-de{visibility:hidden}
+.js .ap-pc-preco:has(.ap-pc-cond:not(.ap-revelado)) .ap-pc-de{visibility:visible}
+@media (max-width:859px){.ap-pacotes.com-cond .ap-pacote{grid-template-areas:"selo selo" "nome nome" "sub sub" "preco preco" "lista lista"}.ap-pacotes.com-cond .ap-pc-preco{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:0 14px;text-align:left;margin-top:4px}.ap-pacotes.com-cond .ap-pc-de:empty{display:none}.ap-pc-preco:has(.ap-pc-cond) .ap-pc-de{display:none}.js .ap-pc-preco:has(.ap-pc-cond:not(.ap-revelado)) .ap-pc-de:not(:empty){display:block}}
+.ap-rs-cond{font:var(--rotulo-peso) var(--tr)/1.3 var(--f-rotulo);letter-spacing:.12em;text-transform:uppercase;padding:0 16px 2px}
+.ap-rs-tab{display:inline;margin-right:10px;font-size:var(--tn);font-weight:600;opacity:.75}
+.ap-anuncio+.ap-anuncio{margin-top:clamp(6px,1.2svh,12px)}
+.ap-rs-valor:has(.ap-rs-pilha){display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:4px 10px}
+.ap-rs-pilha{display:inline-grid;justify-items:end;vertical-align:bottom}
+.ap-rs-v{grid-area:1/1;font:var(--peso-titulo) calc(var(--t2)*.8)/1.05 var(--f-titulo);letter-spacing:-.02em}
+.ap-rs-pilha+small{margin-left:-6px}
+.ap-rs-de{display:inline-flex;align-items:center;gap:8px;font:700 var(--tx)/1 var(--f-titulo);opacity:.8}
+.ap-rs-de s{text-decoration-thickness:2px}
+.ap-rs-ecos{display:inline-grid}
+.ap-rs-eco{grid-area:1/1;font:800 var(--tn)/1 var(--f-titulo);background:#fff;color:var(--acento-t);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.ap-rs-linha.destaque .ap-rs-eco{background:var(--acento-t);color:#fff}
+:root:not(.js) :is(.ap-rs-pilha>.ap-rs-v,.ap-rs-ecos>.ap-rs-eco):not(:last-child){visibility:hidden}
+.js :is(.ap-rs-pilha>.ap-rs-v,.ap-rs-ecos>.ap-rs-eco):has(~ .ap-revelado){visibility:hidden}
+.ap-rs-valor{position:relative}
+.ap-rs-selos{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 4px;letter-spacing:.08em}
+@media (max-width:599px){.ap-rs-linha:has(.ap-rs-pilha){flex-direction:column;align-items:flex-start;gap:6px}.ap-rs-linha:has(.ap-rs-pilha) .ap-rs-valor{justify-content:flex-start}}
+.ap-rs-camada{display:inline-block;border:2px solid currentColor;border-radius:8px;padding:6px 12px;font:800 var(--tx)/1.1 var(--f-titulo);text-transform:uppercase}
+.ap-rs-camada:last-child{background:#fff;color:var(--acento-t);border-color:#fff}
+.ap-economia{font-size:calc(var(--t2)*.95);margin-top:clamp(10px,2svh,20px);max-width:min(100%,900px)}
+.ap-pergunta-final{margin-top:clamp(8px,1.6svh,16px);font:italic var(--peso-titulo) var(--t3)/1.2 var(--f-titulo)}
+.js .tela.tela-fim[data-meio] .ap-revelado:has(.ap-agora){opacity:1}
+.ap-menos{position:absolute;right:0;top:-6px;font:800 var(--tn)/1 var(--f-titulo);background:#fff;color:var(--acento-t);padding:4px 8px;border-radius:999px;pointer-events:none;white-space:nowrap}
+.ap-confete{position:absolute;width:9px;height:14px;border-radius:2px;pointer-events:none;z-index:6}
+.ap-suspense{position:absolute;left:0;right:0;z-index:7;display:grid;place-content:center;justify-items:center;gap:clamp(14px,3svh,28px);background:var(--escuro-fundo,var(--escuro));color:#fff;text-align:center;padding:0 16px}
+.ap-suspense b{position:relative;font:var(--peso-titulo) var(--t1)/1 var(--f-titulo);letter-spacing:-.02em}
+.ap-suspense p{font:var(--peso-titulo) var(--t2)/1.15 var(--f-titulo)}
+.ap-x{position:absolute;left:50%;top:50%;width:1.25em;height:1.25em;margin:-.625em 0 0 -.625em;border-radius:50%;background:#fff;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+.ap-x::before,.ap-x::after{content:"";position:absolute;left:50%;top:50%;width:62%;height:12%;margin:-6% 0 0 -31%;border-radius:4px;background:var(--alerta,#b3261e);transform:rotate(45deg)}
+.ap-x::after{transform:rotate(-45deg)}
+.ap-pontos3 i{font-style:normal}
+.ap-sus-palco{display:grid;justify-items:center}
+.ap-sus-palco>b{grid-area:1/1;position:relative;font:var(--peso-titulo) calc(var(--t1)*1.25)/1 var(--f-titulo);letter-spacing:-.02em}
+.ap-sus-novo{opacity:0}
+.ap-sus-caiu{opacity:0;font:800 var(--t2)/1 var(--f-titulo);background:#fff;color:var(--acento-t);padding:10px 20px;border-radius:999px}
+.ap-confete{z-index:9}
+.ap-clarao{position:absolute;inset:0;pointer-events:none;z-index:5;opacity:0;background:radial-gradient(ellipse 70% 55% at 35% 40%,rgba(255,255,255,.45),rgba(255,255,255,0) 70%)}
+.ap-rs-final{display:inline-block;text-transform:none;letter-spacing:0;font:italic 700 var(--tn)/1.3 var(--f-texto)}
+.js .ap-painel{position:absolute;left:0;right:0;top:0;bottom:0;z-index:6;margin:0;max-width:none;display:grid;align-content:center;gap:clamp(10px,2svh,20px);padding:24px max(var(--lado),calc((100% - 1080px)/2));background:var(--escuro-fundo,var(--escuro))}
+.js .ap-painel:not(.ap-agora){display:none}
+.js .ap-painel h3{font-size:var(--t2)}
+.js .ap-painel li{font-size:var(--tx)}
+.js .ap-painel .ap-rs-validade{font-size:var(--t3)}
+.ap-rs-regras{margin-top:clamp(10px,2svh,20px);max-width:760px}
+.ap-rs-regras h3{font-size:var(--t3)}
+.ap-rs-regras ul{list-style:none;padding:0;display:grid;gap:clamp(3px,.8svh,8px);margin-top:clamp(4px,1svh,10px)}
+.ap-rs-regras li{position:relative;padding-left:16px;font-size:var(--tn);line-height:1.4}
+.ap-rs-regras li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:currentColor}
+.ap-se{margin-top:var(--respiro);display:grid;gap:clamp(6px,1.1svh,12px)}
+.ap-se-leg{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:var(--tn);font-weight:600}
+.ap-se-leg li{display:flex;align-items:center;gap:8px}
+.ap-se-leg .ap-se-p{width:22px;padding:2px 0}
+.ap-se-leg .ap-se-p span{display:none}
+.ap-se-leg .ap-se-p::before{content:attr(data-l)}
+.ap-se-cab,.ap-se-linha{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.ap-se-cab>span{display:none}
+.ap-se-cab ol,.ap-se-dias{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.ap-se-cab li{font:var(--rotulo-peso) var(--tr)/1.2 var(--f-rotulo);text-align:center;text-transform:uppercase;letter-spacing:.06em}
+.tela:not([data-fundo="escuro"]) .ap-se-cab li{color:var(--texto-2,var(--texto))}
+.ap-se-rot{display:flex;align-items:baseline;gap:8px}
+.ap-se-rot b{font:var(--peso-titulo) var(--tx)/1.2 var(--f-titulo)}
+.ap-se-rot small{font-size:var(--tn);font-weight:600;color:var(--acento-t)}
+.ap-se-dias li{display:grid;align-content:start;gap:3px;min-height:calc(var(--tr)*2.6 + 14px);padding:4px;border-radius:6px;background:var(--creme);border:1px solid var(--linha)}
+.ap-se-p{display:block;font:700 var(--tr)/1.15 var(--f-texto);font-style:normal;text-align:center;padding:3px 2px;border-radius:4px;color:#fff;background:var(--acento-t);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ap-se-p.carrossel{background:var(--texto)}
+.ap-se-p.post{background:#fff;color:var(--acento-t);box-shadow:inset 0 0 0 1.5px var(--acento-t)}
+.ap-se-p.google{background:#fff;color:var(--texto);box-shadow:inset 0 0 0 1.5px var(--texto)}
+.ap-se.mes .ap-se-cab{grid-template-columns:minmax(0,1fr)}
+.ap-se.mes .ap-se-cab>span{display:none}
+.ap-se-mrots{display:flex;flex-wrap:wrap;gap:4px 28px}
+.ap-se-mrot{display:flex;align-items:baseline;gap:8px}
+.ap-se-mrot b{font:var(--peso-titulo) var(--tx)/1.2 var(--f-titulo)}
+.ap-se-mrot small{font-size:var(--tn);font-weight:600;color:var(--acento-t)}
+.ap-se-meses{display:grid}
+.ap-se-mes{grid-area:1/1;display:grid;gap:4px;background:var(--fundo,#fff)}
+.ap-se-mes .ap-se-dias li{min-height:0}
+.ap-se.mes .ap-se-p{padding:1px 2px;line-height:1.1}
+.ap-se-mes .ap-se-dias li{padding:3px;gap:2px}
+.ap-se-mes{gap:3px}
+@media (min-width:860px){
+.ap-se.mes{grid-template-columns:minmax(0,1fr) 250px;grid-template-areas:"leg extra" "rot ano" "cab ano" "mes ano";column-gap:24px;row-gap:clamp(4px,.9svh,10px);align-items:start}
+.ap-se.mes .ap-se-leg{grid-area:leg}.ap-se.mes .ap-se-mrots{grid-area:rot}.ap-se.mes .ap-se-cab{grid-area:cab}.ap-se.mes .ap-se-meses{grid-area:mes}
+.ap-se.mes .ap-se-extra{grid-area:extra}.ap-se.mes .ap-se-ano{grid-area:ano;align-self:stretch;display:flex;flex-direction:column}
+.ap-se.mes .ap-se-ano ul{grid-template-columns:minmax(0,1fr);gap:clamp(2px,.8svh,8px)}
+.ap-se.mes .ap-se-ano li b{font-size:calc(var(--t2)*.85)}
+.ap-se.mes .ap-se-entrega{margin-top:auto}
+}
+.ap-se-q{display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--acento-t);flex:none}
+.ap-se-q.carrossel{background:var(--texto)}
+.ap-se-q.post{background:#fff;box-shadow:inset 0 0 0 2px var(--acento-t)}
+.ap-se-q.google{background:#fff;box-shadow:inset 0 0 0 2px var(--texto)}
+.ap-se.lado .ap-se-leg .ap-se-q{width:13px;height:13px}
+.ap-se-tres{display:grid;gap:clamp(10px,1.8svh,18px)}
+.ap-se-cal{display:grid;gap:4px;align-content:start}
+.ap-se-cal .ap-se-mrot{flex-direction:column;align-items:flex-start;gap:0}
+.ap-se-ini{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;font:var(--rotulo-peso) var(--tr)/1.2 var(--f-rotulo);text-align:center}
+.tela:not([data-fundo="escuro"]) .ap-se-ini{color:var(--texto-2,var(--texto))}
+.ap-se-grade{display:grid;gap:3px}
+.ap-se-grade .ap-se-dias{gap:3px}
+.ap-se-grade .ap-se-dias li{min-height:0;display:flex;flex-wrap:wrap;align-content:flex-start;gap:3px;padding:4px;border-radius:4px}
+@media (min-width:860px){.ap-se-tres{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.ap-se-grade .ap-se-dias li{min-height:24px}}
+.js .ap-se-mes.ap-revelado:has(~ .ap-se-mes.ap-revelado){visibility:hidden}
+.ap-se-extra{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:var(--tn);font-weight:600}
+.ap-se-extra li{display:flex;align-items:center;gap:8px}
+.ap-se-extra li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acento-t);flex:none}
+.ap-se-ano{background:var(--escuro-fundo,var(--escuro));color:#fff;border-radius:10px;padding:clamp(10px,1.8svh,20px) 18px}
+.ap-se-ano-rot{font:var(--rotulo-peso) var(--tr)/1.2 var(--f-rotulo);letter-spacing:.15em;text-transform:uppercase}
+.ap-se-ano ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px;margin-top:6px}
+.ap-se-ano li{display:flex;align-items:baseline;gap:8px;min-width:0}
+.ap-se-ano li b{font:var(--peso-titulo) var(--t2)/1.05 var(--f-titulo);letter-spacing:-.02em}
+.ap-se-ano li span{font-size:var(--tn);line-height:1.25}
+.ap-se-entrega{margin-top:clamp(6px,1.2svh,12px);padding-top:clamp(6px,1.2svh,12px);border-top:1px solid rgba(255,255,255,.3);font-size:var(--tn);line-height:1.4;font-weight:600}
+@media (max-width:599px){.ap-se-dias .ap-se-p span{display:none}.ap-se-dias .ap-se-p::before{content:attr(data-l)}.ap-se-dias li{padding:3px}}
+@media (min-width:860px){
+.ap-se-cab,.ap-se-linha{grid-template-columns:170px minmax(0,1fr);gap:16px;align-items:center}
+.ap-se-cab>span{display:block}
+.ap-se-rot{flex-direction:column;gap:2px}
+.ap-se-ano ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.ap-chuva{position:absolute;left:0;right:0;top:0;bottom:0;z-index:6;display:grid;align-content:center;justify-items:center;gap:clamp(14px,3svh,28px);padding:24px var(--lado);background:var(--escuro-fundo,var(--escuro));color:#fff;overflow:hidden;text-align:center}
+:root:not(.js) .ap-chuva,.js .ap-chuva:not(.ap-agora){display:none}
+.ap-chuva-tit{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo)}
+.ap-chuva ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:980px}
+.ap-chuva li{font:800 var(--tx)/1.2 var(--f-titulo);padding:10px 16px;border-radius:999px;border:2px solid #fff}
+.ap-chuva li.forte{background:#fff;color:var(--acento-t)}
+.ap-teaser{list-style:none}
+.ap-teaser-soma{position:relative;display:inline-block}
+.ap-teaser-soma b{font:var(--peso-titulo) var(--t1)/1.05 var(--f-titulo);letter-spacing:-.02em}
+.ap-risco{position:absolute;left:4%;right:4%;top:50%;height:0;pointer-events:none}
+.ap-risco i{position:absolute;left:0;right:0;top:0;height:14px;margin-top:-7px;border-radius:8px;background:var(--alerta,#b3261e);box-shadow:0 0 0 5px #fff,0 10px 24px -8px rgba(0,0,0,.6)}
+.ap-risco i:first-child{transform:rotate(8deg)}
+.ap-risco i:last-child{transform:rotate(-8deg)}
+.ap-pal-num .ap-risco i:first-child{transform:rotate(24deg)}
+.ap-pal-num .ap-risco i:last-child{transform:rotate(-24deg)}
+.ap-pc-economia{margin-top:10px;font:800 var(--tx)/1.25 var(--f-titulo);background:#fff;color:var(--acento-t);padding:8px 14px;border-radius:10px;box-shadow:0 0 0 3px rgba(255,255,255,.35);text-align:left}
+.ap-mock{width:96px;border-radius:10px;overflow:hidden;background:#fff;border:1px solid #d9d9d9;box-shadow:0 12px 24px -16px rgba(0,0,0,.55);font:500 10.5px/1.2 var(--f-texto);color:#202124;text-align:left}
+.ap-mk-top{display:flex;align-items:center;gap:6px;padding:6px 7px}
+.ap-mk-top i{width:16px;height:16px;border-radius:50%;background:#4a2a16;flex:none}
+.ap-mk-top span{min-width:0}
+.ap-mk-top b{display:block;font-weight:700;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ap-mk-top small{display:block;font-size:9px;color:#555}
+.ap-mk-img{height:70px;display:grid;place-items:center;padding:6px;text-align:center;background:linear-gradient(135deg,#4a2a16,#2b1a10);color:#e8b77a;font:800 12.5px/1.1 var(--f-titulo)}
+.ap-mk-bt{display:flex;justify-content:space-between;align-items:center;padding:6px 8px;font-weight:700;color:#0b6b3a;border-top:1px solid #eee}
+.ap-mock-story{height:140px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:7px 8px 9px;border:0;background:linear-gradient(180deg,#4a2a16,#1f120a);color:#fff}
+.ap-mk-barra{height:2px;border-radius:2px;background:rgba(255,255,255,.35)}
+.ap-mk-barra i{display:block;width:60%;height:100%;border-radius:2px;background:#fff}
+.ap-mock-story span{font:800 13px/1.15 var(--f-titulo)}
+.ap-mock-story em,.ap-mock-google em{align-self:flex-start;font-style:normal;font-weight:700;font-size:10px;padding:5px 9px;border-radius:999px;background:#fff;color:#0b6b3a}
+.ap-mock-google{display:flex;flex-direction:column;gap:3px;padding:8px}
+.ap-mk-busca{border:1px solid #c7c9cc;border-radius:12px;padding:3px 9px;margin-bottom:4px;font-size:10.5px}
+.ap-mock-google small{font-size:9px;font-weight:700}
+.ap-mock-google b{color:#1a0dab;font-weight:600;font-size:11.5px;line-height:1.15}
+.ap-mock-google span{color:#4d5156;font-size:9.5px}
+.ap-mock-google em{background:#e8f0fe;color:#1a4fb0;margin-top:3px}
+@media (min-width:860px){
+.t-lista .ap-itens.com-anuncio .ap-item{grid-template-columns:96px minmax(0,1fr);column-gap:12px;padding-left:18px;padding-right:18px}
+.ap-itens.com-anuncio .ap-item>.ap-mock{grid-column:1;grid-row:1/-1;align-self:start}
+.ap-itens.com-anuncio .ap-item>:not(.ap-mock){grid-column:2}
+}
+@media (max-width:859px){
+.t-lista .ap-itens.numerados.com-anuncio .ap-item{grid-template-columns:calc(var(--t3) * 1.25 * 1.3) minmax(0,1fr) 96px;column-gap:12px}
+.ap-itens.com-anuncio .ap-item>.ap-mock{grid-column:3;grid-row:1/span 3;align-self:start}
+}
+@media (max-width:859px){.ap-pacotes:has(.ap-pc-economia) .ap-pacote{grid-template-areas:"selo selo" "nome nome" "sub sub" "preco preco" "lista lista"}.ap-pacotes:has(.ap-pc-economia) .ap-pc-preco{text-align:left;margin-top:6px}}
+.ap-pilulas{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(8px,1.6svh,16px)}
+.ap-pilulas li{background:var(--acento-t);color:#fff;font:800 var(--tn)/1.25 var(--f-titulo);padding:8px 14px;border-radius:999px}
+[data-fundo="escuro"] .ap-pilulas li{background:#fff;color:var(--acento-t)}
+.ap-fecho-sub{display:block;margin-top:clamp(6px,1.2svh,12px);font:600 var(--tx)/1.4 var(--f-texto);letter-spacing:0}
+.t-palco .ap-miolo{text-align:left}
+.ap-pal-cena{display:grid;justify-items:center;gap:clamp(8px,1.8svh,18px);text-align:center;margin-top:clamp(6px,2svh,24px)}
+.ap-pal-selos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.ap-pal-selos.fixo{justify-content:flex-start}
+.ap-pal-selo{opacity:1}
+.ap-pal-nome{font:var(--peso-titulo) var(--t3)/1.2 var(--f-titulo);letter-spacing:.02em}
+.ap-pal-num{position:relative;display:flex;align-items:baseline;justify-content:center;gap:10px}
+.ap-pal-num small{font:700 var(--t3)/1 var(--f-titulo)}
+.ap-pal-pilha{display:inline-grid;justify-items:center}
+.ap-pal-pilha>b{grid-area:1/1;white-space:nowrap}
+.ap-pal-pilha.grande>b{font:var(--peso-titulo) clamp(56px,min(15vw,15svh),132px)/1 var(--f-titulo);letter-spacing:-.03em}
+.ap-pal-pilha.pequena>b{font:var(--peso-titulo) var(--t3)/1 var(--f-titulo)}
+.js .ap-pal-pilha>b:has(~ .ap-revelado){visibility:hidden}
+:root:not(.js) .ap-pal-pilha>b:not(:last-child){visibility:hidden}
+.ap-pal-num .ap-pal-x{left:6%;right:6%}
+.ap-pal-calma,.ap-pal-fechou{font:var(--peso-titulo) var(--t2)/1.15 var(--f-titulo)}
+.ap-pal-imp{display:flex;align-items:center;gap:12px;font:700 var(--t3)/1.2 var(--f-titulo)}
+.ap-pal-pilha.pequena>b{font-size:var(--t2)}
+.ap-pal-caius{display:inline-grid;align-self:center}
+.ap-pal-caiu{grid-area:1/1;white-space:nowrap;font:800 var(--tx)/1 var(--f-titulo);background:#fff;color:var(--acento-t);padding:8px 14px;border-radius:999px}
+.ap-pal-num .ap-pal-caiu{font-size:var(--t3);padding:10px 18px}
+.js .ap-pal-caius>.ap-pal-caiu:has(~ .ap-revelado){visibility:hidden}
+.js .ap-so-agora:not(.ap-agora){display:none}
+:root:not(.js) .ap-pal-cena,:root:not(.js) .ap-so-agora{display:none}
+.js .t-palco:has(.ap-pal-final.ap-revelado) .ap-pal-cena{display:none}
+.js .tela.t-palco[data-meio] .ap-revelado:not(.ap-agora){opacity:1}
+.ap-pal-final{display:grid;gap:clamp(8px,1.4svh,14px);margin-top:clamp(8px,1.6svh,16px)}
+.ap-pal-linhas{list-style:none;padding:0;display:grid;gap:clamp(5px,1svh,9px);max-width:900px}
+.ap-pal-linhas li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px;padding:clamp(7px,1.3svh,13px) 16px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28)}
+.ap-pal-linhas li.destaque{background:#fff;color:var(--texto);border-color:#fff}
+.ap-pal-ln{display:flex;align-items:center;gap:10px;font:var(--peso-titulo) var(--t3)/1.2 var(--f-titulo)}
+.ap-pal-lv{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ap-pal-lv s{font:700 var(--tx)/1 var(--f-titulo);opacity:.75;text-decoration-thickness:2px}
+.ap-pal-lv i{font-style:normal}
+.ap-pal-lv b{font:var(--peso-titulo) clamp(24px,min(5.2vw,4svh),34px)/1 var(--f-titulo);letter-spacing:-.02em}
+.ap-pal-lv small{font-size:var(--tn);font-weight:600;margin-left:-6px}
+.ap-pal-lv em{font:800 var(--tn)/1 var(--f-titulo);font-style:normal;background:#fff;color:var(--acento-t);padding:6px 10px;border-radius:999px}
+.ap-pal-linhas li.destaque em{background:var(--acento-t);color:#fff}
+.ap-pal-linhas li.destaque .ap-pc-selo{background:var(--acento-t);color:#fff}
+.ap-pal-prazo{font:800 var(--tx)/1.2 var(--f-titulo);text-transform:uppercase;letter-spacing:.08em;background:#fff;color:var(--acento-t);padding:6px 14px;border-radius:999px}
+.ap-pal-prazo.fixo{justify-self:start}
+.ap-pal-ln small,.ap-pal-imp small{font-size:var(--tn);font-weight:600;opacity:.85}
+.ap-pal-dia{font:800 var(--tx)/1.2 var(--f-titulo)}
+@media (max-width:599px){.ap-pal-linhas li{flex-direction:column;align-items:flex-start}.ap-pal-num,.ap-pal-imp{flex-wrap:wrap;justify-content:center;row-gap:8px}.ap-pal-prazo{font-size:var(--tn);letter-spacing:.04em;text-align:center;max-width:100%}.ap-pal-num .ap-pal-caiu{font-size:var(--tx)}}
+.t-pausa .ap-miolo{text-align:center}
+.t-pausa .ap-chapeu{justify-content:center}
+.t-pausa h2{font-size:var(--t1);line-height:1.08;max-width:20ch;margin-left:auto;margin-right:auto}
+.tela.t-pausa .ap-texto{border:0;padding:0;margin:clamp(14px,3svh,32px) auto 0;font:var(--peso-titulo) var(--t2)/1.15 var(--f-titulo);max-width:22ch}
 .js [data-e]:not(.ap-revelado){opacity:0;pointer-events:none}
 .ap-mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .02em .1em;margin:0 -.02em -.1em}
 .ap-dig{display:inline-block}
@@ -502,11 +769,11 @@ p{text-wrap:pretty}
 .ap-regra{gap:6px}
 }
 .ap-controle{display:none}
-.js body{height:100vh;height:100svh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.js body{height:100vh;height:100svh;height:100dvh;display:flex;flex-direction:column;overflow-x:clip}
 .js .ap-topo,.js .ap-controle{flex:none}
 .js .ap-palco{flex:1 1 auto;min-height:0;overflow:clip}
 .js .ap-trilho{position:relative;height:100%}
-.js .tela{position:absolute;inset:0;width:100%;height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;display:flex;flex-direction:column;justify-content:safe center;padding:clamp(12px,2.6svh,44px) var(--lado);visibility:hidden}
+.js .tela{position:absolute;inset:0;width:100%;height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior-x:contain;scrollbar-width:none;display:flex;flex-direction:column;justify-content:safe center;padding:clamp(12px,2.6svh,44px) var(--lado);visibility:hidden}
 .js .tela.ap-vis{visibility:visible;z-index:1}
 .js .tela.ap-cima{z-index:2}
 .js .tela::-webkit-scrollbar{display:none}
@@ -523,6 +790,7 @@ p{text-wrap:pretty}
 .js .tela-midia .ap-miolo,.js .tela-fim .ap-miolo{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:safe center}
 .js .tela-midia .ap-midia{flex:1 1 auto;min-height:0;container-type:size}
 .js .ap-fig img{--alt-img:min(calc(100cqh - var(--leg,0px)),calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1)))}
+@media (max-width:859px){.js .ap-fig img{--alt-img:max(min(220px,calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1))),min(calc(100cqh - var(--leg,0px)),calc((100cqw - var(--gap,14px)*(var(--n,1) - 1) - var(--moldura,0px)) / var(--soma,1))))}}
 .js .tela-fim{padding-bottom:0}
 .tela-fim[data-fundo="escuro"] .rodape-padrao{border-top:1px solid rgba(255,255,255,.25)}
 .js .tela-fim .rodape-padrao{flex:none;margin:clamp(10px,2svh,24px) calc(var(--lado)*-1) 0}
@@ -612,48 +880,100 @@ p{text-wrap:pretty}
 </header>
 <main class="ap-palco" id="palco" aria-roledescription="apresentação">
   <div class="ap-trilho" id="trilho">
-<section class="tela t-preco" id="1" data-tela="1" data-fundo="claro" data-etapas="4" aria-label="Tela 1 de 4" tabindex="-1">
+<section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" data-etapas="2" aria-label="Tela 1 de 8" tabindex="-1">
 <div class="ap-miolo">
-<p class="ap-chapeu ap-e" style="--i:0">Implantação</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quanto custa começar?</p>
-<h1 class="ap-h2 ap-e" style="--i:2">Uma vez só: relatório, site, perfis e Google.</h1>
-<div class="ap-preco">
-<div class="ap-bloco" data-e="1"><h2 class="ap-ct" data-conferir-ignora="alinhamento" data-motivo="título de cartão em coluna, não de seção">Relatório estratégico</h2><p class="ap-bloco-sub">apresentado em reunião</p><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Diagnóstico do site, das redes e do Google</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Concorrência e onde há espaço</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Metas para 3, 6 e 12 meses</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Plano dos primeiros 90 dias</span></li></ul></div>
-<div class="ap-bloco" data-e="2"><h2 class="ap-ct" data-conferir-ignora="alinhamento" data-motivo="título de cartão em coluna, não de seção">Site, perfis e Google</h2><p class="ap-bloco-sub">incluído na implantação</p><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Site de volta no endereço de sempre</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Sessão de fotos profissional</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Google, Instagram e Facebook repaginados</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>CRM com a origem de cada orçamento</span></li></ul></div>
-<div class="ap-preco-cartao" data-e="3"><p class="ap-preco-rot">Implantação</p><p class="ap-preco-valor"><b>R$ 4.997</b></p><p class="ap-preco-sub">valor único</p><p class="ap-preco-cond">No Pix, em 3x sem juros ou em até 18x no cartão.</p></div>
-<div class="ap-prazo" data-e="4"><span class="ap-pz-pto">Fotos e aprovação do material</span><span class="ap-pz-linha"><i></i><b>até 15 dias</b></span><span class="ap-pz-pto fim">Implantação pronta</span></div>
-</div>
+<p class="ap-chapeu ap-e" style="--i:0">Madeireira Martinelli</p>
+<h1 class="ap-e" style="--i:1">Quem procura telhado ainda encontra a Avanço!</h1>
+<p class="ap-texto ap-e" style="--i:2" data-e="1">Quem procura “madeira para telhado” no Google encontra três concorrentes: Avanço, Bom Sucesso e Morumbi. A Martinelli não aparece. Quem procura “Madeireira Martinelli” clica no primeiro link e cai numa página de <b style="background:var(--alerta);color:#fff;padding:.05em .35em;border-radius:5px;font-weight:800;letter-spacing:.04em">ERRO</b>. E o Instagram está parado desde outubro de 2025.</p>
+<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2">Hoje a gente mostra o que muda isso.</p>
+<p class="ap-nota ap-e" style="--i:4" data-e="1">Primeira página do Google em São José dos Campos, 27/11/2026.</p>
 </div>
 </section>
-<section class="tela t-pacotes" id="2" data-tela="2" data-fundo="creme" data-etapas="4" aria-label="Tela 2 de 4" tabindex="-1">
+<section class="tela t-semana" id="2" data-tela="2" data-fundo="claro" data-etapas="2" aria-label="Tela 2 de 8" tabindex="-1">
 <div class="ap-miolo">
-<p class="ap-chapeu ap-e" style="--i:0">Gestão mensal</p>
-<p class="ap-pergunta ap-e" style="--i:1">E depois, quanto por mês?</p>
-<h2 class="ap-e" style="--i:2">A gestão segue em um dos três pacotes.</h2>
-<ul class="ap-pacotes" style="--colunas:3" data-base="Implantação|R$ 4.997" data-verba="Verba dos anúncios: paga pela madeireira direto à Meta e ao Google, fora dos valores desta proposta.">
-<li class="ap-pacote" data-e="1"><span class="ap-pc-selo vazio" aria-hidden="true">.</span><h3>Gestão de redes sociais</h3><p class="ap-pc-sub">redes e Google</p><div class="ap-pc-preco"><p class="ap-pc-de"></p><p class="ap-pc-valor"><b>R$ 497</b><small>/mês</small></p></div><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>16 publicações por mês a partir do 3º mês</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>1 vídeo curto por semana</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>4 publicações por mês no Google</span></li></ul></li>
-<li class="ap-pacote" data-e="2"><span class="ap-pc-selo vazio" aria-hidden="true">.</span><h3>Gestão de tráfego pago</h3><p class="ap-pc-sub">anúncios na Meta e no Google</p><div class="ap-pc-preco"><p class="ap-pc-de"></p><p class="ap-pc-valor"><b>R$ 597</b><small>/mês</small></p></div><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Campanhas no Instagram e no Facebook, com criativos feitos pela Ativaleads</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Google Ads por palavra-chave</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Resultado no relatório semanal</span></li></ul></li>
-<li class="ap-pacote destaque" data-e="3"><span class="ap-pc-selo" data-e="4">Recomendado</span><h3>Redes + Tráfego</h3><p class="ap-pc-sub">redes, Google e anúncios</p><div class="ap-pc-preco"><p class="ap-pc-de">de <s>R$ 1.094</s> por</p><p class="ap-pc-valor" data-e="4"><b>R$ 997</b><small>/mês</small></p></div><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Tudo da Gestão de redes sociais</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Tudo da Gestão de tráfego pago</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Relatório semanal com redes, Google, CRM e campanhas</span></li></ul></li>
+<p class="ap-chapeu ap-e" style="--i:0">A entrega</p>
+<p class="ap-pergunta ap-e" style="--i:1">O que a Martinelli recebe todo mês?</p>
+<h2 class="ap-e" style="--i:2">Treze meses sem postar. Já no 1º mês, 32 peças.</h2>
+<div class="ap-se lado">
+<ul class="ap-se-leg"><li><i class="ap-se-q reel"></i>Reel</li><li><i class="ap-se-q carrossel"></i>Carrossel</li><li><i class="ap-se-q post"></i>Post, também no Google</li></ul>
+<div class="ap-se-tres" data-e="1"><div class="ap-se-cal"><p class="ap-se-mrot"><b>1º mês</b><small>32 peças nas redes · 12 também no Google</small></p><ol class="ap-se-ini" aria-hidden="true"><li>S</li><li>T</li><li>Q</li><li>Q</li><li>S</li><li>S</li><li>D</li></ol><div class="ap-se-grade" role="img" aria-label="1º mês: 12 Reels, 8 carrosséis e 12 posts no mês"><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol></div></div><div class="ap-se-cal"><p class="ap-se-mrot"><b>2º mês</b><small>36 peças nas redes · 12 também no Google</small></p><ol class="ap-se-ini" aria-hidden="true"><li>S</li><li>T</li><li>Q</li><li>Q</li><li>S</li><li>S</li><li>D</li></ol><div class="ap-se-grade" role="img" aria-label="2º mês: 12 Reels, 12 carrosséis e 12 posts no mês"><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i></li><li><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q reel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol></div></div><div class="ap-se-cal"><p class="ap-se-mrot"><b>Do 3º mês em diante</b><small>48 peças nas redes · 16 também no Google</small></p><ol class="ap-se-ini" aria-hidden="true"><li>S</li><li>T</li><li>Q</li><li>Q</li><li>S</li><li>S</li><li>D</li></ol><div class="ap-se-grade" role="img" aria-label="Do 3º mês em diante: 16 Reels, 16 carrosséis e 16 posts no mês"><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li></li></ol><ol class="ap-se-dias"><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li><i class="ap-se-q reel"></i><i class="ap-se-q carrossel"></i></li><li><i class="ap-se-q post"></i><i class="ap-se-q reel"></i></li><li><i class="ap-se-q carrossel"></i><i class="ap-se-q post"></i></li><li></li></ol></div></div></div>
+<div class="ap-se-ano" data-e="2"><p class="ap-se-ano-rot">No primeiro ano</p><ul><li><b data-numero="548">548</b><span>peças nas redes</span></li><li><b data-numero="184">184</b><span>Reels</span></li><li><b data-numero="184">184</b><span>posts também no Google</span></li><li><b data-numero="48">48</b><span>relatórios</span></li></ul><p class="ap-se-entrega">Toda semana, no relatório: quem viu, quem assistiu até o fim, quem chamou no WhatsApp e quem comprou.<br>Da sua parte: fotos e vídeos de celular do pátio, das entregas e das obras. A edição é nossa.</p></div>
+</div>
+<p class="ap-nota ap-e" style="--i:3">Contando 4 semanas por mês; dias ilustrativos. Instagram lido em 25/11/2026.</p>
+</div>
+</section>
+<section class="tela t-preco" id="3" data-tela="3" data-fundo="creme" data-etapas="3" aria-label="Tela 3 de 8" tabindex="-1">
+<div class="ap-miolo">
+<p class="ap-chapeu ap-e" style="--i:0">O plano</p>
+<p class="ap-pergunta ap-e" style="--i:1">Por onde a gente começa?</p>
+<h2 class="ap-e" style="--i:2">Antes de postar, a gente descobre por que a Avanço aparece e a Martinelli não.</h2>
+<div class="ap-preco sem-preco">
+<div class="ap-bloco destaque" data-e="1"><h3>Relatório estratégico</h3><p class="ap-bloco-sub">apresentado em reunião</p><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>As buscas que valem venda: telha, madeireira e pergolado, de 100 a 1 mil por mês cada</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Google Shopping sem loja virtual: telha com preço e estoque no Google, a partir do PDV de vocês. Nenhuma concorrente medida mostra preço on-line</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Os concorrentes por dentro: quem aparece onde, com que nota, e onde sobra espaço</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Quem aparece no conteúdo: o Ettore, a equipe ou a loja e as obras</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Metas de 3, 6 e 12 meses e o plano dos primeiros 90 dias</span></li></ul></div>
+<div class="ap-bloco" data-e="2"><h3>Implantação</h3><p class="ap-bloco-sub">feita uma vez</p><ul class="ap-checks"><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Site de volta no endereço de sempre, uma página por produto</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Sessão de fotos profissional</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Google, Instagram e Facebook repaginados</span></li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>O WhatsApp da madeireira dentro do CRM: cada conversa vira orçamento no quadro, e a ANA atende 24h por dia</span></li></ul></div>
+<div class="ap-prazo" data-e="3"><span class="ap-pz-pto">Fotos e aprovação do material</span><span class="ap-pz-linha"><i></i><b>até 15 dias</b></span><span class="ap-pz-pto fim">Implantação pronta</span></div>
+</div>
+<p class="ap-nota ap-e" style="--i:3">Buscas por mês: faixa do Planejador do Google, São José dos Campos, 27/11/2026.</p>
+</div>
+</section>
+<section class="tela t-lista" id="4" data-tela="4" data-fundo="claro" data-etapas="2" aria-label="Tela 4 de 8" tabindex="-1">
+<div class="ap-miolo">
+<p class="ap-chapeu ap-e" style="--i:0">As campanhas</p>
+<p class="ap-pergunta ap-e" style="--i:1">E quem ainda não conhece a Martinelli?</p>
+<h2 class="ap-e" style="--i:2">Tem concorrente pagando para aparecer na sua busca. A Martinelli entra no jogo.</h2>
+<ul class="ap-pilulas"><li class="ap-e" style="--i:3">4 criativos novos por mês, feitos pela Ativaleads</li><li class="ap-e" style="--i:4">Ajuste toda semana</li><li class="ap-e" style="--i:5">Campanha nova no ar em até uma semana</li></ul>
+<ul class="ap-itens numerados com-anuncio" style="--colunas:3">
+<li class="ap-item ap-e" style="--i:6" data-e="1"><div class="ap-mock ap-mock-feed" aria-hidden="true"><div class="ap-mk-top"><i></i><span><b>Martinelli</b><small>Patrocinado</small></span></div><div class="ap-mk-img">Telhado novo?</div><div class="ap-mk-bt">Enviar mensagem<span>›</span></div></div><span class="ap-rot"><span class="ap-num">01</span></span><h3>Anúncio que vira conversa</h3><p>Viu no Instagram, chamou no WhatsApp.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:7" data-e="1"><div class="ap-mock ap-mock-story" aria-hidden="true"><div class="ap-mk-barra"><i></i></div><span>Ainda pensando no telhado?</span><em>Chamar no WhatsApp</em></div><span class="ap-rot"><span class="ap-num">02</span></span><h3>Segunda chance</h3><p>Volta para quem viu e não chamou.</p><span></span></li>
+<li class="ap-item ap-e" style="--i:8" data-e="1"><div class="ap-mock ap-mock-google" aria-hidden="true"><div class="ap-mk-busca">telha</div><small>Patrocinado</small><b>Madeireira Martinelli: telhas e madeira</b><span>Orçamento pelo WhatsApp</span><em>Ligar</em></div><span class="ap-rot"><span class="ap-num">03</span></span><h3>Anúncio no Google</h3><p>Digitou “telha”, achou a Martinelli.</p><span></span></li>
+</ul>
+<p class="ap-fecho ap-e" style="--i:9" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt">Sem verba, campanha nenhuma funciona.</span><span class="ap-fecho-sub">Com R$ 1.500 por mês: cerca de R$ 1.100 na Meta e R$ 400 no Google. Com R$ 2.500, entra a terceira campanha.</span></p>
+<p class="ap-nota ap-e" style="--i:10">Anúncios ilustrativos. Divisão estimada pela Ativaleads. A verba é paga pela madeireira direto à Meta e ao Google.</p>
+</div>
+</section>
+<section class="tela t-pausa" id="5" data-tela="5" data-fundo="escuro" data-etapas="1" aria-label="Tela 5 de 8" tabindex="-1">
+<div class="ap-miolo">
+<p class="ap-chapeu ap-e" style="--i:0">Antes do número</p>
+<h2 class="ap-e" style="--i:1">Quanto vale um telhado que foi para a Avanço, a Bom Sucesso ou a Morumbi?</h2>
+<p class="ap-texto ap-e" style="--i:2" data-e="1">Agora multiplica por 12.</p>
+</div>
+</section>
+<section class="tela t-pacotes" id="6" data-tela="6" data-fundo="claro" data-etapas="6" aria-label="Tela 6 de 8" tabindex="-1">
+<div class="ap-miolo">
+<p class="ap-chapeu ap-e" style="--i:0">O investimento</p>
+<p class="ap-pergunta ap-e" style="--i:1">Quanto custa tudo isso?</p>
+<h2 class="ap-e" style="--i:2">Implantação uma vez e um pacote por mês.</h2>
+<div class="ap-pc-base com-itens" data-e="1"><p class="ap-pc-base-nome"><b>Implantação</b><small>uma vez</small></p><div class="ap-pc-preco"><p class="ap-pc-valor" data-e="2"><b>R$ 4.997</b></p></div><ul class="ap-pc-base-itens"><li>Relatório estratégico</li><li>Site novo</li><li>Sessão de fotos</li><li>Google, Instagram e Facebook repaginados</li><li>CRM com WhatsApp e a ANA atendendo 24h por dia</li></ul></div>
+<ul class="ap-pacotes" style="--colunas:3">
+<li class="ap-pacote" data-e="3"><span class="ap-pc-selo vazio" aria-hidden="true">.</span><h3>Gestão de redes sociais</h3><p class="ap-pc-sub">a semana desenhada e o Google</p><div class="ap-pc-preco"><p class="ap-pc-de"></p><p class="ap-pc-valor"><b>R$ 1.497</b><small>/mês</small></p></div><ul class="ap-checks"></ul></li>
+<li class="ap-pacote" data-e="4"><span class="ap-pc-selo vazio" aria-hidden="true">.</span><h3>Gestão de tráfego pago</h3><p class="ap-pc-sub">as três campanhas</p><div class="ap-pc-preco"><p class="ap-pc-de"></p><p class="ap-pc-valor"><b>R$ 1.497</b><small>/mês</small></p></div><ul class="ap-checks"></ul></li>
+<li class="ap-chuva ap-teaser" data-e="5"><p class="ap-chuva-tit">E se for os dois juntos?</p><p class="ap-teaser-soma"><b>R$ 1.497 + R$ 1.497 = R$ 2.994</b><span class="ap-risco ap-teaser-x" aria-hidden="true"><i></i><i></i></span></p></li>
+<li class="ap-pacote destaque" data-e="6"><span class="ap-pc-selo" data-e="6">Recomendado</span><h3>Redes + Tráfego</h3><p class="ap-pc-sub">tudo junto</p><div class="ap-pc-preco"><p class="ap-pc-de"></p><p class="ap-pc-valor"><b>R$ 2.397</b><small>/mês</small></p><p class="ap-pc-economia">R$ 597 a menos por mês do que os dois separados</p></div><ul class="ap-checks"></ul></li>
 </ul>
 </div>
 </section>
-<section class="tela t-conta" id="3" data-tela="3" data-fundo="creme" data-etapas="4" aria-label="Tela 3 de 4" tabindex="-1">
+<section class="tela t-palco" id="7" data-tela="7" data-fundo="escuro" data-etapas="8" aria-label="Tela 7 de 8" tabindex="-1">
 <div class="ap-miolo">
-<p class="ap-chapeu ap-e" style="--i:0">Condições</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que mais entra na conta?</p>
-<h2 class="ap-e" style="--i:2">Sem fidelidade, e nada fora da conta.</h2>
-<div class="ap-conta-grade">
-<ul class="ap-linhas"><li data-e="1"><b>Verba dos anúncios</b><span>Paga pela madeireira direto à Meta e ao Google, fora dos valores desta proposta.</span></li><li data-e="2"><b>Mensalidade</b><span>Pix ou boleto, a partir do início da gestão.</span></li><li data-e="2"><b>Domínio e e-mail</b><span>Continuam onde estão hoje, por conta da madeireira.</span></li></ul>
-<div class="ap-teto" data-e="3"><h3>Teto de verba</h3><p class="ap-teto-txt">Os pacotes valem até R$ 3.000/mês investidos em anúncios. Acima, soma-se 10% do que passar.</p><div class="ap-regua" aria-hidden="true" style="--lim:0.6000"><span class="ap-regua-pino" data-max="5000" data-lim="3000"><b>R$ 5.000</b></span><div class="ap-regua-trilho"><i class="dentro"></i><i class="acima"></i></div><div class="ap-regua-marcas"><span class="m0">R$ 0</span><span class="m1">R$ 3.000</span></div><div class="ap-regua-legenda"><span class="dentro">Até R$ 3.000: no valor do pacote</span><span class="acima" data-e="4">R$ 2.000 acima × 10% = R$ 200</span></div></div><p class="ap-teto-ex" data-e="4">Ex.: R$ 5.000 investidos = R$ 997 + R$ 200 no Redes + Tráfego.</p></div>
+<p class="ap-chapeu ap-e" style="--i:0">Só para a Martinelli</p>
+<h2 class="ap-e" style="--i:1" data-e="6">A Martinelli fica com qual?</h2>
+<div class="ap-pal-cena">
+<p class="ap-pal-selos"><span class="ap-rs-camada ap-pal-selo" data-e="2">Fundador</span> <span class="ap-rs-camada ap-pal-selo" data-e="3" data-fx="clarao">+&nbsp;Black Friday</span> <span class="ap-rs-camada ap-pal-selo" data-e="5" data-fx="festa">+&nbsp;preço de primo</span></p>
+<p class="ap-pal-nome">Redes + Tráfego</p>
+<div class="ap-pal-num"><span class="ap-pal-pilha grande"><b>R$ 2.397</b><b data-e="2" data-de="2397">R$ 2.197</b><b data-e="3" data-de="2197">R$ 1.997</b><b data-e="5" data-de="1997">R$ 1.497</b></span><small>/mês</small><span class="ap-pal-caius"><span class="ap-pal-caiu" data-e="2">−R$ 200</span><span class="ap-pal-caiu" data-e="3">−R$ 400</span><span class="ap-pal-caiu" data-e="5">−R$ 900</span></span><span class="ap-risco ap-pal-x ap-so-agora" aria-hidden="true" data-e="1"><i></i><i></i></span></div>
+<p class="ap-pal-calma ap-so-agora" data-e="1">Calma. Vai baixar.</p>
+<p class="ap-pal-fechou ap-so-agora" data-e="4">Fechou?</p>
+<p class="ap-pal-imp"><span>Implantação <small>uma vez</small></span> <span class="ap-pal-pilha pequena"><b>R$ 4.997</b><b data-e="2" data-de="4997">R$ 3.997</b><b data-e="3" data-de="3997">R$ 2.497</b><b data-e="5" data-de="2497">R$ 1.997</b></span><span class="ap-pal-caius"><span class="ap-pal-caiu" data-e="2">−R$ 1.000</span><span class="ap-pal-caiu" data-e="3">−R$ 2.500</span><span class="ap-pal-caiu" data-e="5">−R$ 3.000</span></span></p>
 </div>
+<div class="ap-pal-final" data-e="6"><p class="ap-pal-selos fixo"><span class="ap-rs-camada">Fundador</span> <span class="ap-rs-camada">+&nbsp;Black Friday</span> <span class="ap-rs-camada">+&nbsp;preço de primo</span></p><ul class="ap-pal-linhas"><li><span class="ap-pal-ln">Implantação <small>uma vez</small></span><span class="ap-pal-lv"><s>R$ 4.997</s><i aria-hidden="true">→</i><b>R$ 1.997</b><em>−R$ 3.000</em></span></li><li><span class="ap-pal-ln">Gestão de redes sociais</span><span class="ap-pal-lv"><s>R$ 1.497</s><i aria-hidden="true">→</i><b>R$ 997</b><small>/mês</small><em>−R$ 500</em></span></li><li><span class="ap-pal-ln">Gestão de tráfego pago</span><span class="ap-pal-lv"><s>R$ 1.497</s><i aria-hidden="true">→</i><b>R$ 997</b><small>/mês</small><em>−R$ 500</em></span></li><li class="destaque"><span class="ap-pal-ln"><span class="ap-pc-selo">Recomendado</span>Redes + Tráfego</span><span class="ap-pal-lv"><s>R$ 2.397</s><i aria-hidden="true">→</i><b>R$ 1.497</b><small>/mês</small><em>−R$ 900</em></span></li></ul><p class="ap-pal-dia">Redes + Tráfego: menos de R$ 50 por dia</p></div>
+<p class="ap-abre-destaque ap-economia" data-e="7">R$ 8.400 a menos para a Martinelli entrar na briga com a Avanço.</p>
+<p class="ap-pergunta-final" data-e="8">Quantos telhados por mês pagam R$ 1.497?</p>
 </div>
 </section>
-<section class="tela tela-fim" id="4" data-tela="4" data-fundo="escuro" data-etapas="2" aria-label="Tela 4 de 4" tabindex="-1">
+<section class="tela tela-fim" id="8" data-tela="8" data-fundo="escuro" aria-label="Tela 8 de 8" tabindex="-1">
 <div class="ap-miolo">
-<p class="ap-chapeu ap-e" style="--i:0">Para começar</p>
-<h2 class="ap-e" style="--i:1">Implantação + um pacote.</h2>
-<div class="ap-resumo" data-e="1"><div class="ap-rs-linha"><span class="ap-rs-nome"><b>Implantação</b></span><span class="ap-rs-valor"><b>R$ 4.997</b></span></div><p class="ap-rs-op">+ um pacote mensal</p><ul class="ap-rs-opcoes"><li><div class="ap-rs-linha"><span class="ap-rs-nome"><b>Gestão de redes sociais</b></span><span class="ap-rs-valor"><b>R$ 497</b><small>/mês</small></span></div></li><li><div class="ap-rs-linha"><span class="ap-rs-nome"><b>Gestão de tráfego pago</b></span><span class="ap-rs-valor"><b>R$ 597</b><small>/mês</small></span></div></li><li><div class="ap-rs-linha destaque"><span class="ap-rs-nome"><span class="ap-pc-selo">Recomendado</span><b>Redes + Tráfego</b></span><span class="ap-rs-valor"><b>R$ 997</b><small>/mês</small></span></div></li></ul></div>
-<p class="ap-rs-validade" data-e="2">Proposta válida até 26/12/2026.</p>
+<p class="ap-chapeu ap-e" style="--i:0">As regras</p>
+<h2 class="ap-e" style="--i:1">Sem fidelidade e sem surpresa na conta.</h2>
+<div class="ap-rs-regras"><ul><li>Sem fidelidade. Pix ou boleto, a partir do início da gestão.</li><li>Verba paga direto à Meta e ao Google. O pacote vale até R$ 5.000 por mês; acima, 10% do que passar.</li><li>Extra só se a Martinelli pedir, com orçamento antes.</li><li>Fundador: a Martinelli autoriza virar caso.</li><li>Domínio e e-mail continuam onde estão.</li></ul></div>
+<p class="ap-rs-validade">Condição válida até 31/12/2026 ou até fechar os 10 lugares.</p>
 </div>
 <footer class="rodape-padrao"><div class="rodape-padrao-fim"><a href="https://ativaleads.com.br/ativaleads/" aria-label="Ativaleads"><img src="img/ativaleads-2026-branco-300.webp" alt="Ativaleads" width="300" height="49" loading="lazy"></a><div class="rodape-padrao-textos"><p class="rodape-padrao-prop">Proposta para Madeireira Martinelli · novembro de 2026</p><p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p></div></div></footer>
 </section>
@@ -661,7 +981,7 @@ p{text-wrap:pretty}
 </main>
 <div class="ap-controle" role="group" aria-label="Navegação entre as telas">
   <button type="button" class="ap-bt ant" data-ap="ant"><svg aria-hidden="true"><use href="#i-ant"/></svg>Voltar</button>
-  <div class="ap-meio"><div class="ap-pontos" data-ap="pontos"></div><span class="ap-conta" data-ap="conta" aria-live="polite">1/4</span></div>
+  <div class="ap-meio"><div class="ap-pontos" data-ap="pontos"></div><span class="ap-conta" data-ap="conta" aria-live="polite">1/8</span></div>
   <button type="button" class="ap-bt prox" data-ap="prox">Avançar<svg aria-hidden="true"><use href="#i-prox"/></svg></button>
 </div>
 <script>(function(){
@@ -806,6 +1126,23 @@ entra(pts[1], 1300, 10, 600);
 },
 "t-pacotes": function(t, els){
 els.forEach(function(el){
+/*valores{*/
+if (el.classList.contains("ap-teaser")) { anim(el, [{ opacity: 0 }, { opacity: 1 }], { duration: 250 }); entra(el.querySelector(".ap-chuva-tit"), 100, 20, 600);
+var tit = el.querySelector(".ap-chuva-tit"), sm = el.querySelector(".ap-teaser-soma b"), lei = function(x){ return Math.max(1500, (x ? x.textContent.length : 0) / 15 * 1000); }, t1 = 100 + lei(tit), t2 = t1 + lei(sm);
+anim(sm, [{ opacity: 0, transform: "scale(.85)" }, { opacity: 1, transform: "none" }], { duration: 500, delay: t1, easing: EXPO, fill: "backwards" });
+risca(el.querySelector(".ap-risco"), t2);
+anim(sm, [{ transform: "none" }, { transform: "translateX(-7px)", offset: .25 }, { transform: "translateX(6px)", offset: .5 }, { transform: "translateX(-3px)", offset: .75 }, { transform: "none" }], { duration: 320, delay: t2 + 560, fill: "none" }); return; }
+if (el.classList.contains("ap-chuva")) { anim(el, [{ opacity: 0 }, { opacity: 1 }], { duration: 250 }); entra(el.querySelector(".ap-chuva-tit"), 100, 20, 600);
+[].forEach.call(el.querySelectorAll("li"), function(li, k){ var g = (Math.random() * 40 - 20) + "deg"; anim(li, [{ opacity: 1, transform: "translateY(-110vh) rotate(" + g + ")" }, { opacity: 1, transform: "translateY(12px) rotate(0)", offset: .75 }, { opacity: 1, transform: "translateY(-6px)", offset: .88 }, { opacity: 1, transform: "none" }], { duration: 900, delay: 350 + k * 110, easing: "cubic-bezier(.3,.7,.4,1)" }); });
+brilho(t, 350 + el.querySelectorAll("li").length * 110); return; }
+if (el.classList.contains("ap-pc-base")) { anim(el, [{ opacity: 0, transform: "translateY(24px)" }, { opacity: 1, transform: "none" }], { duration: 700, easing: EXPO }); [].forEach.call(el.querySelectorAll(".ap-pc-base-itens li"), function(li, k){ entra(li, 250 + k * 120, 12, 500); }); if (!el.querySelector(".ap-pc-valor[data-e]")) heroi(el.querySelector(".ap-pc-valor b"), 250); return; }
+if (el.classList.contains("ap-pc-valor") && el.closest(".ap-pc-base")) { heroi(el.querySelector("b"), 100); return; }
+if (el.classList.contains("ap-pc-cond")) {
+var tb = el.parentNode.querySelector(".ap-pc-valor"); if (tb) anim(tb, [{ opacity: 1 }, { opacity: .6 }], { duration: 500, easing: "ease-out" });
+var g = heroi(el.querySelector("b"), 380); entra(el.querySelector("small"), g - 500, 8, 500); return;
+}
+if (el.classList.contains("ap-pc-cond-nota") || el.classList.contains("ap-pc-cond-texto") || /^H[12]$/.test(el.tagName)) { entra(el, el.classList.contains("ap-pc-cond-nota") ? 900 : 0, 14, 700); return; }
+/*}valores*/
 if (el.classList.contains("ap-pc-valor")) {
 var card = el.closest(".ap-pacote"), s = card && card.querySelector(".ap-pc-de s");
 if (s) try { s.animate([{ transform: "scaleX(0)" }, { transform: "none" }], { pseudoElement: "::after", duration: 550, easing: EXPO, fill: "backwards" }); } catch (x) {}
@@ -815,10 +1152,44 @@ else if (el.classList.contains("ap-pacote")) {
 anim(el, [{ opacity: 0, transform: "translateY(40px) scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 800, easing: EXPO });
 entra(el.querySelector("h3"), 120, 14, 650); entra(el.querySelector(".ap-pc-sub"), 200, 10, 600);
 if (el.classList.contains("destaque")) combinado(t, el);
+/*valores{*/var ec = el.querySelector(".ap-pc-economia"); if (ec) { anim(ec, [{ opacity: 0, transform: "scale(.4) rotate(-6deg)" }, { opacity: 1, transform: "scale(1.12) rotate(2deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 600, delay: 1300, easing: "cubic-bezier(.5,0,.6,1)" }); }/*}valores*/
 else { heroi(el.querySelector(".ap-pc-valor b"), 300); entra(el.querySelector(".ap-pc-valor small"), 800, 8, 500); checks(el, 420); }
 }
 });
 },
+/*so:palco{*/
+"t-palco": function(t, els){
+els.forEach(function(el){
+if (el.classList.contains("ap-pal-x")) { risca(el, 0); var nb = t.querySelector(".ap-pal-num"); if (nb) anim(nb, [{ transform: "none" }, { transform: "translateX(-8px)", offset: .25 }, { transform: "translateX(7px)", offset: .5 }, { transform: "translateX(-3px)", offset: .75 }, { transform: "none" }], { duration: 320, delay: 600, fill: "none" }); }
+else if (el.classList.contains("ap-pal-calma")) entra(el, 450, 20, 700);
+else if (el.classList.contains("ap-pal-fechou")) entra(el, 0, 20, 900);
+else if (el.classList.contains("ap-pal-selo")) { carimbo(t, el); var fx = el.getAttribute("data-fx"); if (fx === "clarao") brilho(t, 350); if (fx === "festa") { brilho(t, 350); festa(t, t.querySelector(".ap-pal-num"), 450); } }
+else if (el.parentNode && el.parentNode.classList.contains("ap-pal-pilha")) { rola(el, el.parentNode.classList.contains("grande") ? 1100 : 900); if (el.parentNode.classList.contains("pequena")) anim(el, [{ transform: "none" }, { transform: "scale(1.35)", offset: .35 }, { transform: "none" }], { duration: 900, delay: 250, easing: "ease-out", fill: "none" }); }
+else if (el.classList.contains("ap-pal-caiu")) anim(el, [{ opacity: 0, transform: "scale(.3) rotate(-10deg)" }, { opacity: 1, transform: "scale(1.25) rotate(3deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 600, delay: 900, easing: "cubic-bezier(.5,0,.6,1)" });
+else if (el.classList.contains("ap-pal-final")) { anim(el, [{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 600, easing: EXPO }); [].forEach.call(el.querySelectorAll("li"), function(li, k){ entra(li, 150 + k * 140, 16, 600); }); }
+else if (el.classList.contains("ap-economia")) carimbo(t, el);
+else entra(el, 0, 16, 700);
+});
+},
+/*}so*/
+/*so:semana{*/
+"t-semana": function(t, els){
+els.forEach(function(el){
+if (el.classList.contains("ap-se-linha")) {
+entra(el.querySelector(".ap-se-rot"), 0, 10, 600);
+[].forEach.call(el.querySelectorAll(".ap-se-p"), function(p, k){ anim(p, [{ opacity: 0, transform: "scale(.4)" }, { opacity: 1, transform: "scale(1.08)", offset: .7 }, { opacity: 1, transform: "none" }], { duration: 420, delay: 150 + k * 70, easing: "ease-out" }); });
+} else if (el.classList.contains("ap-se-tres")) {
+[].forEach.call(el.querySelectorAll(".ap-se-cal"), function(c, j){
+entra(c.querySelector(".ap-se-mrot"), j * 650, 10, 600);
+[].forEach.call(c.querySelectorAll(".ap-se-q"), function(q, k){ anim(q, [{ opacity: 0, transform: "scale(0)" }, { opacity: 1, transform: "none" }], { duration: 300, delay: j * 650 + 150 + k * 9, easing: "ease-out" }); });
+});
+} else if (el.classList.contains("ap-se-mes")) {
+anim(el, [{ opacity: 0 }, { opacity: 1 }], { duration: 250 });
+[].forEach.call(el.querySelectorAll(".ap-se-p"), function(p, k){ anim(p, [{ opacity: 0, transform: "scale(.4)" }, { opacity: 1, transform: "none" }], { duration: 360, delay: 100 + k * 22, easing: "ease-out" }); });
+} else { entra(el, 0, 20, 750); dados(el, 250); }
+});
+},
+/*}so*/
 "t-passos": function(t, els){
 var vertical = !matchMedia("(min-width:860px)").matches;
 els.forEach(function(li){
@@ -837,12 +1208,20 @@ else if (el.classList.contains("acima")) { regua(t, 2); entra(el, 1000, 8, 600);
 else if (el.classList.contains("ap-teto-ex")) entra(el, 1400, 12, 700);
 });
 },
-"tela-fim": function(t, els){
+"tela-fim": function(t, els){/*valores{*/var D = suspenso(t, els);/*}valores*/
 els.forEach(function(el){
 if (el.classList.contains("ap-resumo")) {
 [].forEach.call(el.querySelectorAll(".ap-rs-linha, .ap-rs-op"), function(l, k){ entra(l, k * 120, 16, 700); });
+/*valores{*/
+if (el.querySelector(".ap-rs-tab")) { [].forEach.call(el.querySelectorAll(".ap-rs-valor b"), function(b, k){ heroi(b, 350 + k * 260); }); brilho(t, 300); }
+/*}valores*/
 pulsa(el.querySelector(".ap-rs-linha.destaque"), 1100, 1.03);
-} else entra(el, el.classList.contains("ap-botoes") ? 200 : 0, 16, 700);
+} else /*valores{*/if (el.classList.contains("ap-painel")) { anim(el, [{ opacity: 0, transform: "translateY(40px)" }, { opacity: 1, transform: "none" }], { duration: 500, easing: EXPO }); entra(el.querySelector("h3"), 150, 16, 600); [].forEach.call(el.querySelectorAll("li, .ap-rs-validade"), function(li, k){ anim(li, [{ opacity: 0, transform: "translateX(-40px)" }, { opacity: 1, transform: "none" }], { duration: 550, delay: 400 + k * 260, easing: EXPO }); }); } else if (el.classList.contains("ap-rs-camada")) { depois(D, function(){ carimbo(t, el); }); } else if (el.classList.contains("ap-rs-v")) {
+heroi(el, 100 + D);
+} else if (el.classList.contains("ap-pergunta-final")) { entra(el, 500 + D, 16, 600);
+} else if (el.classList.contains("ap-rs-eco")) { anim(el, [{ opacity: 0, transform: "scale(.3) rotate(-8deg)" }, { opacity: 1, transform: "scale(1.25) rotate(3deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 500, delay: 300 + D, easing: "cubic-bezier(.5,0,.6,1)" });
+} else if (el.classList.contains("ap-rs-de")) { entra(el, 100 + D, 0, 400); var s1 = el.querySelector("s"); if (s1) anim(s1, [{ textDecorationColor: "transparent" }, { textDecorationColor: "currentColor" }], { duration: 300, delay: 300 + D });
+} else if (el.classList.contains("ap-rs-final") || el.classList.contains("ap-anuncio")) { depois(D, function(){ carimbo(t, el); brilho(t, 380); anim(el, [{ boxShadow: "0 0 0 0 rgba(255,255,255,.55)" }, { boxShadow: "0 0 0 18px rgba(255,255,255,0)" }], { duration: 900, delay: 460, easing: "ease-out", fill: "none" }); }); } else /*}valores*/entra(el, el.classList.contains("ap-botoes") ? 200 : 0, 16, 700);
 });
 }
 };
@@ -865,6 +1244,55 @@ function carimbo(t, el){
 anim(el, [{ opacity: 0, transform: "scale(2.3) rotate(-7deg)" }, { opacity: 1, transform: "scale(.95) rotate(1deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 560, delay: 80, easing: "cubic-bezier(.5,0,.6,1)" });
 anim(t.querySelector(".ap-miolo"), [{ transform: "none" }, { transform: "translateY(4px)", offset: .3 }, { transform: "translateY(-1px)", offset: .65 }, { transform: "none" }], { duration: 280, delay: 420, fill: "none" });
 }
+/*so:palco{*/
+function rola(b, dur){
+var alvo = b.textContent, de = +b.getAttribute("data-de"), para = +alvo.replace(/\D/g, "");
+if (!de || !para) return; var t0 = null;
+function passo(ts){ if (t0 === null) t0 = ts; var p = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+b.textContent = "R$\u00a0" + Math.round(de + (para - de) * e).toLocaleString("pt-BR"); if (p < 1) requestAnimationFrame(passo); else b.textContent = alvo; }
+requestAnimationFrame(passo);
+}
+/*}so*/
+/*valores{*/
+function brilho(t, ms){ var f = document.createElement("div"); f.className = "ap-clarao"; f.setAttribute("aria-hidden", "true"); t.appendChild(f);
+var a = anim(f, [{ opacity: 0 }, { opacity: 1, offset: .2 }, { opacity: 0 }], { duration: 900, delay: ms || 0, easing: "ease-out", fill: "both" });
+if (a) a.onfinish = function(){ f.remove(); }; else f.remove(); }
+function suspenso(t, els){
+var c = els.filter(function(e){ return e.classList.contains("ap-rs-camada") && e.getAttribute("data-suspense"); })[0];
+if (!c) return 0;
+var v = document.createElement("div"); v.className = "ap-suspense"; v.setAttribute("aria-hidden", "true");
+v.style.top = t.scrollTop + "px"; v.style.height = t.clientHeight + "px";
+v.innerHTML = '<div class="ap-sus-palco"><b class="ap-sus-velho">' + c.getAttribute("data-antes") + '<i class="ap-x"></i></b><b class="ap-sus-novo">' + (c.getAttribute("data-depois") || "") + '</b></div><span class="ap-sus-caiu">' + (c.getAttribute("data-caiu") || "") + '</span><p>' + c.getAttribute("data-suspense") + '<span class="ap-pontos3"><i>.</i><i>.</i><i>.</i></span></p>';
+t.appendChild(v);
+anim(v, [{ opacity: 0 }, { opacity: 1 }], { duration: 220, fill: "none" });
+var velho = v.querySelector(".ap-sus-velho"), novo = v.querySelector(".ap-sus-novo"), caiu = v.querySelector(".ap-sus-caiu");
+anim(velho, [{ opacity: 0, transform: "scale(.85)" }, { opacity: 1, transform: "none" }], { duration: 420, delay: 80, easing: EXPO });
+anim(v.querySelector(".ap-x"), [{ opacity: 0, transform: "scale(2.6) rotate(-25deg)" }, { opacity: 1, transform: "scale(.9) rotate(4deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 480, delay: 520, easing: "cubic-bezier(.5,0,.6,1)" });
+anim(velho, [{ transform: "none" }, { transform: "translateX(-6px)", offset: .25 }, { transform: "translateX(5px)", offset: .5 }, { transform: "translateX(-3px)", offset: .75 }, { transform: "none" }], { duration: 300, delay: 820, fill: "none" });
+anim(velho, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(90px) rotate(6deg) scale(.8)" }], { duration: 450, delay: 1500, easing: "ease-in", fill: "forwards" });
+anim(novo, [{ opacity: 0, transform: "translateY(-70px) scale(1.4)" }, { opacity: 1, transform: "translateY(6px) scale(1)", offset: .7 }, { opacity: 1, transform: "none" }], { duration: 650, delay: 1750, easing: "cubic-bezier(.3,.8,.3,1)", fill: "both" });
+anim(caiu, [{ opacity: 0, transform: "scale(.3) rotate(-10deg)" }, { opacity: 1, transform: "scale(1.2) rotate(3deg)", offset: .6 }, { opacity: 1, transform: "none" }], { duration: 550, delay: 2250, easing: "cubic-bezier(.5,0,.6,1)", fill: "both" });
+depois(2250, function(){ festa(t, caiu, 0); });
+anim(v.querySelector("p"), [{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 600, delay: 950, easing: EXPO });
+[].forEach.call(v.querySelectorAll(".ap-pontos3 i"), function(p, k){ anim(p, [{ opacity: .2 }, { opacity: 1 }, { opacity: .2 }], { duration: 600, delay: 1100 + k * 160, iterations: 1, fill: "none" }); });
+anim(v.querySelector("p"), [{ opacity: 1 }, { opacity: 0 }], { duration: 300, delay: 1500, fill: "forwards" });
+var a = anim(v, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-60px)" }], { duration: 380, delay: 3300, easing: "ease-in", fill: "both" });
+if (a) a.onfinish = function(){ v.remove(); }; else v.remove();
+return 3600;
+}
+function risca(x, ms){ if (!x) return; [].forEach.call(x.querySelectorAll("i"), function(b, k){ var g = getComputedStyle(b).transform; g = g === "none" ? "" : g + " "; anim(b, [{ transform: g + "scaleX(0)" }, { transform: g + "scaleX(1.06)", offset: .8 }, { transform: g + "scaleX(1)" }], { duration: 300, delay: (ms || 0) + k * 280, easing: "cubic-bezier(.6,0,.4,1)", fill: "backwards" }); }); }
+function festa(t, el, ms){
+var rt = t.getBoundingClientRect(), re = el.getBoundingClientRect(), cores = ["#ffffff", "#ffffff", "#dfe5e0", "#00bf63", "#007a3f"];
+var x0 = re.left - rt.left + re.width / 2, y0 = re.top - rt.top + t.scrollTop + re.height / 2;
+for (var k = 0; k < 46; k++) (function(k){
+var c = document.createElement("i"); c.className = "ap-confete"; c.setAttribute("aria-hidden", "true");
+c.style.left = x0 + "px"; c.style.top = y0 + "px"; c.style.background = cores[k % cores.length]; t.appendChild(c);
+var ang = Math.random() * Math.PI * 2, dist = 120 + Math.random() * 260, dx = Math.cos(ang) * dist, dy = Math.sin(ang) * dist * .7 - 120, giro = (Math.random() * 720 - 360) + "deg";
+var a = anim(c, [{ opacity: 1, transform: "translate(0,0) rotate(0)" }, { opacity: 1, transform: "translate(" + dx + "px," + dy + "px) rotate(" + giro + ")", offset: .45 }, { opacity: 0, transform: "translate(" + dx * 1.15 + "px," + (dy + 260) + "px) rotate(" + giro + ")" }], { duration: 1100 + Math.random() * 450, delay: ms + Math.random() * 100, easing: "cubic-bezier(.2,.7,.3,1)", fill: "both" });
+if (a) a.onfinish = function(){ c.remove(); }; else c.remove();
+})(k);
+}
+/*}valores*/
 function restauraHtml(el){ if (el.hasAttribute("data-html")) { el.innerHTML = el.getAttribute("data-html"); el.removeAttribute("data-html"); el.removeAttribute("aria-label"); } }
 function geral(t, els){ els.forEach(function(el, j){
 if (el.classList.contains("ap-fecho")) return iceberg(t, el);
@@ -890,14 +1318,17 @@ if (e > 0 && e < tot) t.setAttribute("data-meio", ""); else t.removeAttribute("d
 if (e >= tot) t.setAttribute("data-completa", ""); else t.removeAttribute("data-completa");
 if (!animar) finaliza(t);
 else if (novos.length) {
-if (!reduz.matches && t.animate) { var f = null; for (var c in revela) if (t.classList.contains(c)) f = revela[c]; (f || geral)(t, novos); }
 rolaAte(t, novos[0]);
+if (!reduz.matches && t.animate) { var f = null; for (var c in revela) if (t.classList.contains(c)) f = revela[c]; (f || geral)(t, novos); }
 }
 botoes();
 }
 function rolaAte(t, alvo){
 var tr = t.getBoundingClientRect(), r = alvo.getBoundingClientRect(), pe = Math.min(tr.bottom, ctl ? ctl.getBoundingClientRect().top : innerHeight);
-if (r.bottom > pe - 8) t.scrollBy({ top: Math.min(r.top - tr.top - 12, r.bottom - pe + 24), behavior: reduz.matches ? "auto" : "smooth" });
+var modo = reduz.matches ? "auto" : "smooth";
+if (r.bottom > pe - 8) t.scrollBy({ top: Math.min(r.top - tr.top - 12, r.bottom - pe + 24), behavior: modo });
+else if (alvo.matches("h1, h2") && t.scrollTop > 0) t.scrollTo({ top: 0, behavior: modo });
+else if (r.top < tr.top + 8) t.scrollBy({ top: r.top - tr.top - 12, behavior: modo });
 }
 function botoes(){ if (i < 0) return; var t = telas[i], tot = nEt(t), e = et(t), fimDe = i === n - 1 && e >= tot;
 if (fimDe && d.activeElement === prox) ant.focus();
