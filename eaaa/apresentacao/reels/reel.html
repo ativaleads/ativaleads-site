@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reel de exemplo · EAAA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,wght@1,400;1,500&display=swap">
+<style>
+/* Reel de exemplo EAAA (trabalhista): "O contrato de PJ, sozinho, não protege a sua empresa." Palco 1080 x 1920 escalado; laço de 22,5 s.
+   gancho 0-7,0 · quatro sinais 7,0-17,6 · fecho 17,6-22,5. Regra de leitura: cada texto à vista max(1,5 s; caracteres/15) antes de outro entrar.
+   ?t=ms congela no instante. Com prefers-reduced-motion: fica parado no fecho. Só transform, opacity e stroke-dashoffset. */
+:root{--tinta:#16222e;--creme:#f4efe6;--ouro:#c9a66b;--ouro-esc:#82632e}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--tinta)}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#palco{position:fixed;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;overflow:hidden;background:var(--tinta);color:#fff}
+.cena{position:absolute;inset:0;opacity:0}
+.ln{display:block}
+/* cena 1 */
+#c1 .tw{position:absolute;left:90px;right:90px;top:430px}
+#c1 h1{margin:0;font:600 104px/1.1 'IBM Plex Sans',sans-serif;letter-spacing:-.015em}
+#c1 .sub{margin:90px 0 0;font:italic 400 72px/1.2 'Newsreader',Georgia,serif;color:var(--ouro)}
+/* cena 2 */
+#c2{background:var(--creme);color:var(--tinta)}
+.lista{position:absolute;left:90px;right:90px;top:480px;display:flex;flex-direction:column;gap:100px}
+.it{display:flex;align-items:flex-start;gap:36px;font:500 60px/1.2 'IBM Plex Sans',sans-serif;opacity:0;text-wrap:balance}
+.it svg{flex:none;width:84px;height:84px;margin-top:-2px}
+.nota{position:absolute;left:90px;right:90px;top:1690px;margin:0;font:500 38px/1.2 'IBM Plex Sans',sans-serif;color:var(--ouro-esc)}
+/* cena 3 */
+#c3 h2{position:absolute;left:90px;right:90px;top:640px;margin:0;font:600 140px/1.08 'IBM Plex Sans',sans-serif;letter-spacing:-.015em}
+#c3 .fio{position:absolute;left:90px;right:90px;top:1690px;height:2px;background:var(--ouro)}
+#c3 .rod{position:absolute;left:90px;right:90px;top:1724px;margin:0;font:500 29px/1.3 'IBM Plex Sans',sans-serif;white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="palco">
+  <section class="cena" id="c1">
+    <div class="tw">
+      <h1><span class="ln l">O contrato</span><span class="ln l">de PJ, sozinho,</span><span class="ln l">não protege</span><span class="ln l">a sua empresa.</span></h1>
+      <p class="sub">Estes 4 sinais<br>contam mais que ele.</p>
+    </div>
+  </section>
+  <section class="cena" id="c2">
+    <div class="lista">
+      <div class="it"><svg viewBox="0 0 84 84" fill="none"><path class="ok" d="M14 44 33 63 70 20" stroke="#82632e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Só aquela pessoa pode fazer o trabalho.</span></div>
+      <div class="it"><svg viewBox="0 0 84 84" fill="none"><path class="ok" d="M14 44 33 63 70 20" stroke="#82632e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O trabalho é contínuo, não eventual.</span></div>
+      <div class="it"><svg viewBox="0 0 84 84" fill="none"><path class="ok" d="M14 44 33 63 70 20" stroke="#82632e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O pagamento sai todo mês.</span></div>
+      <div class="it"><svg viewBox="0 0 84 84" fill="none"><path class="ok" d="M14 44 33 63 70 20" stroke="#82632e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Horário e ordens vêm da empresa.</span></div>
+    </div>
+    <p class="nota">CLT, arts. 2º e 3º</p>
+  </section>
+  <section class="cena" id="c3">
+    <h2>Cada caso<br>depende<br>dos fatos.</h2>
+    <div class="fio"></div>
+    <p class="rod">Emilson Antunes e Advogados Associados · OAB/SP 5.120</p>
+  </section>
+</div>
+<script>
+(function(){
+  var P = document.getElementById('palco');
+  function ajusta(){ var s = Math.min(innerWidth / 1080, innerHeight / 1920); P.style.transform = 'translate(' + (innerWidth - 1080 * s) / 2 + 'px,' + (innerHeight - 1920 * s) / 2 + 'px) scale(' + s + ')'; }
+  ajusta(); addEventListener('resize', ajusta);
+  var D = 22500, q = function(s){ return document.querySelector(s); }, qa = function(s){ return document.querySelectorAll(s); };
+  function K(el, fr, ease){
+    var kf = fr.map(function(f){ var o = Object.assign({}, f[1]); o.offset = Math.min(1, f[0] * 1000 / D); o.easing = ease || 'cubic-bezier(.2,.7,.2,1)'; return o; });
+    if (kf[0].offset > 0) kf.unshift(Object.assign({}, fr[0][1], {offset: 0}));
+    if (kf[kf.length - 1].offset < 1) kf.push(Object.assign({}, fr[fr.length - 1][1], {offset: 1}));
+    el.animate(kf, {duration: D, iterations: Infinity, fill: 'both'});
+  }
+  var V = {opacity: 1}, I = {opacity: 0}, UP = function(y){ return {opacity: 0, transform: 'translateY(' + y + 'px)'}; }, ON = {opacity: 1, transform: 'none'};
+  // cenas
+  K(q('#c1'), [[0, I], [0.2, V], [6.9, V], [7.2, I]]);
+  K(q('#c2'), [[6.9, I], [7.2, V], [17.4, V], [17.7, I]]);
+  K(q('#c3'), [[17.4, I], [17.7, V], [22.3, V], [22.5, I]]);
+  // cena 1: gancho (título em 4 linhas, cheio aos 0,8 s; subtítulo entra aos 4,3 s)
+  qa('#c1 .l').forEach(function(el, i){ K(el, [[0.0 + i * 0.15, UP(30)], [0.35 + i * 0.15, ON]]); });
+  K(q('#c1 .sub'), [[4.3, UP(30)], [4.7, ON]]);
+  // cena 2: quatro sinais, um por vez, com o visto desenhado
+  var T = [7.4, 10.3, 13.0, 15.1];
+  qa('.it').forEach(function(el, i){ K(el, [[T[i], {opacity: 0, transform: 'translateX(-50px)'}], [T[i] + 0.3, {opacity: 1, transform: 'none'}]]); });
+  qa('.ok').forEach(function(p, i){ p.style.strokeDasharray = 100; K(p, [[T[i] + 0.2, {strokeDashoffset: 100}], [T[i] + 0.65, {strokeDashoffset: 0}]]); });
+  // cena 3: fecho (título e rodapé entram juntos, rodapé à vista 4,1 s)
+  K(q('#c3 h2'), [[17.9, UP(40)], [18.3, ON]]);
+  K(q('#c3 .fio'), [[17.9, I], [18.3, V]]);
+  K(q('#c3 .rod'), [[17.9, I], [18.3, V]]);
+  var tq = new URLSearchParams(location.search).get('t');
+  var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (tq !== null || reduz) document.fonts.ready.then(function(){ document.getAnimations().forEach(function(x){ x.pause(); x.currentTime = tq !== null ? +tq : 21000; }); });
+})();
+</script>
+</body>
+</html>
