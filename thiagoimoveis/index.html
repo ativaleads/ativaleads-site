@@ -87,9 +87,10 @@ img{max-width:100%}
 .seta svg{width:18px;height:18px}
 .seta[hidden]{display:none}
 .seta.ant{left:-22px}.seta.prox{right:-22px}
-.pontos{display:flex;justify-content:center;gap:8px;margin-top:18px}
-.pontos button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:#c5ced6;cursor:pointer}
-.pontos button[aria-current="true"]{background:var(--marinho);width:26px;border-radius:6px}
+.pontos{display:flex;justify-content:center;gap:4px;margin-top:12px}
+.pontos button{width:32px;height:32px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}
+.pontos button::after{content:"";width:10px;height:10px;border-radius:5px;background:#c5ced6;transition:width .2s ease}
+.pontos button[aria-current="true"]::after{background:var(--marinho);width:26px}
 /* cartões */
 .cartoes{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .cartao{background:var(--cartao);border-radius:14px;overflow:hidden;box-shadow:0 10px 26px -18px rgba(3,26,42,.45);display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
@@ -211,7 +212,7 @@ img{max-width:100%}
       </ul></div>
       <button class="seta ant" type="button" aria-label="Imóvel anterior" hidden><svg style="transform:scaleX(-1)" aria-hidden="true"><use href="#ic-seta"/></svg></button>
       <button class="seta prox" type="button" aria-label="Próximo imóvel"><svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
-      <div class="pontos" role="tablist" aria-label="Escolher imóvel"></div>
+      <div class="pontos" role="group" aria-label="Escolher imóvel"></div>
     </div>
   </div>
 </section>
