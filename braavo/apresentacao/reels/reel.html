@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reel de exemplo · Braavo!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Ubuntu:wght@400;500;700&display=swap">
+<style>
+/* Reel de exemplo S99 (01/12/2026): "Sua cliente errou o tamanho? A venda volta." Palco 1080 × 1920 escalado; laço de 24 s.
+   gancho 0–4,6 · problema e saída no celular 4,6–14,2 · o que já vem na Braavo 14,2–20 · fecho 20–24.
+   ?t=ms congela no instante. Com prefers-reduced-motion: fica parado no fecho. Só transform, opacity e stroke-dashoffset. */
+:root{--fundo:#faf8f5;--texto:#17140f;--marca:#f1592b;--btn:#d9481b;--esc:#171512;--linha:#e8e1d6;--apoio:#5b524a}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--esc)}
+body{font-family:'Ubuntu',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#palco{position:fixed;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;overflow:hidden;background:var(--esc);color:#fff}
+.cena{position:absolute;inset:0;opacity:0}
+.selo{position:absolute;z-index:9;top:64px;right:64px;font:700 30px/1 'Ubuntu',sans-serif;letter-spacing:.2em;color:var(--marca);border:3px solid var(--marca);border-radius:6px;padding:12px 12px 10px 18px;background:transparent}
+.tw{position:absolute;left:90px;right:90px}
+.t1{position:relative;margin:0;font:700 150px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:-.01em}
+.t1 em{font-style:italic;color:var(--marca)}
+/* cena 1 */
+#c1 .tw{top:300px}
+#c1 .t1{font-size:124px}
+.caixa{position:absolute;left:330px;top:1120px;width:420px;height:420px}
+.caixa svg{width:100%;height:100%;overflow:visible}
+/* cena 2 */
+#c2{background:var(--fundo);color:var(--texto)}
+.leg{position:absolute;left:90px;right:90px;top:150px;margin:0;font:700 104px/1.02 'Cormorant Garamond',Georgia,serif}
+.leg em{font-style:italic;color:var(--btn)}
+.cel{position:absolute;left:220px;top:560px;width:640px;height:1120px;border-radius:84px;background:#fff;border:18px solid var(--esc);overflow:hidden;box-shadow:0 60px 90px -50px rgba(23,20,15,.6)}
+.foto{height:420px;background:linear-gradient(160deg,#efe4d4,#dcc4a6);position:relative}
+.foto::after{content:'';position:absolute;left:220px;top:60px;width:170px;height:320px;border-radius:85px 85px 22px 22px;background:#c49a70}
+.prod{padding:30px 40px 0}
+.prod b{display:block;font:500 40px/1.2 'Ubuntu',sans-serif}
+.prod span{display:block;margin-top:8px;font:700 42px/1 'Ubuntu',sans-serif}
+.prov{margin:26px 40px 0;border:3px solid var(--linha);border-radius:26px;padding:24px 26px}
+.prov small{display:block;font:500 28px/1.2 'Ubuntu',sans-serif;color:var(--apoio)}
+.tams{display:flex;gap:12px;margin-top:20px;position:relative}
+.tams i{flex:1;height:78px;border-radius:16px;border:3px solid var(--linha);display:grid;place-items:center;font:500 32px/1 'Ubuntu',sans-serif;font-style:normal;color:var(--apoio)}
+.tams .mm{position:absolute;left:calc(40% + 5px);top:0;width:calc(20% - 10px);height:78px;border-radius:16px;background:var(--btn);display:grid;place-items:center;font:700 32px/1 'Ubuntu',sans-serif;color:#fff;opacity:0}
+.sacola{margin:30px 40px 0;height:96px;border-radius:999px;background:var(--esc);color:#fff;display:grid;place-items:center;font:700 36px/1 'Ubuntu',sans-serif}
+.look{position:absolute;left:24px;right:24px;bottom:24px;background:var(--esc);color:#fff;border-radius:34px;padding:30px 34px;opacity:0}
+.look small{display:block;font:700 24px/1 'Ubuntu',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--marca)}
+.look b{display:flex;justify-content:space-between;margin-top:16px;font:500 36px/1.2 'Ubuntu',sans-serif}
+.balao{position:absolute;left:560px;top:1250px;background:var(--esc);color:#fff;border-radius:34px;padding:30px 38px;font:700 46px/1.1 'Ubuntu',sans-serif;opacity:0;box-shadow:0 30px 50px -26px rgba(0,0,0,.6)}
+.balao small{display:block;margin-top:10px;font:400 30px/1.2 'Ubuntu',sans-serif;color:#d8cfc3}
+.tique{position:absolute;left:220px;right:220px;top:1720px;display:flex;justify-content:space-between;align-items:baseline;font:500 40px/1 'Ubuntu',sans-serif;color:var(--apoio)}
+.tique .v{position:relative;width:300px;height:56px;text-align:right}
+.tique .v span{position:absolute;right:0;top:0;font:700 56px/1 'Ubuntu',sans-serif;color:var(--texto)}
+.tique .v .n2{color:var(--btn);opacity:0}
+/* cena 3 */
+#c3 .tit{position:absolute;left:90px;right:90px;top:300px;margin:0;font:700 130px/1 'Cormorant Garamond',Georgia,serif}
+#c3 .tit em{font-style:italic;color:var(--marca)}
+.itens{position:absolute;left:90px;right:90px;top:640px;display:flex;flex-direction:column;gap:34px}
+.it{display:flex;align-items:center;gap:36px;padding:34px 40px;border-radius:30px;background:#24201c;font:700 64px/1 'Ubuntu',sans-serif;opacity:0}
+.it svg{width:76px;height:76px;flex:none}
+/* cena 4 */
+#c4 .tw{top:380px}
+#c4 .t1{font-size:140px}
+.logo{position:absolute;left:290px;top:1160px;width:500px;opacity:0}
+.cta{position:absolute;left:0;right:0;top:1440px;display:flex;justify-content:center}
+.cta span{display:inline-block;background:var(--btn);color:#fff;border-radius:999px;padding:34px 56px;font:700 56px/1 'Ubuntu',sans-serif;opacity:0;box-shadow:0 0 0 0 rgba(241,89,43,.5)}
+</style>
+</head>
+<body>
+<div id="palco">
+  <span class="selo">EXEMPLO</span>
+  <section class="cena" id="c1">
+    <div class="tw"><p class="t1 a">Sua cliente<br>errou o&nbsp;tamanho?</p>
+    <p class="t1 b"><em>A venda volta.</em></p></div>
+    <div class="caixa"><svg viewBox="0 0 420 420" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path class="cx" d="M90 170 210 110 330 170 330 300 210 360 90 300Z" stroke="#faf8f5" stroke-width="14"/>
+      <path class="cx" d="M90 170 210 230 330 170M210 230V360" stroke="#faf8f5" stroke-width="14"/>
+      <path class="volta" d="M360 90C300 30 170 40 120 110" stroke="#f1592b" stroke-width="16"/>
+      <path class="volta" d="M120 70V115H165" stroke="#f1592b" stroke-width="16"/>
+    </svg></div>
+  </section>
+  <section class="cena" id="c2">
+    <p class="leg l1">O provador <em>acerta o tamanho.</em></p>
+    <p class="leg l2" style="opacity:0">O look <em>sobe o tíquete.</em></p>
+    <div class="cel">
+      <div class="foto"></div>
+      <div class="prod"><b>Vestido midi de linho</b><span>R$ 489,00</span></div>
+      <div class="prov"><small>Provador · 1,65 m · 60 kg · 32 anos</small><div class="tams"><i>PP</i><i>P</i><i>M</i><i>G</i><i>GG</i><span class="mm">M</span></div></div>
+      <div class="sacola">Adicionar à sacola</div>
+      <div class="look"><small>Complete o look</small><b><span>Chapéu de palha</span><span>R$ 189,00</span></b></div>
+    </div>
+    <div class="balao">Seu tamanho é M<small>pela altura, peso e idade</small></div>
+    <div class="tique"><span>Tíquete</span><span class="v"><span class="n1">R$ 489,00</span><span class="n2">R$ 678,00</span></span></div>
+  </section>
+  <section class="cena" id="c3">
+    <p class="tit">Já vem na <em>Braavo!</em></p>
+    <div class="itens">
+      <div class="it"><svg viewBox="0 0 76 76" fill="none"><circle cx="38" cy="38" r="34" fill="#f1592b"/><path class="ok" d="M22 39 33 50 55 27" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>Provador virtual</div>
+      <div class="it"><svg viewBox="0 0 76 76" fill="none"><circle cx="38" cy="38" r="34" fill="#f1592b"/><path class="ok" d="M22 39 33 50 55 27" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>Looks e conjuntos</div>
+      <div class="it"><svg viewBox="0 0 76 76" fill="none"><circle cx="38" cy="38" r="34" fill="#f1592b"/><path class="ok" d="M22 39 33 50 55 27" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>Stories na peça</div>
+      <div class="it"><svg viewBox="0 0 76 76" fill="none"><circle cx="38" cy="38" r="34" fill="#f1592b"/><path class="ok" d="M22 39 33 50 55 27" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>Cashback e carteira</div>
+    </div>
+  </section>
+  <section class="cena" id="c4">
+    <div class="tw"><p class="t1 a">Moda vende melhor</p>
+    <p class="t1 b"><em>numa plataforma de moda.</em></p></div>
+    <img class="logo" src="braavo-magazord-laranja.svg" alt="Braavo! by Magazord">
+    <div class="cta"><span>Fale com um especialista</span></div>
+  </section>
+</div>
+<script>
+(function(){
+  var P = document.getElementById('palco');
+  function ajusta(){ var s = Math.min(innerWidth / 1080, innerHeight / 1920); P.style.transform = 'translate(' + (innerWidth - 1080 * s) / 2 + 'px,' + (innerHeight - 1920 * s) / 2 + 'px) scale(' + s + ')'; }
+  ajusta(); addEventListener('resize', ajusta);
+  var D = 24000, q = function(s){ return document.querySelector(s); }, qa = function(s){ return document.querySelectorAll(s); };
+  // K(el, [[segundos, {props}], ...]): uma animação de 24 s em laço com os quadros nos segundos dados
+  function K(el, fr, ease){
+    var kf = fr.map(function(f){ var o = Object.assign({}, f[1]); o.offset = Math.min(1, f[0] * 1000 / D); o.easing = ease || 'cubic-bezier(.2,.7,.2,1)'; return o; });
+    if (kf[0].offset > 0) kf.unshift(Object.assign({}, fr[0][1], {offset: 0}));
+    if (kf[kf.length - 1].offset < 1) kf.push(Object.assign({}, fr[fr.length - 1][1], {offset: 1}));
+    el.animate(kf, {duration: D, iterations: Infinity, fill: 'both'});
+  }
+  var V = {opacity: 1}, I = {opacity: 0};
+  // cenas
+  K(q('#c1'), [[0, V], [4.3, V], [4.6, I]]);
+  K(q('#c2'), [[4.3, I], [4.6, V], [13.9, V], [14.2, I]]);
+  K(q('#c3'), [[13.9, I], [14.2, V], [19.6, V], [19.9, I]]);
+  K(q('#c4'), [[19.6, I], [19.9, V], [23.8, V], [24, I]]);
+  // cena 1: gancho
+  K(q('#c1 .a'), [[0.1, {opacity: 0, transform: 'translateY(40px)'}], [0.6, {opacity: 1, transform: 'none'}]]);
+  K(q('#c1 .b'), [[1.1, {opacity: 0, transform: 'translateY(40px)'}], [1.6, {opacity: 1, transform: 'none'}]]);
+  qa('.cx').forEach(function(p){ p.style.strokeDasharray = 900; K(p, [[0.4, {strokeDashoffset: 900}], [1.6, {strokeDashoffset: 0}]]); });
+  qa('.volta').forEach(function(p){ p.style.strokeDasharray = 400; K(p, [[1.9, {strokeDashoffset: 400}], [2.7, {strokeDashoffset: 0}]]); });
+  K(q('.caixa'), [[2.7, {transform: 'none'}], [3.4, {transform: 'translate(-120px,-40px) rotate(-8deg)'}], [4.3, {transform: 'translate(-120px,-40px) rotate(-8deg)'}]]);
+  // cena 2: provador e look
+  K(q('.cel'), [[4.6, {transform: 'translateY(120px)', opacity: 0}], [5.2, {transform: 'none', opacity: 1}]]);
+  K(q('.l1'), [[4.7, {opacity: 0, transform: 'translateY(30px)'}], [5.2, {opacity: 1, transform: 'none'}], [9.1, {opacity: 1, transform: 'none'}], [9.4, {opacity: 0, transform: 'translateY(-30px)'}]]);
+  K(q('.l2'), [[9.4, {opacity: 0, transform: 'translateY(30px)'}], [9.9, {opacity: 1, transform: 'none'}]]);
+  K(q('.mm'), [[6.4, {opacity: 0, transform: 'scale(.6)'}], [6.8, {opacity: 1, transform: 'scale(1.12)'}], [7.0, {opacity: 1, transform: 'none'}]]);
+  K(q('.balao'), [[7.0, {opacity: 0, transform: 'translateY(30px) scale(.9)'}], [7.5, {opacity: 1, transform: 'none'}], [10.2, {opacity: 1, transform: 'none'}], [10.5, {opacity: 0, transform: 'none'}]]);
+  K(q('.look'), [[10.5, {opacity: 0, transform: 'translateY(140px)'}], [11.1, {opacity: 1, transform: 'none'}]]);
+  K(q('.tique'), [[5.2, {opacity: 0}], [5.6, {opacity: 1}]]);
+  K(q('.n1'), [[11.2, {opacity: 1, transform: 'none'}], [11.6, {opacity: 0, transform: 'translateY(-40px)'}]]);
+  K(q('.n2'), [[11.4, {opacity: 0, transform: 'translateY(40px)'}], [11.8, {opacity: 1, transform: 'scale(1.1)'}], [12.1, {opacity: 1, transform: 'none'}]]);
+  // cena 3: lista com o ✓ desenhado
+  K(q('#c3 .tit'), [[14.3, {opacity: 0, transform: 'translateY(30px)'}], [14.8, {opacity: 1, transform: 'none'}]]);
+  qa('.it').forEach(function(el, i){ var t = 15.0 + i * 0.8; K(el, [[t, {opacity: 0, transform: 'translateX(-60px)'}], [t + 0.45, {opacity: 1, transform: 'none'}]]); });
+  qa('.ok').forEach(function(p, i){ var t = 15.2 + i * 0.8; p.style.strokeDasharray = 60; K(p, [[t, {strokeDashoffset: 60}], [t + 0.4, {strokeDashoffset: 0}]]); });
+  // cena 4: fecho
+  K(q('#c4 .a'), [[20.0, {opacity: 0, transform: 'translateY(40px)'}], [20.5, {opacity: 1, transform: 'none'}]]);
+  K(q('#c4 .b'), [[20.5, {opacity: 0, transform: 'translateY(40px)'}], [21.0, {opacity: 1, transform: 'none'}]]);
+  K(q('.logo'), [[21.3, {opacity: 0, transform: 'scale(1.3)'}], [21.7, {opacity: 1, transform: 'none'}]]);
+  K(q('.cta span'), [[21.9, {opacity: 0, transform: 'scale(.9)', boxShadow: '0 0 0 0 rgba(241,89,43,.5)'}], [22.3, {opacity: 1, transform: 'none', boxShadow: '0 0 0 0 rgba(241,89,43,.5)'}], [23.0, {opacity: 1, transform: 'scale(1.05)', boxShadow: '0 0 0 28px rgba(241,89,43,0)'}], [23.6, {opacity: 1, transform: 'none', boxShadow: '0 0 0 0 rgba(241,89,43,0)'}]]);
+  var tq = new URLSearchParams(location.search).get('t');
+  var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (tq !== null || reduz) document.fonts.ready.then(function(){ document.getAnimations().forEach(function(x){ x.pause(); x.currentTime = tq !== null ? +tq : 22500; }); });
+})();
+</script>
+</body>
+</html>
