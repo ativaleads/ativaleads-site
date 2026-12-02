@@ -327,12 +327,12 @@ p{text-wrap:pretty}
 .tela:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--acento-t)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) :is(h2,h1.ap-h2){color:var(--escuro-texto)}
 @media (min-width:860px){
-.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:30ch;margin-bottom:calc(var(--respiro)*.6)}
+.tela:has(.ap-pergunta) .ap-pergunta{font:var(--peso-titulo) var(--t2)/1.1 var(--f-titulo);font-style:normal;letter-spacing:var(--titulo-espaco,0);color:var(--texto);border-left:0;padding-left:0;max-width:min(42ch,100%);margin-bottom:calc(var(--respiro)*.6)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) .ap-pergunta{color:var(--escuro-texto)}
-.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:46ch}
+.tela:has(.ap-pergunta) h2,.tela:has(.ap-pergunta) h1.ap-h2{font-size:calc(var(--t2)*.62);line-height:1.2;color:var(--acento-t);max-width:min(74ch,100%)}
 .tela[data-fundo="escuro"]:has(.ap-pergunta) h2,.tela[data-fundo="escuro"]:has(.ap-pergunta) h1.ap-h2{color:var(--escuro-texto)}
-.tela h2,.tela h1.ap-h2{max-width:34ch}
-.tela h1{max-width:20ch}
+.tela h2,.tela h1.ap-h2{max-width:min(46ch,100%)}
+.tela h1{max-width:min(26ch,100%)}
 }
 @media (max-height:640px){
 .js .tela{padding-top:12px;padding-bottom:12px}
@@ -493,17 +493,17 @@ p{text-wrap:pretty}
 <section class="tela t-abertura" id="1" data-tela="1" data-fundo="escuro" data-etapas="2" aria-label="Tela 1 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Braavo!</p>
-<h1 class="ap-e" style="--i:1">Quanto custa o lojista escolher plataforma sem ver a Braavo?</h1>
+<h1 class="ap-e" style="--i:1"><span class="m">Quanto custa</span> <span class="m">o lojista</span> <span class="m">escolher plataforma</span> <span class="m">sem ver a Braavo?</span></h1>
 <p class="ap-texto ap-e" style="--i:2" data-e="1">Quem pergunta ao Google qual é a melhor plataforma para loja de roupas recebe quatro anúncios e uma resposta da IA: Nuvemshop, Shopify e VTEX.</p>
-<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2">A Braavo não aparece.</p>
+<p class="ap-abre-destaque ap-e" style="--i:3" data-e="2"><span class="m">A Braavo</span> <span class="m">não aparece.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="1">Google no celular, sem login, 01/12/2026.</p>
 </div>
 </section>
 <section class="tela tela-midia" id="2" data-tela="2" data-fundo="creme" data-etapas="1" aria-label="Tela 2 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">No celular do lojista</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o lojista vê quando procura?</p>
-<h2 class="ap-e" style="--i:2">O Google mostra a concorrência. Quem procura a Braavo vê nota <span style="color:var(--alerta)">3,9.</span></h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o lojista vê</span> <span class="m">quando procura?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">O Google mostra</span> <span class="m">a concorrência.</span> <span class="m">Quem procura a Braavo</span> <span class="m">vê nota <span style="color:var(--alerta)">3,9.</span></span></h2>
 <p class="ap-texto ap-e" style="--i:3">Na busca pela melhor plataforma, Nuvemshop, Shopify e Wix pagam o topo, e a IA indica Nuvemshop, Shopify e VTEX. Quem procura a Braavo pelo nome vê a nota 3,9, com 11 avaliações.</p>
 <div class="ap-midia" style="--n:3;--soma:1.6024;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 24px + 0px + 0px);--moldura:42px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-cel"><div class="ap-quadro"><img src="img/google_roupas_anuncios.webp" alt="Print do Google no celular, busca “melhor plataforma de e-commerce para loja de roupas”: no topo, o anúncio da Nuvemshop com “Planos a partir de R$69/mês” e “7 dias grátis nos planos pagos”, depois o da Cybernews; a Braavo não aparece." width="540" height="1011" draggable="false" style="--ar:540/1011"></div></div><figcaption><b>Anúncios</b>Google, 01/12/2026</figcaption></figure>
@@ -515,8 +515,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia lado" id="3" data-tela="3" data-fundo="creme" data-etapas="1" aria-label="Tela 3 de 13" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">O que já funciona</p>
-<p class="ap-pergunta ap-e" style="--i:1">O que o lojista encontra quando chega?</p>
-<h2 class="ap-e" style="--i:2">O site e as lojas já vendem a Braavo. O que falta é o lojista chegar até eles.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">O que o lojista</span> <span class="m">encontra quando chega?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">O site e as lojas</span> <span class="m">já vendem a Braavo.</span> <span class="m">O que falta é</span> <span class="m">o lojista chegar até eles.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">A Braavo ganha com cada loja nova que entra, então o objetivo agora é um só: conversa com lojista. O conteúdo é da equipe e das 17 marcas da vitrine. O custo é que quem já vende moda quase não procura plataforma no Google, e a gente assume isso de olho aberto.</p>
 </div><div class="ap-midia" style="--n:1;--soma:1.6000;--leg:calc(0px + 0px + 64px + 0px);--moldura:52px">
 <figure class="ap-fig ap-disp ap-e" style="--i:4" data-e="1"><div class="ap-nav"><img src="img/capa_pc.webp" alt="Primeira tela do site braavo.com.br no computador: “Sua marca é de alto padrão. Sua loja também.”, com o botão “Fale com um especialista” e o painel da loja." width="960" height="600" draggable="false" style="--ar:960/600"></div><div class="ap-cel ap-cel-sobre"><img src="img/capa_cel.webp" alt="A mesma primeira tela do site da Braavo no celular, com o aviso de cookies." width="540" height="1169" draggable="false"></div></figure>
@@ -526,8 +526,8 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="4" data-tela="4" data-fundo="claro" data-etapas="2" aria-label="Tela 4 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Como está hoje</p>
-<p class="ap-pergunta ap-e" style="--i:1">Por onde o lojista chega à Braavo?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Quatro canais no ar. O Google, onde o lojista escolhe, é o mais fraco.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Por onde o lojista</span> <span class="m">chega à Braavo?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Quatro canais no ar.</span> <span class="m">O Google,</span> <span class="m">onde o lojista escolhe,</span> <span class="m">é o mais fraco.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item est-medio ap-e" style="--i:3" data-e="1"><span class="ap-rot">Site</span><h3>Novo e rápido, com uma porta só</h3><p>Nota 91 no celular e 17 lojas reais na vitrine. O contato é só pelo Typebot: sem WhatsApp, telefone ou rede.</p><span></span></li>
 <li class="ap-item tem-alerta est-ruim ap-e" style="--i:4" data-e="1"><span class="ap-rot">Google <span class="ap-alerta"><svg aria-hidden="true"><use href="#i-alerta"/></svg>Para resolver já</span></span><h3>Anúncio antigo e nota 3,9</h3><p>O anúncio só aparece para quem já busca “braavo” e ainda diz “Plataforme para E-commerce”.</p><span></span></li>
@@ -539,8 +539,8 @@ p{text-wrap:pretty}
 <section class="tela t-barras lado" id="5" data-tela="5" data-fundo="creme" data-etapas="2" aria-label="Tela 5 de 13" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Perfil no Google</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem cuida do nome da Braavo no Google?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">A Magazord, do mesmo grupo, tem 919 avaliações. A Braavo tem 11.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem cuida</span> <span class="m">do nome da Braavo</span> <span class="m">no Google?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">A Magazord,</span> <span class="m">do mesmo grupo,</span> <span class="m">tem 919 avaliações.</span> <span class="m">A Braavo tem 11.</span></h2>
 <p class="ap-texto ap-e" style="--i:3" data-e="2">Das 11, só 4 têm resposta. <span style="color:var(--alerta)">A única dos últimos 4 anos é de 1 estrela e fala do suporte depois da venda.</span></p>
 <p class="ap-nota ap-e" style="--i:4" data-e="2">Contagem do Google Maps em 01/12/2026.</p>
 </div><ul class="ap-barras">
@@ -554,8 +554,8 @@ p{text-wrap:pretty}
 <section class="tela t-buscas" id="6" data-tela="6" data-fundo="claro" data-etapas="2" aria-label="Tela 6 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Onde o lojista te acha</p>
-<p class="ap-pergunta ap-e" style="--i:1">Quem o lojista encontra quando procura plataforma?</p>
-<h2 class="ap-e" style="--i:2" data-e="2">Ganha onde quase ninguém busca. Some onde o lojista escolhe.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Quem o lojista encontra</span> <span class="m">quando procura</span> <span class="m">plataforma?</span></p>
+<h2 class="ap-e" style="--i:2" data-e="2"><span class="m">Ganha onde</span> <span class="m">quase ninguém busca.</span> <span class="m">Some onde</span> <span class="m">o lojista escolhe.</span></h2>
 <p class="ap-texto ap-e" style="--i:3" data-e="2">Quem busca “provador virtual” é quem compra, querendo provar óculos ou roupa. O lojista procura plataforma, e ali a Braavo não aparece.</p>
 <ul class="ap-buscas">
 <li class="est-medio ap-e" style="--i:4" data-e="1"><span class="ap-busca-termo"><b>plataforma de e-commerce para moda</b><small>2ª no Google, mas quase ninguém busca assim</small></span><span class="ap-selo">2ª</span></li>
@@ -569,8 +569,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia lado" id="7" data-tela="7" data-fundo="creme" data-etapas="1" aria-label="Tela 7 de 13" tabindex="-1">
 <div class="ap-miolo">
 <div class="ap-lado-texto"><p class="ap-chapeu ap-e" style="--i:0">Google Ads</p>
-<p class="ap-pergunta ap-e" style="--i:1">E se a Braavo aparecesse primeiro?</p>
-<h2 class="ap-e" style="--i:2">O anúncio que o lojista vai ver quando procurar plataforma.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">E se a Braavo</span> <span class="m">aparecesse primeiro?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">O anúncio</span> <span class="m">que o lojista vai ver</span> <span class="m">quando procurar</span> <span class="m">plataforma.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Um para “plataforma de e-commerce” e outro para “melhor plataforma de e-commerce”: o que já vem na Braavo, no lugar do que o lojista teria de contratar à parte.</p>
 </div><div class="ap-midia" style="--n:1;--soma:0.5341;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 24px + 0px + 0px);--moldura:14px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-cel"><div class="ap-quadro"><img src="img/anuncio_google_v2.webp" alt="Dois anúncios de exemplo da Braavo! no celular. Para “plataforma de e-commerce”: “Plataforma de E-commerce Moda | Provador Virtual Já Incluso”, com os links “Veja 17 marcas vendendo”, “Recursos de moda” e “Fale com um especialista”. Para “melhor plataforma de e-commerce”: “Plataforma Feita para Moda | Provador e Looks Já Inclusos”." width="540" height="1011" draggable="false" style="--ar:540/1011"></div></div><figcaption><b>Exemplo</b>Anúncios de exemplo, nenhum no ar</figcaption></figure>
@@ -580,8 +580,8 @@ p{text-wrap:pretty}
 <section class="tela tela-midia" id="8" data-tela="8" data-fundo="creme" data-etapas="1" aria-label="Tela 8 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Instagram e anúncios da Meta</p>
-<p class="ap-pergunta ap-e" style="--i:1">Por que o lojista pararia de rolar o feed?</p>
-<h2 class="ap-e" style="--i:2">Cada peça mostra a dor do lojista e o recurso que já vem na Braavo.</h2>
+<p class="ap-pergunta ap-e" style="--i:1"><span class="m">Por que o lojista</span> <span class="m">pararia de rolar</span> <span class="m">o feed?</span></p>
+<h2 class="ap-e" style="--i:2"><span class="m">Cada peça mostra</span> <span class="m">a dor do lojista</span> <span class="m">e o recurso</span> <span class="m">que já vem na Braavo.</span></h2>
 <p class="ap-texto ap-e" style="--i:3">Na identidade do site da Braavo, e cada uma pode virar anúncio.</p>
 <div class="ap-midia" style="--n:3;--soma:2.1625;--leg:calc(var(--tr)*1.25 + var(--tn)*1.35*2 + 18px + 0px + 0px + 34px);--moldura:0px">
 <figure class="ap-fig ap-e" style="--i:4" data-e="1"><div class="ap-quadro"><img src="img/post_tamanho_v2.webp" alt="Post de exemplo: “Sua cliente errou o tamanho? A venda volta pelo Correio.”, com o celular mostrando o provador e o balão “Seu tamanho é M”, e o texto “O provador da Braavo! recomenda o tamanho pelas medidas da cliente. Já vem na plataforma, sem aplicativo à parte.”" width="540" height="675" draggable="false" loading="lazy" style="--ar:540/675"></div><figcaption><b>Post</b>Sua cliente errou o tamanho? A venda volta pelo Correio.</figcaption></figure>
@@ -593,20 +593,20 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="9" data-tela="9" data-fundo="claro" data-etapas="2" aria-label="Tela 9 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Feito para esta conversa</p>
-<h2 class="ap-e" style="--i:1">Isto a Braavo já recebeu.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Isto a Braavo</span> <span class="m">já recebeu.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Google Ads</span><h3>2 anúncios de exemplo</h3><p>Para “plataforma de e-commerce” e “melhor plataforma de e-commerce”.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Redes</span><h3>1 post, 1 carrossel e 1 Reel animado</h3><p>Na identidade do site da Braavo.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:4" data-e="1"><span class="ap-rot">Busca</span><h3>9 termos com volume e custo</h3><p>Medidos no Planejador de Palavras-chave do Google.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:5" data-e="1"><span class="ap-rot">Diagnóstico</span><h3>14 buscas, 12 posts e 4 anúncios</h3><p>O diagnóstico inicial desta conversa.</p><span></span></li>
 </ul>
-<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt">Mas isso é só a ponta do iceberg.</span></p>
+<p class="ap-fecho ap-e" style="--i:6" data-e="2"><span class="ap-fecho-linha" aria-hidden="true"></span><span class="ap-fecho-txt"><span class="m">Mas isso é só</span> <span class="m">a ponta do iceberg.</span></span></p>
 </div>
 </section>
 <section class="tela t-lista" id="10" data-tela="10" data-fundo="escuro" data-etapas="1" aria-label="Tela 10 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">O que fazemos</p>
-<h2 class="ap-e" style="--i:1">Primeiro, o plano. Depois, a execução.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Primeiro, o plano.</span> <span class="m">Depois, a execução.</span></h2>
 <ul class="ap-itens numerados quatro" style="--colunas:4">
 <li class="ap-item destaque ap-e" style="--i:2" data-e="1"><span class="ap-rot"><span class="ap-num">01</span></span><h3>Relatório estratégico</h3><p>A estratégia para trazer lojista novo: concorrência, buscas com volume e custo, metas para 3, 6 e 12 meses e o plano dos primeiros 90 dias.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot"><span class="ap-num">02</span></span><h3>Instagram e Facebook</h3><p>O volume vem daqui: campanhas para donos de marca de moda, com criativos feitos pela Ativaleads, as lojas da vitrine e o raio-x da página de produto.</p><span></span></li>
@@ -618,7 +618,7 @@ p{text-wrap:pretty}
 <section class="tela t-lista" id="11" data-tela="11" data-fundo="creme" data-etapas="1" aria-label="Tela 11 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Antes de decidir</p>
-<h2 class="ap-e" style="--i:1">A equipe da Braavo segue no comando. A gente entra onde falta.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">A equipe da Braavo</span> <span class="m">segue no comando.</span> <span class="m">A gente entra</span> <span class="m">onde falta.</span></h2>
 <ul class="ap-itens quatro" style="--colunas:4">
 <li class="ap-item ap-e" style="--i:2" data-e="1"><span class="ap-rot">Time</span><h3>“Já temos marketing.”</h3><p>O Instagram mostra isso: perto de 5 posts por semana. A gente soma as campanhas que trazem lojista novo, na Meta e no Google.</p><span></span></li>
 <li class="ap-item ap-e" style="--i:3" data-e="1"><span class="ap-rot">Custo</span><h3>“Google para B2B é caro.”</h3><p>É, e por isso o Google fica com pouca verba, só para quem já procura plataforma. Em “plataforma de e-commerce”, o lance para o topo vai de R$ 4,15 a R$ 29,58.</p><span></span></li>
@@ -630,7 +630,7 @@ p{text-wrap:pretty}
 <section class="tela t-passos" id="12" data-tela="12" data-fundo="claro" data-etapas="4" aria-label="Tela 12 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Próximos passos</p>
-<h2 class="ap-e" style="--i:1">Do relatório à primeira campanha.</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Do relatório</span> <span class="m">à primeira campanha.</span></h2>
 <ol class="ap-passos" style="--n:4">
 <li class="ap-e" style="--i:2" data-e="1"><span class="ap-ps-n" aria-hidden="true">1</span><span class="ap-ps-t">Conversa para escolher por onde começar.</span></li>
 <li class="ap-e" style="--i:3" data-e="2"><span class="ap-ps-n" aria-hidden="true">2</span><span class="ap-ps-t">Relatório estratégico apresentado em reunião.</span></li>
@@ -642,7 +642,7 @@ p{text-wrap:pretty}
 <section class="tela tela-fim" id="13" data-tela="13" data-fundo="escuro" aria-label="Tela 13 de 13" tabindex="-1">
 <div class="ap-miolo">
 <p class="ap-chapeu ap-e" style="--i:0">Braavo!</p>
-<h2 class="ap-e" style="--i:1">Quer a Braavo na lista de quem está escolhendo plataforma?</h2>
+<h2 class="ap-e" style="--i:1"><span class="m">Quer a Braavo</span> <span class="m">na lista de quem</span> <span class="m">está escolhendo</span> <span class="m">plataforma?</span></h2>
 <p class="ap-texto ap-e" style="--i:2">Hoje, quem pergunta ao Google ouve Nuvemshop, Shopify e VTEX. A Braavo já tem o site, o provador e 17 marcas para mostrar. Da sua parte, é só decidir por onde começar.</p>
 </div>
 <footer class="rodape-padrao"><div class="rodape-padrao-fim"><a href="https://ativaleads.com.br/ativaleads/" aria-label="Ativaleads"><img src="img/ativaleads-2026-branco-300.webp" alt="Ativaleads" width="300" height="49" loading="lazy"></a><div class="rodape-padrao-textos"><p class="rodape-padrao-prop">Proposta para Braavo! · dezembro de 2026</p><p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p></div></div></footer>
