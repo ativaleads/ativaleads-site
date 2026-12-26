@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Paletas, letras, capas e títulos para escolher a cara do site do Pastificio San Marco.">
+<title>Pastificio San Marco · a cara do site</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(fonts/bodoni-moda.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/work-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--tx:#14212b;--apoio:#55646d;--linha:#dfe3e6;--casa:#007A3F;
+  --verde:#085E3A;--vermelho:#B41E1C;--ouro:#E8C868;--ouro-esc:#B88828;--creme:#FBF7EE;--tinta:#1F2A1E}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;color:var(--tx);background:#f4f5f6;font-size:16px;line-height:1.5}
+.pag{max-width:1240px;margin:0 auto;padding:32px 24px 64px}
+.topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:2px solid var(--casa);padding-bottom:12px;margin-bottom:28px}
+.topo h1{margin:0;font-size:26px}
+.topo p{margin:0;color:var(--apoio);font-size:15px}
+h2{font-size:21px;margin:40px 0 6px;text-wrap:balance}
+h2 span{color:var(--casa)}
+.nota{color:var(--apoio);font-size:15px;margin:0 0 16px}
+.m{white-space:nowrap}
+.grade3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grade2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media (max-width:900px){.grade3,.grade2{grid-template-columns:1fr}}
+.cartao{background:#fff;border:1px solid var(--linha);border-radius:12px;overflow:hidden}
+/* origem: o logo */
+.origem{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:center;background:#fff;border:1px solid var(--linha);border-radius:12px;padding:20px 24px}
+@media (max-width:700px){.origem{grid-template-columns:1fr}}
+.origem img{width:100%;height:auto;display:block;max-width:240px}
+.origem p{margin:0 0 10px}
+.tintas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.tinta{display:flex;align-items:center;gap:8px;font-size:14px;border:1px solid var(--linha);border-radius:999px;padding:4px 12px 4px 4px}
+.tinta i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
+.tinta code{color:var(--apoio);font-size:13px}
+/* paletas */
+.cartao__cab{padding:14px 16px 8px}
+.cartao__cab b{font-size:18px}
+.cartao__cab small{display:block;color:var(--apoio);font-size:14px}
+.amostras{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--linha)}
+.am{height:56px}
+.usos{list-style:none;margin:0;padding:10px 16px 14px;font-size:14px}
+.usos li{display:flex;gap:8px;align-items:center;padding:3px 0}
+.usos i{width:14px;height:14px;border-radius:3px;flex:none;border:1px solid rgba(0,0,0,.12)}
+.usos code{font-size:13px;color:var(--apoio);margin-left:auto;white-space:nowrap}
+.mini{padding:20px 18px 22px;border-top:1px solid var(--linha)}
+.mini .et{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.mini .ti{font-family:"Fraunces",serif;font-weight:650;font-size:27px;line-height:1.1;margin:8px 0 14px}
+.mini .filete{height:2px;width:56px;margin:0 0 12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 18px;font-weight:600;font-size:15px;text-decoration:none}
+.btn svg{width:18px;height:18px;flex:none}
+.pA{background:var(--creme);color:var(--tinta)} .pA .et{color:var(--verde)} .pA .filete{background:var(--ouro-esc)} .pA .btn{background:var(--vermelho);color:#fff}
+.pB{background:var(--verde);color:#fff} .pB .et{color:var(--ouro)} .pB .filete{background:var(--ouro)} .pB .btn{background:var(--ouro);color:var(--tinta)}
+.pC{background:#fff;color:var(--tinta)} .pC .et{color:var(--verde)} .pC .ti{color:var(--vermelho)} .pC .filete{background:var(--ouro-esc)} .pC .btn{background:var(--verde);color:#fff}
+/* fontes */
+.fonte{padding:22px 20px}
+.fonte .marca{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--apoio);margin-bottom:6px}
+.fonte .tt{font-size:44px;line-height:1.05;margin:4px 0 12px;color:var(--verde)}
+.fonte .tx{font-size:17px;margin:0}
+.f1 .tt{font-family:"Fraunces",serif;font-weight:650} .f1 .tx{font-family:"Figtree",sans-serif}
+.f2 .tt{font-family:"Bodoni Moda",serif;font-weight:700} .f2 .tx{font-family:"Work Sans",sans-serif}
+/* capas */
+.capas{display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:start;margin-bottom:22px}
+@media (max-width:900px){.capas{grid-template-columns:1fr}}
+.tela{border:1px solid var(--linha);border-radius:10px;overflow:hidden;background:#fff}
+.tela__barra{height:22px;background:#e9ecee;display:flex;align-items:center;gap:5px;padding:0 10px}
+.tela__barra i{width:8px;height:8px;border-radius:50%;background:#c4cacf}
+.legenda{font-size:14px;color:var(--apoio);margin:6px 2px 0}
+.cab{display:flex;justify-content:space-between;align-items:center;padding:10px 32px;background:var(--creme);border-bottom:2px solid var(--ouro-esc);font-size:14px;color:var(--tinta)}
+.cab img{height:52px;width:auto;display:block}
+.cab nav{display:flex;gap:18px}
+.cab .menu{display:none}
+/* capa 1: brasão no centro (paleta A + Fraunces) */
+.c1{background:var(--creme);color:var(--tinta);font-family:"Figtree",sans-serif;text-align:center}
+.c1 .miolo{padding:26px 32px 30px;display:flex;flex-direction:column;align-items:center}
+.c1 .brasao{width:170px;height:auto;display:block;margin-bottom:12px}
+.c1 .et{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--verde)}
+.c1 h3{font-family:"Fraunces",serif;font-weight:650;font-size:50px;line-height:1.04;margin:8px 0 12px}
+.c1 p{margin:0 0 18px;font-size:17px;max-width:470px}
+.c1 .btn{background:var(--vermelho);color:#fff}
+.c1 .faixa{height:120px;background:url(img/tortellini.webp) center 40%/cover;border-top:4px solid var(--verde)}
+/* capa 2: dividida em verde (paleta B + Bodoni) */
+.c2{font-family:"Work Sans",sans-serif}
+.c2 .corpo{display:grid;grid-template-columns:1.05fr 1fr;height:420px}
+.c2 .esq{background:var(--verde);color:#fff;padding:0 40px;display:flex;flex-direction:column;justify-content:center}
+.c2 .et{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ouro)}
+.c2 .filete{height:2px;width:64px;background:var(--ouro);margin:12px 0 0}
+.c2 h3{font-family:"Bodoni Moda",serif;font-weight:700;font-size:52px;line-height:1.03;margin:12px 0 14px}
+.c2 p{margin:0 0 22px;font-size:17px;max-width:400px}
+.c2 .btn{background:var(--ouro);color:var(--tinta);align-self:flex-start}
+.c2 .dir{background:url(img/tortellini.webp) center/cover}
+/* celular */
+.cel{width:300px;border:1px solid var(--linha);border-radius:22px;overflow:hidden;background:#fff}
+.cel .cab{padding:8px 16px}
+.cel .cab img{height:44px}
+.cel .cab nav{display:none}
+.cel .cab .menu{display:block;width:22px;height:2px;background:var(--tinta);box-shadow:0 -7px 0 var(--tinta),0 7px 0 var(--tinta)}
+.cel .c1 .miolo{padding:20px 18px 22px}
+.cel .c1 .brasao{width:128px}
+.cel .c1 h3{font-size:34px}
+.cel .c1 p{font-size:16px}
+.cel .c1 .faixa{height:110px}
+.cel .c2 .corpo{grid-template-columns:1fr;grid-template-rows:auto 170px;height:auto}
+.cel .c2 .esq{padding:26px 18px 28px}
+.cel .c2 h3{font-size:36px}
+.cel .c2 p{font-size:16px;margin-bottom:18px}
+/* títulos */
+.titulos{counter-reset:t;display:grid;gap:12px}
+.titulo{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:16px 20px;display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:start}
+.titulo::before{counter-increment:t;content:counter(t);font-weight:700;color:#fff;background:var(--casa);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px}
+.titulo b{font-family:"Fraunces",serif;font-size:26px;font-weight:650;line-height:1.15;display:block;color:var(--verde)}
+.titulo .selo{justify-self:start}
+@media (max-width:520px){.titulo{grid-template-columns:34px minmax(0,1fr)}.titulo .selo{grid-column:2}.titulo>i{display:none}}
+.titulo div>span{color:var(--apoio);font-size:15px;display:block}
+.selo{font-size:13px;font-weight:600;color:var(--casa);border:1.5px solid var(--casa);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.cel{max-width:100%}
+@media (max-width:900px){
+  .capas{display:flex;flex-direction:column-reverse;align-items:center}
+  .capas .tela{display:none}
+  .capas>div{width:100%;display:flex;flex-direction:column;align-items:center}
+  .capas .legenda{max-width:300px}
+}
+@media (max-width:700px){.fonte .tt{font-size:34px}}
+.rodape{margin:48px 0 0;border-top:1px solid var(--linha);padding-top:14px;color:var(--apoio);font-size:14px}
+.aviso{background:#007A3F;color:#fff;font-size:14px;text-align:center;padding:8px 16px;border-bottom:1px solid #fff}
+.barra{background:#007A3F}
+.barra__in{max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center}
+.barra img{display:block;width:150px;height:auto}
+.intro{font-size:17px;margin:0 0 8px;max-width:820px}
+.selo-c{display:inline-block;font-size:12px;font-weight:600;color:var(--casa);border:1.5px solid var(--casa);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px;letter-spacing:0;text-transform:none}
+.rodape-padrao{background:#007A3F;color:#fff;padding:34px 0 40px}
+.rodape-padrao-fim{max-width:1240px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.rodape-padrao img{width:180px;height:auto;display:block}
+.rodape-padrao-legal{margin:0;font-size:14px;line-height:1.5;color:#fff}
+@media (max-width:639px){
+  .rodape-padrao-fim{flex-direction:column;text-align:center}
+  .rodape-padrao-legal>span:not(.sep){display:block;text-wrap:balance}
+  .rodape-padrao-legal .sep{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.300 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></symbol></svg>
+<div class="aviso">Página só para escolha · nada foi publicado</div>
+<nav class="barra"><div class="barra__in"><a href="/ativaleads/" aria-label="Ativaleads"><img src="/assets/logo/ativaleads-2026-branco-checkclaro-250.webp" alt="Ativaleads" width="250" height="41"></a></div></nav>
+<main class="pag">
+  <header class="topo">
+    <h1><span class="m">Pastificio San Marco</span> <span class="m">· a cara do site</span></h1>
+    <p>Dezembro de 2026</p>
+  </header>
+  <p class="intro">Antes de montar o site, escolha um item de cada bloco: uma paleta (A, B ou C), um par de letras (1 ou 2), uma capa (1 ou 2) e um título. A nossa recomendação está marcada em cada um.</p>
+
+  <h2><span>0.</span> De onde saem as cores</h2>
+  <div class="origem">
+    <img src="img/logo.webp" width="440" height="427" alt="Brasão do Pastificio San Marco: coroa, louros, escudo com a bandeira italiana, monograma SM e a fita com o nome">
+    <div>
+      <p>O logo do Instagram do Pastificio. As cores foram tiradas dele, e as três paletas abaixo usam só essas cores, em doses diferentes.</p>
+      <div class="tintas">
+        <span class="tinta"><i style="background:#085E3A"></i>Verde <code>#085E3A</code></span>
+        <span class="tinta"><i style="background:#B41E1C"></i>Vermelho <code>#B41E1C</code></span>
+        <span class="tinta"><i style="background:#E8C868"></i>Ouro claro <code>#E8C868</code></span>
+        <span class="tinta"><i style="background:#B88828"></i>Ouro escuro <code>#B88828</code></span>
+        <span class="tinta"><i style="background:#FBF7EE"></i>Creme <code>#FBF7EE</code></span>
+      </div>
+    </div>
+  </div>
+
+  <h2><span>1.</span> Três paletas do mesmo brasão</h2>
+  <p class="nota">O que muda é qual cor manda. Nas três, textos e botões ficam fáceis de ler, no computador e no celular.</p>
+  <div class="grade3">
+    <article class="cartao">
+      <div class="cartao__cab"><b>A · Creme e vermelho</b><span class="selo-c">Recomendada</span><small>Fundo claro de cantina, vermelho chama para o pedido.</small></div>
+      <div class="amostras"><div class="am" style="background:#FBF7EE"></div><div class="am" style="background:#1F2A1E"></div><div class="am" style="background:#B41E1C"></div><div class="am" style="background:#085E3A"></div></div>
+      <ul class="usos">
+        <li><i style="background:#FBF7EE"></i>Fundo das seções<code>#FBF7EE</code></li>
+        <li><i style="background:#1F2A1E"></i>Texto<code>#1F2A1E</code></li>
+        <li><i style="background:#B41E1C"></i>Botões<code>#B41E1C</code></li>
+        <li><i style="background:#085E3A"></i>Etiquetas, topo e rodapé<code>#085E3A</code></li>
+      </ul>
+      <div class="mini pA"><div class="et">Massas frescas</div><div class="ti"><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+    </article>
+    <article class="cartao">
+      <div class="cartao__cab"><b>B · Verde e ouro</b><small>O verde do escudo manda; o ouro da coroa nos botões.</small></div>
+      <div class="amostras"><div class="am" style="background:#085E3A"></div><div class="am" style="background:#E8C868"></div><div class="am" style="background:#FBF7EE"></div><div class="am" style="background:#B41E1C"></div></div>
+      <ul class="usos">
+        <li><i style="background:#085E3A"></i>Capa, faixas e rodapé<code>#085E3A</code></li>
+        <li><i style="background:#E8C868"></i>Botões e etiquetas<code>#E8C868</code></li>
+        <li><i style="background:#FBF7EE"></i>Fundo das seções claras<code>#FBF7EE</code></li>
+        <li><i style="background:#B41E1C"></i>Só destaque pontual<code>#B41E1C</code></li>
+      </ul>
+      <div class="mini pB"><div class="et">Massas frescas</div><div class="ti"><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+    </article>
+    <article class="cartao">
+      <div class="cartao__cab"><b>C · Branco do escudo</b><small>Fundo branco, títulos em vermelho, botões verdes.</small></div>
+      <div class="amostras"><div class="am" style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #dfe3e6"></div><div class="am" style="background:#B41E1C"></div><div class="am" style="background:#085E3A"></div><div class="am" style="background:#B88828"></div></div>
+      <ul class="usos">
+        <li><i style="background:#FFFFFF"></i>Fundo das seções<code>#FFFFFF</code></li>
+        <li><i style="background:#B41E1C"></i>Títulos<code>#B41E1C</code></li>
+        <li><i style="background:#085E3A"></i>Botões e etiquetas<code>#085E3A</code></li>
+        <li><i style="background:#B88828"></i>Ouro só em filete, nunca texto<code>#B88828</code></li>
+      </ul>
+      <div class="mini pC"><div class="et">Massas frescas</div><div class="ti"><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+    </article>
+  </div>
+
+  <h2><span>2.</span> Dois pares de fontes</h2>
+  <p class="nota">As duas conversam com a letra clássica da fita do brasão.</p>
+  <div class="grade2">
+    <article class="cartao fonte f1">
+      <div class="marca"><span class="m">1 · Fraunces</span> <span class="m">+ Figtree</span> <span class="selo-c">Recomendado</span></div>
+      <div class="tt"><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></div>
+      <p class="tx">Serifa redonda e quente, de cantina de bairro. O texto corrido fica leve e fácil de ler no celular.</p>
+    </article>
+    <article class="cartao fonte f2">
+      <div class="marca"><span class="m">2 · Bodoni Moda</span> <span class="m">+ Work Sans</span></div>
+      <div class="tt"><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></div>
+      <p class="tx">A Bodoni nasceu em Parma: é a letra dos rótulos italianos clássicos. Mais solene, pede títulos curtos.</p>
+    </article>
+  </div>
+
+  <h2><span>3.</span> Duas capas</h2>
+  <p class="nota">A foto é provisória (o tortellini do Instagram); no site entram as fotos definitivas. Na capa: etiqueta, título, uma frase e um botão.</p>
+  <!-- data-conferir-ignora="cartoes": as duas colunas são a mesma capa em computador e em celular, não cartões de uma fileira -->
+  <div class="capas" data-conferir-ignora="cartoes">
+    <div>
+      <div class="tela"><div class="tela__barra"><i></i><i></i><i></i></div>
+        <div class="c1">
+          <div class="cab"><img src="img/logo.webp" width="440" height="427" alt="Pastificio San Marco"><nav><span>Massas</span><span>Como pedir</span><span>Contato</span></nav></div>
+          <div class="miolo"><img class="brasao" src="img/logo.webp" width="440" height="427" alt=""><div class="et">Massas frescas · encomenda</div><h3><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa. Você pede pelo WhatsApp e recebe em casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+          <div class="faixa" role="img" aria-label="Tortellini frescos"></div>
+        </div>
+      </div>
+      <p class="legenda"><b>Capa 1 · brasão no centro</b> <span class="selo-c">Recomendada</span>, paleta A e Fraunces. O logo é o protagonista e a massa entra numa faixa embaixo. No site, o brasão grande fica só na capa e o topo leva o pequeno.</p>
+    </div>
+    <div>
+      <div class="cel"><div class="c1">
+        <div class="cab"><img src="img/logo.webp" width="440" height="427" alt=""><span class="menu"></span></div>
+        <div class="miolo"><img class="brasao" src="img/logo.webp" width="440" height="427" alt=""><div class="et">Massas frescas · encomenda</div><h3><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+        <div class="faixa"></div>
+      </div></div>
+      <p class="legenda">Capa 1 no celular (375).</p>
+    </div>
+  </div>
+  <!-- data-conferir-ignora="cartoes": as duas colunas são a mesma capa em computador e em celular, não cartões de uma fileira -->
+  <div class="capas" data-conferir-ignora="cartoes">
+    <div>
+      <div class="tela"><div class="tela__barra"><i></i><i></i><i></i></div>
+        <div class="c2">
+          <div class="cab"><img src="img/logo.webp" width="440" height="427" alt="Pastificio San Marco"><nav><span>Massas</span><span>Como pedir</span><span>Contato</span></nav></div>
+          <div class="corpo"><div class="esq"><div class="et">Massas frescas · encomenda</div><div class="filete"></div><h3><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa. Você pede pelo WhatsApp e recebe em casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+          <div class="dir" role="img" aria-label="Tortellini frescos"></div></div>
+        </div>
+      </div>
+      <p class="legenda"><b>Capa 2 · dividida em verde</b>, paleta B e Bodoni. Topo creme com o brasão (no verde, os louros somem), capa no verde do escudo e a massa ao lado.</p>
+    </div>
+    <div>
+      <div class="cel"><div class="c2">
+        <div class="cab"><img src="img/logo.webp" width="440" height="427" alt=""><span class="menu"></span></div>
+        <div class="corpo"><div class="esq"><div class="et">Massas frescas · encomenda</div><div class="filete"></div><h3><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+        <div class="dir"></div></div>
+      </div></div>
+      <p class="legenda">Capa 2 no celular (375).</p>
+    </div>
+  </div>
+
+  <h2><span>4.</span> Três títulos para a capa</h2>
+  <p class="nota">Do mais seguro ao mais atrevido. A frase de apoio é a mesma nos três.</p>
+  <div class="titulos">
+    <div class="titulo"><div><b><span class="m">Massa fresca</span> <span class="m">para o almoço</span> <span class="m">de domingo.</span></b><span>Seguro: diz o produto e a ocasião.</span></div><i></i></div>
+    <div class="titulo"><div><b><span class="m">Massa fresca</span> <span class="m">na sua mesa,</span> <span class="m">sem sair de casa.</span></b><span>Médio: puxa a entrega.</span></div><i></i></div>
+    <div class="titulo"><div><b><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></b><span>Atrevido: fala com quem já cozinha e cutuca a massa seca.</span></div><span class="selo">Recomendado</span></div>
+  </div>
+
+  <p class="rodape">Os textos são de rascunho. Se quiser contar a história da casa (a bio fala em "desde 1975"), ela pode virar o título da capa.</p>
+</main>
+<footer class="rodape-padrao">
+  <div class="rodape-padrao-fim">
+    <a href="/ativaleads/" aria-label="Ativaleads"><img src="/assets/logo/ativaleads-2026-branco-300.webp?v=2" alt="Ativaleads" width="300" height="49" loading="lazy"></a>
+    <p class="rodape-padrao-legal"><span>Ativaleads Consultoria em Marketing Digital LTDA</span><span class="sep"> · </span><span>CNPJ 52.788.441/0001-01</span><span class="sep"> · </span><span>São Paulo/SP</span></p>
+  </div>
+</footer>
+</body>
+</html>
