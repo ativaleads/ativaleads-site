@@ -8,9 +8,9 @@
 <title>Pastificio San Marco · a cara do site</title>
 <link rel="icon" href="/favicon.ico">
 <style>
-@font-face{font-family:"Fraunces";src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(fonts/playfair.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"Figtree";src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
-@font-face{font-family:"Bodoni Moda";src:url(fonts/bodoni-moda.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Cinzel";src:url(fonts/cinzel.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"Work Sans";src:url(fonts/work-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--tx:#14212b;--apoio:#55646d;--linha:#dfe3e6;--casa:#007A3F;
   --verde:#085E3A;--vermelho:#B41E1C;--ouro:#E8C868;--ouro-esc:#B88828;--creme:#FBF7EE;--tinta:#1F2A1E}
@@ -49,7 +49,7 @@ h2 span{color:var(--casa)}
 .usos code{font-size:13px;color:var(--apoio);margin-left:auto;white-space:nowrap}
 .mini{padding:20px 18px 22px;border-top:1px solid var(--linha)}
 .mini .et{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
-.mini .ti{font-family:"Fraunces",serif;font-weight:650;font-size:27px;line-height:1.1;margin:8px 0 14px}
+.mini .ti{font-family:"Playfair Display",serif;font-weight:700;font-size:27px;line-height:1.1;margin:8px 0 14px}
 .mini .filete{height:2px;width:56px;margin:0 0 12px}
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 18px;font-weight:600;font-size:15px;text-decoration:none}
 .btn svg{width:18px;height:18px;flex:none}
@@ -61,8 +61,8 @@ h2 span{color:var(--casa)}
 .fonte .marca{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--apoio);margin-bottom:6px}
 .fonte .tt{font-size:44px;line-height:1.05;margin:4px 0 12px;color:var(--verde)}
 .fonte .tx{font-size:17px;margin:0}
-.f1 .tt{font-family:"Fraunces",serif;font-weight:650} .f1 .tx{font-family:"Figtree",sans-serif}
-.f2 .tt{font-family:"Bodoni Moda",serif;font-weight:700} .f2 .tx{font-family:"Work Sans",sans-serif}
+.f1 .tt{font-family:"Playfair Display",serif;font-weight:700} .f1 .tx{font-family:"Figtree",sans-serif}
+.f2 .tt{font-family:"Cinzel",serif;font-weight:700;font-size:36px;line-height:1.12} .f2 .tx{font-family:"Work Sans",sans-serif}
 /* capas */
 .capas{display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:start;margin-bottom:22px}
 @media (max-width:900px){.capas{grid-template-columns:1fr}}
@@ -74,22 +74,22 @@ h2 span{color:var(--casa)}
 .cab img{height:52px;width:auto;display:block}
 .cab nav{display:flex;gap:18px}
 .cab .menu{display:none}
-/* capa 1: brasão no centro (paleta A + Fraunces) */
+/* capa 1: brasão no centro (paleta A + Playfair Display) */
 .c1{background:var(--creme);color:var(--tinta);font-family:"Figtree",sans-serif;text-align:center}
 .c1 .miolo{padding:26px 32px 30px;display:flex;flex-direction:column;align-items:center}
 .c1 .brasao{width:170px;height:auto;display:block;margin-bottom:12px}
 .c1 .et{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--verde)}
-.c1 h3{font-family:"Fraunces",serif;font-weight:650;font-size:50px;line-height:1.04;margin:8px 0 12px}
+.c1 h3{font-family:"Playfair Display",serif;font-weight:700;font-size:50px;line-height:1.04;margin:8px 0 12px}
 .c1 p{margin:0 0 18px;font-size:17px;max-width:470px}
 .c1 .btn{background:var(--vermelho);color:#fff}
 .c1 .faixa{height:120px;background:url(img/tortellini.webp) center 40%/cover;border-top:4px solid var(--verde)}
-/* capa 2: dividida em verde (paleta B + Bodoni) */
+/* capa 2: dividida em verde (paleta B + Cinzel) */
 .c2{font-family:"Work Sans",sans-serif}
 .c2 .corpo{display:grid;grid-template-columns:1.05fr 1fr;height:420px}
 .c2 .esq{background:var(--verde);color:#fff;padding:0 40px;display:flex;flex-direction:column;justify-content:center}
 .c2 .et{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ouro)}
 .c2 .filete{height:2px;width:64px;background:var(--ouro);margin:12px 0 0}
-.c2 h3{font-family:"Bodoni Moda",serif;font-weight:700;font-size:52px;line-height:1.03;margin:12px 0 14px}
+.c2 h3{font-family:"Cinzel",serif;font-weight:700;font-size:40px;line-height:1.12;margin:12px 0 14px}
 .c2 p{margin:0 0 22px;font-size:17px;max-width:400px}
 .c2 .btn{background:var(--ouro);color:var(--tinta);align-self:flex-start}
 .c2 .dir{background:url(img/tortellini.webp) center/cover}
@@ -106,13 +106,13 @@ h2 span{color:var(--casa)}
 .cel .c1 .faixa{height:110px}
 .cel .c2 .corpo{grid-template-columns:1fr;grid-template-rows:auto 170px;height:auto}
 .cel .c2 .esq{padding:26px 18px 28px}
-.cel .c2 h3{font-size:36px}
+.cel .c2 h3{font-size:27px}
 .cel .c2 p{font-size:16px;margin-bottom:18px}
 /* títulos */
 .titulos{counter-reset:t;display:grid;gap:12px}
 .titulo{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:16px 20px;display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:start}
 .titulo::before{counter-increment:t;content:counter(t);font-weight:700;color:#fff;background:var(--casa);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px}
-.titulo b{font-family:"Fraunces",serif;font-size:26px;font-weight:650;line-height:1.15;display:block;color:var(--verde)}
+.titulo b{font-family:"Playfair Display",serif;font-size:26px;font-weight:700;line-height:1.15;display:block;color:var(--verde)}
 .titulo .selo{justify-self:start}
 @media (max-width:520px){.titulo{grid-template-columns:30px minmax(0,1fr);padding:14px;gap:10px}.titulo b{font-size:22px}.titulo .selo{grid-column:2}.titulo>i{display:none}}
 @media (max-width:360px){.pag{padding-left:16px;padding-right:16px}}
@@ -125,7 +125,7 @@ h2 span{color:var(--casa)}
   .capas>div{width:100%;display:flex;flex-direction:column;align-items:center}
   .capas .legenda{max-width:300px}
 }
-@media (max-width:700px){.fonte .tt{font-size:34px}}
+@media (max-width:700px){.fonte .tt{font-size:34px}.fonte.f2 .tt{font-size:26px}}
 .rodape{margin:48px 0 0;border-top:1px solid var(--linha);padding-top:14px;color:var(--apoio);font-size:14px}
 .aviso{background:#007A3F;color:#fff;font-size:14px;text-align:center;padding:8px 16px;border-bottom:1px solid #fff}
 .barra{background:#007A3F}
@@ -212,14 +212,14 @@ h2 span{color:var(--casa)}
   <p class="nota">As duas conversam com a letra clássica da fita do brasão.</p>
   <div class="grade2">
     <article class="cartao fonte f1">
-      <div class="marca"><span class="m">1 · Fraunces</span> <span class="m">+ Figtree</span> <span class="selo-c">Recomendado</span></div>
+      <div class="marca"><span class="m">1 · Playfair Display</span> <span class="m">+ Figtree</span> <span class="selo-c">Recomendado</span></div>
       <div class="tt"><span class="m">Massa fresca</span> <span class="m">em casa.</span> <span class="m">É só pedir.</span></div>
-      <p class="tx">Serifa redonda e quente, de cantina de bairro. O texto corrido fica leve e fácil de ler no celular.</p>
+      <p class="tx">Serifa clássica de cardápio italiano, com contraste e curvas quentes. O texto corrido fica leve no celular.</p>
     </article>
     <article class="cartao fonte f2">
-      <div class="marca"><span class="m">2 · Bodoni Moda</span> <span class="m">+ Work Sans</span></div>
+      <div class="marca"><span class="m">2 · Cinzel</span> <span class="m">+ Work Sans</span></div>
       <div class="tt"><span class="m">Massa fresca</span> <span class="m">em casa.</span> <span class="m">É só pedir.</span></div>
-      <p class="tx">A Bodoni nasceu em Parma: é a letra dos rótulos italianos clássicos. Mais solene, pede títulos curtos.</p>
+      <p class="tx">Maiúsculas de inscrição romana, as mesmas da fita do brasão. Solene, pede títulos curtos.</p>
     </article>
   </div>
 
@@ -235,7 +235,7 @@ h2 span{color:var(--casa)}
           <div class="faixa" role="img" aria-label="Tortellini frescos"></div>
         </div>
       </div>
-      <p class="legenda"><b>Capa 1 · brasão no centro</b> <span class="selo-c">Recomendada</span>, paleta A e Fraunces. O logo é o protagonista e a massa entra numa faixa embaixo. No site, o brasão grande fica só na capa e o topo leva o pequeno.</p>
+      <p class="legenda"><b>Capa 1 · brasão no centro</b> <span class="selo-c">Recomendada</span>, paleta A e Playfair Display. O logo é o protagonista e a massa entra numa faixa embaixo. No site, o brasão grande fica só na capa e o topo leva o pequeno.</p>
     </div>
     <div>
       <div class="cel"><div class="c1">
@@ -256,7 +256,7 @@ h2 span{color:var(--casa)}
           <div class="dir" role="img" aria-label="Tortellini frescos"></div></div>
         </div>
       </div>
-      <p class="legenda"><b>Capa 2 · dividida em verde</b>, paleta B e Bodoni. Topo creme com o brasão (no verde, os louros somem), capa no verde do escudo e a massa ao lado.</p>
+      <p class="legenda"><b>Capa 2 · dividida em verde</b>, paleta B e Cinzel. Topo creme com o brasão (no verde, os louros somem), capa no verde do escudo e a massa ao lado.</p>
     </div>
     <div>
       <div class="cel"><div class="c2">
