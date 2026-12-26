@@ -145,10 +145,11 @@ h2{font-size:var(--t-sec);color:var(--vermelho);margin-bottom:18px;max-width:780
 /* rodapé: verde do escudo, brasão num medalhão branco (no verde os louros somem) */
 .rodape{background:var(--verde);color:#fff;padding:19px 0 30px;font-size:var(--t-apoio);border-top:4px solid var(--ouro-esc);overflow-x:clip}
 .rodape .faixa{display:flex;flex-direction:column;gap:22px}
-.rodape-cima{display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px}
+/* rodapé centralizado (Operador, 26/12/2026, com a captura do rodapé: "não gostei acho que podemos centralizar isso") */
+.rodape-cima{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
 .medalhao{width:104px;height:104px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
 .medalhao img{width:84px;height:auto}
-.rodape-dados{display:flex;flex-wrap:wrap;gap:14px 40px}
+.rodape-dados{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 56px}
 .rodape p{margin:0;line-height:1.6}
 .rodape .redes{display:flex;justify-content:center;gap:14px}
 .rodape .redes a{width:36px;height:36px;border-radius:50%;border:1px solid #fff;color:#fff;display:grid;place-items:center;transition:background .2s ease,color .2s ease}
