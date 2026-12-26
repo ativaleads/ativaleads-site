@@ -22,3 +22,7 @@
 # Proposta da Thiago Imóveis (S98): apresentação em telas e primeira página de exemplo, fora da busca, inclusive imagens.
 /thiagoimoveis/*
   X-Robots-Tag: noindex, nofollow
+
+# Prancha de gosto do site do Pastificio San Marco (S112): fora da busca, inclusive imagens e fontes.
+/sanmarco/*
+  X-Robots-Tag: noindex, nofollow
