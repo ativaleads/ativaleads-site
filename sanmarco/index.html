@@ -114,7 +114,8 @@ h2 span{color:var(--casa)}
 .titulo::before{counter-increment:t;content:counter(t);font-weight:700;color:#fff;background:var(--casa);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px}
 .titulo b{font-family:"Fraunces",serif;font-size:26px;font-weight:650;line-height:1.15;display:block;color:var(--verde)}
 .titulo .selo{justify-self:start}
-@media (max-width:520px){.titulo{grid-template-columns:34px minmax(0,1fr)}.titulo .selo{grid-column:2}.titulo>i{display:none}}
+@media (max-width:520px){.titulo{grid-template-columns:30px minmax(0,1fr);padding:14px;gap:10px}.titulo b{font-size:22px}.titulo .selo{grid-column:2}.titulo>i{display:none}}
+@media (max-width:360px){.pag{padding-left:16px;padding-right:16px}}
 .titulo div>span{color:var(--apoio);font-size:15px;display:block}
 .selo{font-size:13px;font-weight:600;color:var(--casa);border:1.5px solid var(--casa);border-radius:999px;padding:3px 10px;white-space:nowrap}
 .cel{max-width:100%}
@@ -181,7 +182,7 @@ h2 span{color:var(--casa)}
         <li><i style="background:#B41E1C"></i>Botões<code>#B41E1C</code></li>
         <li><i style="background:#085E3A"></i>Etiquetas, topo e rodapé<code>#085E3A</code></li>
       </ul>
-      <div class="mini pA"><div class="et">Massas frescas</div><div class="ti"><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+      <div class="mini pA"><div class="et">Massas frescas</div><div class="ti"><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
     </article>
     <article class="cartao">
       <div class="cartao__cab"><b>B · Verde e ouro</b><small>O verde do escudo manda; o ouro da coroa nos botões.</small></div>
@@ -192,7 +193,7 @@ h2 span{color:var(--casa)}
         <li><i style="background:#FBF7EE"></i>Fundo das seções claras<code>#FBF7EE</code></li>
         <li><i style="background:#B41E1C"></i>Só destaque pontual<code>#B41E1C</code></li>
       </ul>
-      <div class="mini pB"><div class="et">Massas frescas</div><div class="ti"><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+      <div class="mini pB"><div class="et">Massas frescas</div><div class="ti"><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
     </article>
     <article class="cartao">
       <div class="cartao__cab"><b>C · Branco do escudo</b><small>Fundo branco, títulos em vermelho, botões verdes.</small></div>
@@ -203,7 +204,7 @@ h2 span{color:var(--casa)}
         <li><i style="background:#085E3A"></i>Botões e etiquetas<code>#085E3A</code></li>
         <li><i style="background:#B88828"></i>Ouro só em filete, nunca texto<code>#B88828</code></li>
       </ul>
-      <div class="mini pC"><div class="et">Massas frescas</div><div class="ti"><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+      <div class="mini pC"><div class="et">Massas frescas</div><div class="ti"><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></div><div class="filete"></div><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
     </article>
   </div>
 
@@ -212,12 +213,12 @@ h2 span{color:var(--casa)}
   <div class="grade2">
     <article class="cartao fonte f1">
       <div class="marca"><span class="m">1 · Fraunces</span> <span class="m">+ Figtree</span> <span class="selo-c">Recomendado</span></div>
-      <div class="tt"><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></div>
+      <div class="tt"><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></div>
       <p class="tx">Serifa redonda e quente, de cantina de bairro. O texto corrido fica leve e fácil de ler no celular.</p>
     </article>
     <article class="cartao fonte f2">
       <div class="marca"><span class="m">2 · Bodoni Moda</span> <span class="m">+ Work Sans</span></div>
-      <div class="tt"><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></div>
+      <div class="tt"><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></div>
       <p class="tx">A Bodoni nasceu em Parma: é a letra dos rótulos italianos clássicos. Mais solene, pede títulos curtos.</p>
     </article>
   </div>
@@ -230,7 +231,7 @@ h2 span{color:var(--casa)}
       <div class="tela"><div class="tela__barra"><i></i><i></i><i></i></div>
         <div class="c1">
           <div class="cab"><img src="img/logo.webp" width="440" height="427" alt="Pastificio San Marco"><nav><span>Massas</span><span>Como pedir</span><span>Contato</span></nav></div>
-          <div class="miolo"><img class="brasao" src="img/logo.webp" width="440" height="427" alt=""><div class="et">Massas frescas · encomenda</div><h3><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa. Você pede pelo WhatsApp e recebe em casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+          <div class="miolo"><img class="brasao" src="img/logo.webp" width="440" height="427" alt=""><div class="et">Massas frescas · encomenda</div><h3><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa. Entregamos em casa ou você retira.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
           <div class="faixa" role="img" aria-label="Tortellini frescos"></div>
         </div>
       </div>
@@ -239,7 +240,7 @@ h2 span{color:var(--casa)}
     <div>
       <div class="cel"><div class="c1">
         <div class="cab"><img src="img/logo.webp" width="440" height="427" alt=""><span class="menu"></span></div>
-        <div class="miolo"><img class="brasao" src="img/logo.webp" width="440" height="427" alt=""><div class="et">Massas frescas · encomenda</div><h3><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+        <div class="miolo"><img class="brasao" src="img/logo.webp" width="440" height="427" alt=""><div class="et">Massas frescas · encomenda</div><h3><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
         <div class="faixa"></div>
       </div></div>
       <p class="legenda">Capa 1 no celular (375).</p>
@@ -251,7 +252,7 @@ h2 span{color:var(--casa)}
       <div class="tela"><div class="tela__barra"><i></i><i></i><i></i></div>
         <div class="c2">
           <div class="cab"><img src="img/logo.webp" width="440" height="427" alt="Pastificio San Marco"><nav><span>Massas</span><span>Como pedir</span><span>Contato</span></nav></div>
-          <div class="corpo"><div class="esq"><div class="et">Massas frescas · encomenda</div><div class="filete"></div><h3><span class="m">Seu molho merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa. Você pede pelo WhatsApp e recebe em casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+          <div class="corpo"><div class="esq"><div class="et">Massas frescas · encomenda</div><div class="filete"></div><h3><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa. Entregamos em casa ou você retira.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
           <div class="dir" role="img" aria-label="Tortellini frescos"></div></div>
         </div>
       </div>
@@ -260,7 +261,7 @@ h2 span{color:var(--casa)}
     <div>
       <div class="cel"><div class="c2">
         <div class="cab"><img src="img/logo.webp" width="440" height="427" alt=""><span class="menu"></span></div>
-        <div class="corpo"><div class="esq"><div class="et">Massas frescas · encomenda</div><div class="filete"></div><h3><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
+        <div class="corpo"><div class="esq"><div class="et">Massas frescas · encomenda</div><div class="filete"></div><h3><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></h3><p>Fusilli à napolitana, tortellini e as especiais da casa.</p><a class="btn" href="#"><svg><use href="#wa"/></svg>Encomendar no WhatsApp</a></div>
         <div class="dir"></div></div>
       </div></div>
       <p class="legenda">Capa 2 no celular (375).</p>
@@ -270,12 +271,12 @@ h2 span{color:var(--casa)}
   <h2><span>4.</span> Três títulos para a capa</h2>
   <p class="nota">Do mais seguro ao mais atrevido. A frase de apoio é a mesma nos três.</p>
   <div class="titulos">
-    <div class="titulo"><div><b><span class="m">Massa fresca</span> <span class="m">para o almoço</span> <span class="m">de domingo.</span></b><span>Seguro: diz o produto e a ocasião.</span></div><i></i></div>
-    <div class="titulo"><div><b><span class="m">Massa fresca</span> <span class="m">na sua mesa,</span> <span class="m">sem sair de casa.</span></b><span>Médio: puxa a entrega.</span></div><i></i></div>
-    <div class="titulo"><div><b><span class="m">Seu molho</span> <span class="m">merece</span> <span class="m">massa fresca.</span></b><span>Atrevido: fala com quem já cozinha e cutuca a massa seca.</span></div><span class="selo">Recomendado</span></div>
+    <div class="titulo"><div><b><span class="m">Massa fresca</span> <span class="m">desde 1975.</span></b><span>Seguro: conta a história que já está na bio do Instagram.</span></div><i></i></div>
+    <div class="titulo"><div><b><span class="m">Fusilli à napolitana</span> <span class="m">para o seu domingo.</span></b><span>Médio: abre com o carro-chefe da casa.</span></div><i></i></div>
+    <div class="titulo"><div><b><span class="m">Domingo tem</span> <span class="m">massa fresca.</span> <span class="m">É só pedir.</span></b><span>Atrevido: fala com quem cozinha no fim de semana e já põe o pedido na frase.</span></div><span class="selo">Recomendado</span></div>
   </div>
 
-  <p class="rodape">Os textos são de rascunho. Se quiser contar a história da casa (a bio fala em "desde 1975"), ela pode virar o título da capa.</p>
+  <p class="rodape">Os textos são de rascunho. O que você contar da casa entra no site.</p>
 </main>
 <footer class="rodape-padrao">
   <div class="rodape-padrao-fim">
