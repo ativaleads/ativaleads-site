@@ -142,9 +142,10 @@ h2{font-size:var(--t-sec);color:var(--vermelho);margin-bottom:18px;max-width:780
 /* contato */
 .faixa-zap{margin:6px 0 30px;background:var(--verde);color:#fff;border-radius:10px;padding:26px 30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
 .faixa-zap p{margin:0;font:700 28px/1.1 "Playfair Display",serif}
-.contato-duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:stretch}
-.mapa{width:100%;height:100%;min-height:300px;border:1px solid var(--linha);border-radius:10px;display:block;background:var(--creme)}
-@media (max-width:900px){.contato-duas{grid-template-columns:minmax(0,1fr)}}
+/* sem mapa ("a ideia é delivery"): os 3 canais lado a lado no computador, empilhados abaixo de 900 px */
+.canais.canais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}
+.canais li{border-bottom:1px solid var(--linha)}
+@media (max-width:900px){.canais.canais{grid-template-columns:minmax(0,1fr)}.canais li{border-bottom:0}.canais li:last-child{border-bottom:1px solid var(--linha)}}
 .canais{list-style:none;margin:0;padding:0}
 .canais li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--linha)}
 .canais li:last-child{border-bottom:1px solid var(--linha)}
