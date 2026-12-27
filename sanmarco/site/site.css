@@ -128,6 +128,13 @@ h2{font-size:var(--t-sec);color:var(--vermelho);margin-bottom:18px;max-width:780
 .casa-foto{width:100%;max-width:420px;height:auto;border-radius:10px;justify-self:end}
 @media (max-width:900px){.casa{grid-template-columns:minmax(0,1fr);gap:32px}.casa-foto{justify-self:start}}
 
+/* Acompanhe no Instagram: 4 por fileira a partir de 760 px, 2 abaixo */
+.insta-grade{list-style:none;margin:6px 0 26px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.insta-grade a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--linha)}
+.insta-grade img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;transition:transform .3s ease}
+.insta-grade a:hover img{transform:scale(1.03)}
+@media (max-width:759px){.insta-grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+
 /* contato */
 .faixa-zap{margin:6px 0 30px;background:var(--verde);color:#fff;border-radius:10px;padding:26px 30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
 .faixa-zap p{margin:0;font:700 28px/1.1 "Playfair Display",serif}
