@@ -151,6 +151,10 @@ h2{font-size:var(--t-sec);color:var(--vermelho);margin-bottom:18px;max-width:780
 .canais li:last-child{border-bottom:1px solid var(--linha)}
 .canais .ic{width:44px;height:44px;border-radius:50%;background:var(--creme);display:grid;place-items:center;color:var(--verde)}
 .canais .ic svg{width:22px;height:22px}
+.canais .em-breve{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px;font-size:var(--t-nota);color:var(--apoio)}
+.canais .em-breve .mini{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--creme);color:var(--verde)}
+.canais .em-breve .mini svg{width:12px;height:12px}
+.canais .em-breve em{font-style:normal;color:var(--ouro-tx);font-weight:600}
 .canais small{display:block;font-weight:600;font-size:var(--t-nota);letter-spacing:.12em;text-transform:uppercase;color:var(--verde)}
 .canais a,.canais span{font-size:var(--t-texto);text-decoration:none;overflow-wrap:anywhere}
 
