@@ -73,29 +73,54 @@ h2{font-size:var(--t-sec);color:var(--vermelho);margin-bottom:18px;max-width:780
   .selos li{flex-direction:column;gap:6px;text-align:center}
 }
 
-/* massas: três cartões, peças alinhadas por subgrid */
-.massas{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:22px;margin-top:10px}
-.massa-destaque{grid-column:1/-1}
-.massa-destaque .massa-corpo{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
-.massa-destaque .massa-corpo p{margin:0;max-width:52ch}
-.lista-2{columns:2;column-gap:28px}
-.lista-2 li{break-inside:avoid}
-.lista-2 li:nth-child(5){border-top:0;padding-top:0}
-.massa{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;background:#fff;border:1px solid var(--linha);border-top:4px solid var(--ouro-esc);border-radius:10px;padding:24px 24px 22px}
-.massa .ic{width:64px;height:64px;border-radius:50%;background:var(--creme);color:var(--verde);display:grid;place-items:center;margin-bottom:16px}
-.massa .ic svg{width:40px;height:40px}
-.massa h3{font-size:var(--t-cartao);color:var(--vermelho);margin-bottom:12px}
-.massa-corpo{margin:0}
-.massa-corpo p{margin:0 0 14px}
-.lista{list-style:none;padding:0}
-.lista li{padding:7px 0;border-top:1px solid var(--linha);font-size:var(--t-apoio)}
-.lista li:first-child{border-top:0;padding-top:0}
-.massa-destaque{background:var(--creme)}
-.massa-destaque .ic{background:#fff}
+/* cardápio com fotos: fusilli em destaque, depois os pratos em grade (4 por fileira; 2 abaixo de 900 px; lista com miniatura abaixo de 600 px) */
+.destaque{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:36px;align-items:center;background:var(--creme);border:1px solid var(--linha);border-top:4px solid var(--ouro-esc);border-radius:10px;padding:28px;margin-top:10px}
+.destaque-foto{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}
+.destaque h3{font-size:var(--t-cartao);color:var(--vermelho);margin-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.destaque h3 .selo-casa{font-family:"Work Sans",system-ui,sans-serif}
+.destaque-texto>p:not(.rot){margin:0 0 14px;max-width:60ch}
+.rot{margin:0 0 8px;font-weight:600;font-size:var(--t-rot);letter-spacing:.12em;text-transform:uppercase;color:var(--verde)}
 .selo-casa{display:inline-block;background:var(--vermelho);color:#fff;font-size:var(--t-nota);font-weight:600;letter-spacing:.04em;padding:5px 12px;border-radius:20px}
+.servir{margin-top:20px;background:#fff;border:1px solid var(--linha);border-radius:10px;padding:18px 22px}
+.servir ul{list-style:none;margin:0;padding:0}
+.servir li{padding:9px 0;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline}
+.servir li:first-child{border-top:0;padding-top:2px}
+.servir b{font-family:"Playfair Display",Georgia,serif;color:var(--vermelho);font-size:var(--t-texto)}
+.servir span{font-size:var(--t-apoio);color:var(--apoio)}
+.sub-cardapio{font-size:var(--t-cartao);color:var(--vermelho);margin:40px 0 16px}
+.cardapio{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.cardapio-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.prato{background:#fff;border:1px solid var(--linha);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.prato img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.prato div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:3px}
+.prato b{font-weight:600;font-size:var(--t-texto);color:var(--tinta);line-height:1.3}
+.prato span{font-size:var(--t-apoio);color:var(--apoio);line-height:1.45}
 .nota-preco{margin:22px 0 0;color:var(--apoio);font-size:var(--t-apoio)}
-@media (max-width:900px){.massas{grid-template-columns:minmax(0,1fr)}.massa{grid-row:auto;grid-template-rows:none}}
-@media (max-width:420px){.lista-2{columns:1}.lista-2 li:nth-child(5){border-top:1px solid var(--linha);padding-top:7px}}
+@media (max-width:899px){.destaque{grid-template-columns:minmax(0,1fr);gap:24px;padding:22px}.cardapio{grid-template-columns:repeat(2,minmax(0,1fr))}.cardapio-3{grid-template-columns:minmax(0,1fr)}.cardapio-3 .prato{flex-direction:row;align-items:center}.cardapio-3 .prato img{width:120px;flex:none}}
+@media (max-width:599px){.cardapio{grid-template-columns:minmax(0,1fr);gap:12px}.prato{flex-direction:row;align-items:center}.prato img{width:104px;flex:none}.prato div{padding:10px 14px}}
+
+/* molhos: calabresa em destaque, 4 cartões em grade com a receita que abre com um toque (subgrid alinha nome, tempo e "vai bem com") */
+.molhos-intro{margin:0 0 26px;max-width:60ch}
+.molho-destaque{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:center;background:#fff;border:1px solid var(--linha);border-top:4px solid var(--ouro-esc);border-radius:10px;padding:28px}
+.molho-destaque img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}
+.molho-destaque h3{font-size:var(--t-cartao);color:var(--vermelho);margin-bottom:6px}
+.molho-destaque>div>p:not(.rot):not(.tempo){margin:0 0 14px}
+.tempo{margin:0 0 10px;font-size:var(--t-apoio);color:var(--apoio)}
+.molhos-grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:22px}
+.molho{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;background:#fff;border:1px solid var(--linha);border-radius:10px;overflow:hidden}
+.molho img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.molho h3{font-family:"Work Sans",system-ui,sans-serif;font-weight:600;font-size:var(--t-texto);color:var(--tinta);margin:14px 16px 2px}
+.molho .tempo{margin:0 16px 6px}
+.molho .vai{margin:0 16px 12px;font-size:var(--t-apoio);color:var(--apoio);line-height:1.45}
+.molho .receita{margin:0 16px 16px}
+.receita summary{cursor:pointer;font-weight:600;color:var(--verde);padding:6px 0;list-style-position:inside}
+.receita summary:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+.receita .rot{margin:14px 0 6px}
+.receita ul,.receita ol{margin:0;padding-left:20px;font-size:var(--t-apoio);color:var(--tinta);line-height:1.5}
+.receita li{margin-bottom:4px}
+.link-zap{display:inline-block;margin-top:14px;font-weight:600;color:var(--verde);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:899px){.molho-destaque{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px}.molhos-grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:599px){.molhos-grade{grid-template-columns:minmax(0,1fr);gap:12px}.molho{grid-row:auto;grid-template-rows:none;grid-template-columns:104px minmax(0,1fr);align-items:start}.molho img{grid-row:1/4;height:104px}.molho h3{margin:12px 14px 2px}.molho .tempo{margin:0 14px 2px}.molho .vai{margin:0 14px 10px}.molho .receita{grid-column:1/-1;margin:0 14px 14px}}
 
 /* como pedir: o único escuro do site, no verde do escudo */
 .escuro{background:var(--verde);color:#fff}
@@ -129,7 +154,7 @@ h2{font-size:var(--t-sec);color:var(--vermelho);margin-bottom:18px;max-width:780
 .marcos li{display:flex;flex-direction:column;gap:2px}
 .marcos b{font-family:"Playfair Display",Georgia,serif;font-size:var(--t-cartao);line-height:1.2;color:var(--vermelho)}
 .marcos span{font-size:var(--t-apoio);color:var(--apoio)}
-.casa-foto{width:100%;max-width:420px;height:auto;border-radius:10px;justify-self:end}
+.casa-foto{margin:0;width:100%;max-width:420px;justify-self:end}.casa-foto img{width:100%;height:auto;border-radius:10px;display:block}.casa-foto figcaption{margin-top:8px;font-size:var(--t-nota);color:var(--apoio)}
 @media (max-width:900px){.casa{grid-template-columns:minmax(0,1fr);gap:32px}.casa-foto{justify-self:start}}
 
 /* Acompanhe no Instagram: 4 por fileira a partir de 760 px, 2 abaixo */
