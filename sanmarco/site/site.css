@@ -124,7 +124,11 @@ h2{font-size:var(--t-sec);color:var(--vermelho);margin-bottom:18px;max-width:780
 
 /* a casa */
 .casa{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center}
-.quadro-historia{margin-top:10px;border:2px dashed var(--ouro-esc);border-radius:10px;padding:22px 24px;color:var(--apoio);font-size:var(--t-apoio);background:var(--creme)}
+.historia p{margin:0 0 16px;max-width:60ch}
+.marcos{list-style:none;margin:26px 0 0;padding:0 0 0 22px;border-left:3px solid var(--ouro-esc);display:flex;flex-direction:column;gap:16px}
+.marcos li{display:flex;flex-direction:column;gap:2px}
+.marcos b{font-family:"Playfair Display",Georgia,serif;font-size:var(--t-cartao);line-height:1.2;color:var(--vermelho)}
+.marcos span{font-size:var(--t-apoio);color:var(--apoio)}
 .casa-foto{width:100%;max-width:420px;height:auto;border-radius:10px;justify-self:end}
 @media (max-width:900px){.casa{grid-template-columns:minmax(0,1fr);gap:32px}.casa-foto{justify-self:start}}
 
